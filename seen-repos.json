@@ -1234,11 +1234,11 @@
   },
   "elementalsouls/Claude-BugHunter": {
     "first_seen": "2026-11-16",
-    "last_checked": "2026-11-21",
+    "last_checked": "2026-12-01",
     "latest_release_at_check": "2026-06-05T16:15:13Z",
-    "profile_checked_against": "2026-11-21",
-    "reason": "This repository aligns directly with the profile's interest in AI Agents and LLM Orchestration, specifically regarding advanced coding agents like Claude Code. By providing an extensive skill bundle, custom slash commands, and curated vulnerability patterns, it extends agentic utility into specialized engineering and security workflows, making it a strong architectural fit.",
-    "stars_at_check": 14891,
+    "profile_checked_against": "2026-12-01",
+    "reason": "This repository aligns directly with the profile's core interest in AI Agents & LLM Orchestration, specifically building custom skill frameworks for coding agents like Claude Code. By providing 85 specialized skills, slash commands, and hundreds of curated vulnerability patterns, it turns standard LLM capabilities into an automated security and red-teaming workflow. It offers significant practical utility and architectural value for agent-driven developer productivity rather than being a superficial wrapper.",
+    "stars_at_check": 31387,
     "verdict": "fit"
   },
   "etcd-io/etcd": {

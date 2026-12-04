@@ -225,7 +225,7 @@ window.REPORADAR_DIGESTS = {
         "name": "ponytail",
         "stars": 122157,
         "language": "Rust",
-        "pushedAt": "2026-08-07",
+        "pushedAt": "2026-09-03",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -242,7 +242,7 @@ window.REPORADAR_DIGESTS = {
         "name": "hermes-agent",
         "stars": 240294,
         "language": "Python",
-        "pushedAt": "2026-08-31",
+        "pushedAt": "2026-09-03",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -259,7 +259,7 @@ window.REPORADAR_DIGESTS = {
         "name": "sie",
         "stars": 3126,
         "language": "Python",
-        "pushedAt": "2026-08-27",
+        "pushedAt": "2026-09-03",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -276,7 +276,7 @@ window.REPORADAR_DIGESTS = {
         "name": "atlas",
         "stars": 3018,
         "language": "TypeScript",
-        "pushedAt": "2026-08-25",
+        "pushedAt": "2026-09-03",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -293,7 +293,7 @@ window.REPORADAR_DIGESTS = {
         "name": "academic-research-skills",
         "stars": 45691,
         "language": "Markdown",
-        "pushedAt": "2026-08-24",
+        "pushedAt": "2026-09-03",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -310,7 +310,7 @@ window.REPORADAR_DIGESTS = {
         "name": "ECC",
         "stars": 246513,
         "language": "TypeScript",
-        "pushedAt": "2026-08-28",
+        "pushedAt": "2026-09-03",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -327,7 +327,7 @@ window.REPORADAR_DIGESTS = {
         "name": "portless",
         "stars": 11889,
         "language": "Rust",
-        "pushedAt": "2026-08-24",
+        "pushedAt": "2026-09-03",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -344,7 +344,7 @@ window.REPORADAR_DIGESTS = {
         "name": "caveman",
         "stars": 102758,
         "language": "TypeScript",
-        "pushedAt": "2026-09-02",
+        "pushedAt": "2026-09-03",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -361,7 +361,7 @@ window.REPORADAR_DIGESTS = {
         "name": "skills",
         "stars": 245566,
         "language": "TypeScript",
-        "pushedAt": "2026-08-06",
+        "pushedAt": "2026-09-03",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -378,7 +378,7 @@ window.REPORADAR_DIGESTS = {
         "name": "openclaude",
         "stars": 32083,
         "language": "TypeScript",
-        "pushedAt": "2026-08-31",
+        "pushedAt": "2026-09-03",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -395,7 +395,7 @@ window.REPORADAR_DIGESTS = {
         "name": "timesfm",
         "stars": 30187,
         "language": "Python",
-        "pushedAt": "2026-08-28",
+        "pushedAt": "2026-09-03",
         "confidence": "medium",
         "verdict": "maybe",
         "verdictLabel": "UNDER REVIEW",
@@ -429,7 +429,7 @@ window.REPORADAR_DIGESTS = {
         "name": "humanizer",
         "stars": 40699,
         "language": "Python",
-        "pushedAt": "2026-08-18",
+        "pushedAt": "2026-09-03",
         "confidence": "medium",
         "verdict": "maybe",
         "verdictLabel": "UNDER REVIEW",
@@ -446,7 +446,7 @@ window.REPORADAR_DIGESTS = {
         "name": "pdf-inspector",
         "stars": 18623,
         "language": "TypeScript",
-        "pushedAt": "2026-08-17",
+        "pushedAt": "2026-09-03",
         "confidence": "medium",
         "verdict": "maybe",
         "verdictLabel": "UNDER REVIEW",
@@ -463,7 +463,7 @@ window.REPORADAR_DIGESTS = {
         "name": "fmt",
         "stars": 24472,
         "language": "C++",
-        "pushedAt": "2026-06-16",
+        "pushedAt": "2026-09-03",
         "confidence": "low",
         "verdict": "not-fit",
         "verdictLabel": "ARCHIVED / PASS",
@@ -497,7 +497,7 @@ window.REPORADAR_DIGESTS = {
         "name": "TypeWords",
         "stars": 9445,
         "language": "TypeScript",
-        "pushedAt": "2026-06-17",
+        "pushedAt": "2026-09-03",
         "confidence": "low",
         "verdict": "not-fit",
         "verdictLabel": "ARCHIVED / PASS",
@@ -514,7 +514,7 @@ window.REPORADAR_DIGESTS = {
         "name": "protobuf",
         "stars": 71965,
         "language": "C++",
-        "pushedAt": "2026-08-31",
+        "pushedAt": "2026-09-03",
         "confidence": "low",
         "verdict": "not-fit",
         "verdictLabel": "ARCHIVED / PASS",
@@ -8481,9 +8481,9 @@ window.REPORADAR_DIGESTS = {
         "id": "mjmirza/app-store-compliance",
         "owner": "mjmirza",
         "name": "app-store-compliance",
-        "stars": 5370,
+        "stars": 10989,
         "language": "Unknown",
-        "pushedAt": "2026-11-22",
+        "pushedAt": "2026-12-04",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -8751,9 +8751,9 @@ window.REPORADAR_DIGESTS = {
         "id": "mjmirza/app-store-compliance",
         "owner": "mjmirza",
         "name": "app-store-compliance",
-        "stars": 5370,
+        "stars": 10989,
         "language": "Unknown",
-        "pushedAt": "2026-11-22",
+        "pushedAt": "2026-12-04",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -8969,26 +8969,81 @@ window.REPORADAR_DIGESTS = {
       "total": 0
     },
     "repos": []
+  },
+  "2026-12-04": {
+    "date": "2026-12-04",
+    "evaluatedCount": 1,
+    "skippedCount": 15,
+    "stats": {
+      "fit": 1,
+      "maybe": 0,
+      "notFit": 0,
+      "total": 1
+    },
+    "summary": {
+      "evaluated": 1,
+      "skipped": 15,
+      "fit": 1,
+      "maybe": 0,
+      "notFit": 0,
+      "total": 1
+    },
+    "repos": [
+      {
+        "id": "mjmirza/app-store-compliance",
+        "owner": "mjmirza",
+        "name": "app-store-compliance",
+        "stars": 10989,
+        "language": "Unknown",
+        "pushedAt": "2026-12-04",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "mjmirza/app-store-compliance provides an automated pre-submission compliance guard and playbook covering mobile store rejections, privacy manifests, and regulatory deadlines like the EU AI Act. Its integration of a dedicated skill for AI coding agents aligns directly with the profile's focus areas in AI Agents & LLM Orchestration and Developer Productivity & Tooling. The structured compliance checks and agent tooling offer strong utility for enhancing developer workflows and automated release pipelines.",
+        "classification": "resurfaced",
+        "topics": [],
+        "url": "https://github.com/mjmirza/app-store-compliance",
+        "useCases": [
+          {
+            "title": "Equip coding agents with compliance skills",
+            "kind": "integrate",
+            "effort": "hour",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Add automated pre-submission auditing capabilities directly to local agent workflows like Claude Code and Gemini CLI. This prevents coding agents from committing code that violates mobile store rules or privacy manifests.",
+            "firstStep": "Run `bash ~/repositories/app-store-compliance/scripts/install.sh --tool gemini` to install the hook and `/app-store-audit` skill into Gemini CLI."
+          },
+          {
+            "title": "Automate local store pre-submission audits",
+            "kind": "automate",
+            "effort": "hour",
+            "focus": "Developer Productivity & Tooling",
+            "pitch": "Incorporate the compliance guard script into release verification routines to catch critical Apple and Google Play rejection causes before app submission. This eliminates days wasted waiting on reviewer rejections for known pattern violations.",
+            "firstStep": "Run `bash ~/repositories/app-store-compliance/agent-os/hooks/app-store-compliance-guard.sh \"/path/to/your/app\"` on a target mobile project folder to view critical compliance blockers."
+          }
+        ],
+        "useCaseNote": ""
+      }
+    ]
   }
 };
 
 // Non-enumerable metadata helpers for ergonomic access without polluting Object.keys()
 Object.defineProperty(window.REPORADAR_DIGESTS, 'dates', {
-  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02"],
+  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04"],
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestDate', {
-  value: "2026-12-02",
+  value: "2026-12-04",
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestActiveDate', {
-  value: "2026-12-01",
+  value: "2026-12-04",
   enumerable: false,
   configurable: true,
   writable: true

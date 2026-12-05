@@ -35,6 +35,24 @@
     "stars_at_check": 60810,
     "verdict": "fit"
   },
+  "BitterSecurity/Decepticon": {
+    "first_seen": "2026-12-05",
+    "last_checked": "2026-12-05",
+    "latest_release_at_check": "2026-10-28T05:56:43Z",
+    "profile_checked_against": "2026-12-05",
+    "reason": "Strongly aligns with the profile's focus on autonomous multi-agent systems and agent runners. It applies agentic loops and decision-making pipelines directly to autonomous red-team and penetration testing workflows.",
+    "stars_at_check": 7392,
+    "verdict": "fit"
+  },
+  "ChromeDevTools/chrome-devtools-mcp": {
+    "first_seen": "2026-12-05",
+    "last_checked": "2026-12-05",
+    "latest_release_at_check": "2026-12-02T12:51:36Z",
+    "profile_checked_against": "2026-12-05",
+    "reason": "Directly hits the intersection of coding agents, LLM orchestration, and developer productivity tooling by exposing Chrome DevTools via the Model Context Protocol to empower AI agents.",
+    "stars_at_check": 60754,
+    "verdict": "fit"
+  },
   "Comfy-Org/ComfyUI": {
     "first_seen": "2026-10-19",
     "last_checked": "2026-10-19",
@@ -223,6 +241,15 @@
     "reason": "This repository is an Android front-end client for streaming YouTube and other media services, falling entirely outside the profile's core interests in AI agents, developer productivity tooling, career-ops, and FinTech systems.",
     "stars_at_check": 6383,
     "verdict": "not-fit"
+  },
+  "Infisical/infisical": {
+    "first_seen": "2026-12-05",
+    "last_checked": "2026-12-05",
+    "latest_release_at_check": "2026-12-04T23:20:13Z",
+    "profile_checked_against": "2026-12-05",
+    "reason": "Matches the profile's interest in developer productivity tooling and secure infrastructure, particularly with its dedicated management of credentials and access controls for autonomous AI agents.",
+    "stars_at_check": 31554,
+    "verdict": "fit"
   },
   "JetBrains/thinkrail": {
     "first_seen": "2026-10-26",
@@ -575,6 +602,15 @@
     "stars_at_check": 13310,
     "verdict": "fit"
   },
+  "Universidade-Livre/ciencia-da-computacao": {
+    "first_seen": "2026-12-05",
+    "last_checked": "2026-12-05",
+    "latest_release_at_check": null,
+    "profile_checked_against": "2026-12-05",
+    "reason": "This repository is a curated educational guide and reading list for self-taught computer science students, offering no software frameworks, developer tooling, or AI agent implementations.",
+    "stars_at_check": 21377,
+    "verdict": "not-fit"
+  },
   "Usagi-org/ai-goofish-monitor": {
     "first_seen": "2026-11-04",
     "last_checked": "2026-11-04",
@@ -681,6 +717,15 @@
     "profile_checked_against": "2026-09-17",
     "reason": "Strong alignment with your interest in AI agents. Turning coding agents into research agents is a critical evolution for automating complex tasks, including the deep research required for job hunting or financial analysis.",
     "stars_at_check": 4592,
+    "verdict": "fit"
+  },
+  "andrewyng/openworker": {
+    "first_seen": "2026-12-05",
+    "last_checked": "2026-12-05",
+    "latest_release_at_check": "2026-10-05T21:12:52Z",
+    "profile_checked_against": "2026-12-05",
+    "reason": "Directly targets the profile's primary interest in autonomous multi-agent systems and agent execution frameworks, providing foundational worker abstractions for AI orchestration.",
+    "stars_at_check": 20595,
     "verdict": "fit"
   },
   "android/skills": {
@@ -897,6 +942,15 @@
     "profile_checked_against": "2026-10-12",
     "reason": "While this project offers an impressive real-time spatial intelligence tool on a 3D globe, it falls outside the core focus areas of the profile. It does not address LLM agent orchestration, career-ops workflows, financial technology, or developer productivity systems.",
     "stars_at_check": 52357,
+    "verdict": "not-fit"
+  },
+  "bitcoin/bitcoin": {
+    "first_seen": "2026-12-05",
+    "last_checked": "2026-12-05",
+    "latest_release_at_check": "2026-10-28T14:23:53Z",
+    "profile_checked_against": "2026-12-05",
+    "reason": "Bitcoin Core represents base-layer decentralized ledger infrastructure rather than the applied FinTech, portfolio tracking, cross-border payments, or algorithmic wealth management tooling emphasized in the profile.",
+    "stars_at_check": 91151,
     "verdict": "not-fit"
   },
   "block/buzz": {
@@ -1664,6 +1718,15 @@
     "stars_at_check": 6062,
     "verdict": "not-fit"
   },
+  "mattpocock/skills": {
+    "first_seen": "2026-12-05",
+    "last_checked": "2026-12-05",
+    "latest_release_at_check": "2026-10-29T10:27:41Z",
+    "profile_checked_against": "2026-12-05",
+    "reason": "Directly aligns with the profile's focus on AI agents and coding agent tooling. It provides modular capabilities and instructions designed for autonomous coding environments, directly enhancing developer workflows.",
+    "stars_at_check": 339924,
+    "verdict": "fit"
+  },
   "max-sixty/worktrunk": {
     "first_seen": "2026-11-03",
     "last_checked": "2026-11-03",
@@ -2141,6 +2204,15 @@
     "stars_at_check": 4769,
     "verdict": "fit"
   },
+  "ravindu644/Droidspaces-OSS": {
+    "first_seen": "2026-12-05",
+    "last_checked": "2026-12-05",
+    "latest_release_at_check": "2026-11-07T12:43:55Z",
+    "profile_checked_against": "2026-12-05",
+    "reason": "While an innovative mobile containerization runtime, low-level Linux and Android virtualization falls outside the profile's core focus on AI agents, workflow automation, FinTech, and developer tooling.",
+    "stars_at_check": 3235,
+    "verdict": "not-fit"
+  },
   "react/react": {
     "first_seen": "2026-11-07",
     "last_checked": "2026-11-07",
@@ -2427,6 +2499,15 @@
     "profile_checked_against": "2026-10-04",
     "reason": "This repository is an exceptional fit for the profile's primary focus on AI Agents & LLM Orchestration. It provides persistent context and memory management across sessions for coding agents like Claude Code, Gemini, and Hermes, directly addressing the developer productivity and agent runner interests highlighted in the profile.",
     "stars_at_check": 95738,
+    "verdict": "fit"
+  },
+  "thesysdev/openui": {
+    "first_seen": "2026-12-05",
+    "last_checked": "2026-12-05",
+    "latest_release_at_check": "2026-12-04T20:34:50Z",
+    "profile_checked_against": "2026-12-05",
+    "reason": "Aligns closely with the profile's focus on structured generation frameworks and LLM orchestration. By standardizing generative UI patterns driven by AI outputs, it bridges agent reasoning with dynamic frontend interfaces.",
+    "stars_at_check": 17591,
     "verdict": "fit"
   },
   "tile-ai/tilelang": {

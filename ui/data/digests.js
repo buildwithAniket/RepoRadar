@@ -83,9 +83,9 @@ window.REPORADAR_DIGESTS = {
         "id": "ChromeDevTools/chrome-devtools-mcp",
         "owner": "ChromeDevTools",
         "name": "chrome-devtools-mcp",
-        "stars": 50021,
+        "stars": 60754,
         "language": "TypeScript",
-        "pushedAt": "2026-08-29",
+        "pushedAt": "2026-12-02",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -359,9 +359,9 @@ window.REPORADAR_DIGESTS = {
         "id": "mattpocock/skills",
         "owner": "mattpocock",
         "name": "skills",
-        "stars": 245566,
+        "stars": 339924,
         "language": "TypeScript",
-        "pushedAt": "2026-09-03",
+        "pushedAt": "2026-10-29",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -9024,26 +9024,269 @@ window.REPORADAR_DIGESTS = {
         "useCaseNote": ""
       }
     ]
+  },
+  "2026-12-05": {
+    "date": "2026-12-05",
+    "evaluatedCount": 9,
+    "skippedCount": 2,
+    "stats": {
+      "fit": 6,
+      "maybe": 0,
+      "notFit": 3,
+      "total": 9
+    },
+    "summary": {
+      "evaluated": 9,
+      "skipped": 2,
+      "fit": 6,
+      "maybe": 0,
+      "notFit": 3,
+      "total": 9
+    },
+    "repos": [
+      {
+        "id": "mattpocock/skills",
+        "owner": "mattpocock",
+        "name": "skills",
+        "stars": 339924,
+        "language": "TypeScript",
+        "pushedAt": "2026-10-29",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "Directly aligns with the profile's focus on AI agents and coding agent tooling. It provides modular capabilities and instructions designed for autonomous coding environments, directly enhancing developer workflows.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/mattpocock/skills",
+        "useCases": [
+          {
+            "title": "Equip coding agents with alignment skills",
+            "kind": "integrate",
+            "effort": "hour",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Integrate structured alignment and test-driven feedback loops into coding agents like Claude Code or Codex before executing complex feature refactors. This mitigates hallucinated assumptions and token bloat by forcing the agent through rigorous requirement interrogation and red-green-refactor cycles.",
+            "firstStep": "Run `claude plugin install mattpocock-skills@claude-plugins-official` in the terminal, followed by `/setup-matt-pocock-skills` inside the agent session to configure issue tracking and documentation paths."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "thesysdev/openui",
+        "owner": "thesysdev",
+        "name": "openui",
+        "stars": 17591,
+        "language": "Unknown",
+        "pushedAt": "2026-12-04",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "Aligns closely with the profile's focus on structured generation frameworks and LLM orchestration. By standardizing generative UI patterns driven by AI outputs, it bridges agent reasoning with dynamic frontend interfaces.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/thesysdev/openui",
+        "useCases": [
+          {
+            "title": "Generate structured email reports for RepoRadar",
+            "kind": "integrate",
+            "effort": "weekend",
+            "focus": "RepoRadar",
+            "pitch": "Enhance RepoRadar's SMTP daily digest delivery by letting the LLM output structured email UI components rather than raw markdown. This enables rich, responsive digest formatting while preserving model token budget.",
+            "firstStep": "Import `@openuidev/react-email` to define email layout components and generate matching system prompts for formatting the daily repository summary."
+          },
+          {
+            "title": "Stream generative agent interfaces with OpenUI Lang",
+            "kind": "build",
+            "effort": "hour",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Build streaming copilot frontends for agent workflows that render tables and charts progressively without the high token latency of standard JSON payloads. This directly aligns with the profile's work on structured LLM generation frameworks.",
+            "firstStep": "Run `npx @openuidev/cli@latest create --name genui-chat-app` to scaffold a streaming chat application and inspect how prompt generation instructions are derived from component libraries."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "andrewyng/openworker",
+        "owner": "andrewyng",
+        "name": "openworker",
+        "stars": 20595,
+        "language": "Unknown",
+        "pushedAt": "2026-10-05",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "Directly targets the profile's primary interest in autonomous multi-agent systems and agent execution frameworks, providing foundational worker abstractions for AI orchestration.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/andrewyng/openworker",
+        "useCases": [
+          {
+            "title": "Embed Sandboxed Agent Execution with Harness SDK",
+            "kind": "integrate",
+            "effort": "weekend",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Integrate OpenWorker's Harness SDK into local development workflows to orchestrate LLM agents with human-in-the-loop governance and isolated container execution. This provides structured tool calling, durable sessions, and sandboxed command execution when delegating autonomous multi-step tasks.",
+            "firstStep": "Install the SDK via `npm install @openworkerai/harness-sdk` and inspect `harness/README.md` or `docs/openshell.md` to configure tool execution inside an OpenShell sandbox."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "BitterSecurity/Decepticon",
+        "owner": "BitterSecurity",
+        "name": "Decepticon",
+        "stars": 7392,
+        "language": "Unknown",
+        "pushedAt": "2026-10-28",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "Strongly aligns with the profile's focus on autonomous multi-agent systems and agent runners. It applies agentic loops and decision-making pipelines directly to autonomous red-team and penetration testing workflows.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/BitterSecurity/Decepticon",
+        "useCases": [
+          {
+            "title": "Connect Decepticon MCP to Coding Agents",
+            "kind": "integrate",
+            "effort": "hour",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Expose Decepticon's autonomous red-team tool suite directly to coding agents like Claude Code or Codex via the Model Context Protocol. This equips local coding agents with security evaluation and attack-chain exploration capabilities.",
+            "firstStep": "Run `claude mcp add --scope user decepticon -- decepticon mcp serve` and then execute `decepticon skill install` to register the operator guide with Claude Code."
+          },
+          {
+            "title": "Build Custom Agent Orchestrators Using SDK",
+            "kind": "build",
+            "effort": "weekend",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Utilize Decepticon's client SDK to assemble custom multi-agent pipelines leveraging its built-in agent factories, middleware, and sandbox execution hooks. This provides a robust foundation for building dedicated security and orchestration workflows with external runtime services.",
+            "firstStep": "Run `pip install decepticon` and configure custom agent factories pointing to runtime services using `DECEPTICON_LLM__PROXY_URL` and `SANDBOX_URL`."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "Infisical/infisical",
+        "owner": "Infisical",
+        "name": "infisical",
+        "stars": 31554,
+        "language": "Unknown",
+        "pushedAt": "2026-12-04",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "Matches the profile's interest in developer productivity tooling and secure infrastructure, particularly with its dedicated management of credentials and access controls for autonomous AI agents.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/Infisical/infisical",
+        "useCases": [],
+        "useCaseNote": "No suggestion passed quality checks"
+      },
+      {
+        "id": "ChromeDevTools/chrome-devtools-mcp",
+        "owner": "ChromeDevTools",
+        "name": "chrome-devtools-mcp",
+        "stars": 60754,
+        "language": "TypeScript",
+        "pushedAt": "2026-12-02",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "Directly hits the intersection of coding agents, LLM orchestration, and developer productivity tooling by exposing Chrome DevTools via the Model Context Protocol to empower AI agents.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+        "useCases": [
+          {
+            "title": "Equip Coding Agents with Chrome DevTools",
+            "kind": "integrate",
+            "effort": "hour",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Connect Chrome DevTools to coding agents like Claude Code or Codex to enable autonomous browser debugging and network inspection. This allows agents to diagnose runtime exceptions and visually verify frontend edits against a live Chrome instance.",
+            "firstStep": "Run `/plugin marketplace add ChromeDevTools/chrome-devtools-mcp` in Claude Code, followed by `/plugin install chrome-devtools-mcp@chrome-devtools-plugins`."
+          },
+          {
+            "title": "Automate RepoRadar Visual and Performance Audits",
+            "kind": "automate",
+            "effort": "weekend",
+            "focus": "RepoRadar",
+            "pitch": "Run the standalone DevTools CLI in CI to take screenshots and capture performance traces of RepoRadar's three.js and GSAP static UI. This catches rendering regressions and animation frame drops before site builds are published to GitHub Pages.",
+            "firstStep": "Install the tool via `npm i chrome-devtools-mcp@latest -g` and run `chrome-devtools navigate_page 1 --url \"https://developers.chrome.com\"` followed by `chrome-devtools take_screenshot 1 --filePath screenshot.png` to test headless page capture."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "bitcoin/bitcoin",
+        "owner": "bitcoin",
+        "name": "bitcoin",
+        "stars": 91151,
+        "language": "Unknown",
+        "pushedAt": "2026-10-28",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "Bitcoin Core represents base-layer decentralized ledger infrastructure rather than the applied FinTech, portfolio tracking, cross-border payments, or algorithmic wealth management tooling emphasized in the profile.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/bitcoin/bitcoin",
+        "useCases": [],
+        "useCaseNote": ""
+      },
+      {
+        "id": "Universidade-Livre/ciencia-da-computacao",
+        "owner": "Universidade-Livre",
+        "name": "ciencia-da-computacao",
+        "stars": 21377,
+        "language": "Unknown",
+        "pushedAt": "2026-12-05",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "This repository is a curated educational guide and reading list for self-taught computer science students, offering no software frameworks, developer tooling, or AI agent implementations.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+        "useCases": [],
+        "useCaseNote": ""
+      },
+      {
+        "id": "ravindu644/Droidspaces-OSS",
+        "owner": "ravindu644",
+        "name": "Droidspaces-OSS",
+        "stars": 3235,
+        "language": "Unknown",
+        "pushedAt": "2026-11-07",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "While an innovative mobile containerization runtime, low-level Linux and Android virtualization falls outside the profile's core focus on AI agents, workflow automation, FinTech, and developer tooling.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/ravindu644/Droidspaces-OSS",
+        "useCases": [],
+        "useCaseNote": ""
+      }
+    ]
   }
 };
 
 // Non-enumerable metadata helpers for ergonomic access without polluting Object.keys()
 Object.defineProperty(window.REPORADAR_DIGESTS, 'dates', {
-  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04"],
+  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05"],
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestDate', {
-  value: "2026-12-04",
+  value: "2026-12-05",
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestActiveDate', {
-  value: "2026-12-04",
+  value: "2026-12-05",
   enumerable: false,
   configurable: true,
   writable: true

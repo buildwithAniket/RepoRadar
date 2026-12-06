@@ -9267,26 +9267,192 @@ window.REPORADAR_DIGESTS = {
         "useCaseNote": ""
       }
     ]
+  },
+  "2026-12-06": {
+    "date": "2026-12-06",
+    "evaluatedCount": 6,
+    "skippedCount": 8,
+    "stats": {
+      "fit": 3,
+      "maybe": 1,
+      "notFit": 2,
+      "total": 6
+    },
+    "summary": {
+      "evaluated": 6,
+      "skipped": 8,
+      "fit": 3,
+      "maybe": 1,
+      "notFit": 2,
+      "total": 6
+    },
+    "repos": [
+      {
+        "id": "jundot/omlx",
+        "owner": "jundot",
+        "name": "omlx",
+        "stars": 24579,
+        "language": "Unknown",
+        "pushedAt": "2026-12-04",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "This repository provides a high-performance local LLM inference server tailored for Apple Silicon, featuring continuous batching and SSD caching. It aligns directly with the profile's interest in local agent runners, high-performance runtime systems, and developer tooling.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/jundot/omlx",
+        "useCases": [
+          {
+            "title": "Power local coding agents with persistent KV caching",
+            "kind": "integrate",
+            "effort": "hour",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Integrate oMLX as a local OpenAI-compatible endpoint to run autonomous coding agents on Apple Silicon without cloud API fees. Tiered SSD/memory KV caching preserves deep conversation history across mid-session prompt modifications, reducing prefill latency for multi-step agent loops.",
+            "firstStep": "Run `omlx start` to launch the local backend service, then point your coding agent client to `http://localhost:8000/v1`."
+          },
+          {
+            "title": "Automate local LLM server background lifecycle",
+            "kind": "automate",
+            "effort": "hour",
+            "focus": "Developer Productivity & Tooling",
+            "pitch": "Configure oMLX as an auto-restarting background service managed by macOS systems to ensure local developer workflows always have a available LLM inference server. This provides zero-config resilience and automatic restart on system reboot or unexpected process crashes.",
+            "firstStep": "Install via Homebrew with `brew install jundot/omlx/omlx --with-custom-kernel` and launch the managed service with `omlx start`."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "unslothai/unsloth",
+        "owner": "unslothai",
+        "name": "unsloth",
+        "stars": 81384,
+        "language": "Python",
+        "pushedAt": "2026-12-04",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "As a widely recognized high-performance framework for running and fine-tuning LLMs locally, this project strongly aligns with the profile's core focus on LLM orchestration, local model execution, and high-performance Python systems.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/unslothai/unsloth",
+        "useCases": [
+          {
+            "title": "Route agent workflows to local GGUF models",
+            "kind": "integrate",
+            "effort": "hour",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Bridge local autonomous coding agents like Claude Code directly to open-weight models. This enables offline agentic execution without cloud API dependency or privacy concerns.",
+            "firstStep": "Run `unsloth start claude` to attach Claude Code to a local quantized model instance."
+          },
+          {
+            "title": "Expose local OpenAI-compatible API for testing",
+            "kind": "automate",
+            "effort": "hour",
+            "focus": "Developer Productivity & Tooling",
+            "pitch": "Spin up a local OpenAI-compatible endpoint to test multi-model orchestration logic offline. This allows validating LLM backend integrations during local development without incurring provider API fees.",
+            "firstStep": "Launch Desktop with `UNSLOTH_DESKTOP_PORT=9000` set in the environment to expose the local API server on a dedicated port."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "Niko1221/Strata",
+        "owner": "Niko1221",
+        "name": "Strata",
+        "stars": 52457,
+        "language": "Unknown",
+        "pushedAt": "2026-12-05",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "This repository offers an inference engine designed to execute large models on consumer hardware across multiple operating systems. It aligns well with the profile's focus on local LLM runtimes, execution efficiency, and developer infrastructure.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/Niko1221/Strata",
+        "useCases": [
+          {
+            "title": "Connect local coding agents to Strata APIs",
+            "kind": "integrate",
+            "effort": "hour",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Serve open-weights models through Strata's OpenAI- and Anthropic-compatible local endpoints to drive autonomous coding agents without cloud API expenses or privacy risks.",
+            "firstStep": "Run `strata launch` in the terminal to initialize the model server, followed by `strata connect` to output endpoint setup parameters for Hermes Agent."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "VoltAgent/awesome-design-md",
+        "owner": "VoltAgent",
+        "name": "awesome-design-md",
+        "stars": 135284,
+        "language": "Markdown",
+        "pushedAt": "2026-12-06",
+        "confidence": "medium",
+        "verdict": "maybe",
+        "verdictLabel": "UNDER REVIEW",
+        "reason": "This repository supplies structured design context files intended to guide autonomous coding agents when generating user interfaces. Although it directly targets coding agent workflows, it consists primarily of static markdown templates rather than code, backend infrastructure, or automated pipelines.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/VoltAgent/awesome-design-md",
+        "useCases": [],
+        "useCaseNote": "No suggestion passed quality checks"
+      },
+      {
+        "id": "figma/mcp-server-guide",
+        "owner": "figma",
+        "name": "mcp-server-guide",
+        "stars": 2466,
+        "language": "Unknown",
+        "pushedAt": "2026-12-06",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "While Model Context Protocol (MCP) tooling relates to AI agent integration, this repository is merely a documentation guide rather than an executable tool, SDK, or architectural framework, offering little depth for the profile's technical focus areas.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/figma/mcp-server-guide",
+        "useCases": [],
+        "useCaseNote": ""
+      },
+      {
+        "id": "ArnasDon/wacrm",
+        "owner": "ArnasDon",
+        "name": "wacrm",
+        "stars": 3378,
+        "language": "Unknown",
+        "pushedAt": "2026-12-06",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "This repository is a self-hostable CRM template for WhatsApp focused on sales and broadcast pipelines. It falls outside the profile's specific interests in autonomous AI agents, career-ops automation, fintech infrastructure, and developer tooling.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/ArnasDon/wacrm",
+        "useCases": [],
+        "useCaseNote": ""
+      }
+    ]
   }
 };
 
 // Non-enumerable metadata helpers for ergonomic access without polluting Object.keys()
 Object.defineProperty(window.REPORADAR_DIGESTS, 'dates', {
-  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05"],
+  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06"],
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestDate', {
-  value: "2026-12-05",
+  value: "2026-12-06",
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestActiveDate', {
-  value: "2026-12-05",
+  value: "2026-12-06",
   enumerable: false,
   configurable: true,
   writable: true

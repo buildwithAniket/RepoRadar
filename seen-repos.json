@@ -26,6 +26,15 @@
     "stars_at_check": 59645,
     "verdict": "fit"
   },
+  "ArnasDon/wacrm": {
+    "first_seen": "2026-12-06",
+    "last_checked": "2026-12-06",
+    "latest_release_at_check": null,
+    "profile_checked_against": "2026-12-06",
+    "reason": "This repository is a self-hostable CRM template for WhatsApp focused on sales and broadcast pipelines. It falls outside the profile's specific interests in autonomous AI agents, career-ops automation, fintech infrastructure, and developer tooling.",
+    "stars_at_check": 3378,
+    "verdict": "not-fit"
+  },
   "BerriAI/litellm": {
     "first_seen": "2026-10-10",
     "last_checked": "2026-10-10",
@@ -422,6 +431,15 @@
     "stars_at_check": 26483,
     "verdict": "not-fit"
   },
+  "Niko1221/Strata": {
+    "first_seen": "2026-12-06",
+    "last_checked": "2026-12-06",
+    "latest_release_at_check": "2026-12-05T09:01:02Z",
+    "profile_checked_against": "2026-12-06",
+    "reason": "This repository offers an inference engine designed to execute large models on consumer hardware across multiple operating systems. It aligns well with the profile's focus on local LLM runtimes, execution efficiency, and developer infrastructure.",
+    "stars_at_check": 52457,
+    "verdict": "fit"
+  },
   "Nutlope/hallmark": {
     "first_seen": "2026-10-25",
     "last_checked": "2026-10-25",
@@ -628,6 +646,15 @@
     "reason": "This repository fits the profile's interest in advanced LLM infrastructure and structured retrieval/generation frameworks by introducing a vectorless, reasoning-based RAG document index.",
     "stars_at_check": 37137,
     "verdict": "fit"
+  },
+  "VoltAgent/awesome-design-md": {
+    "first_seen": "2026-12-06",
+    "last_checked": "2026-12-06",
+    "latest_release_at_check": null,
+    "profile_checked_against": "2026-12-06",
+    "reason": "This repository supplies structured design context files intended to guide autonomous coding agents when generating user interfaces. Although it directly targets coding agent workflows, it consists primarily of static markdown templates rather than code, backend infrastructure, or automated pipelines.",
+    "stars_at_check": 135284,
+    "verdict": "maybe"
   },
   "XiaoYouChR/Ghost-Downloader-3": {
     "first_seen": "2026-11-20",
@@ -1268,6 +1295,15 @@
     "stars_at_check": 103925,
     "verdict": "maybe"
   },
+  "figma/mcp-server-guide": {
+    "first_seen": "2026-12-06",
+    "last_checked": "2026-12-06",
+    "latest_release_at_check": null,
+    "profile_checked_against": "2026-12-06",
+    "reason": "While Model Context Protocol (MCP) tooling relates to AI agent integration, this repository is merely a documentation guide rather than an executable tool, SDK, or architectural framework, offering little depth for the profile's technical focus areas.",
+    "stars_at_check": 2466,
+    "verdict": "not-fit"
+  },
   "firebase/firebase-ios-sdk": {
     "first_seen": "2026-10-01",
     "last_checked": "2026-10-01",
@@ -1564,6 +1600,15 @@
     "reason": "While an offline-first photo manager is a useful tool, it does not intersect with your core interests in AI engineering, career-ops, or financial technology. It lacks the backend complexity or agentic utility you prioritize.",
     "stars_at_check": 2945,
     "verdict": "not-fit"
+  },
+  "jundot/omlx": {
+    "first_seen": "2026-12-06",
+    "last_checked": "2026-12-06",
+    "latest_release_at_check": "2026-12-04T02:23:23Z",
+    "profile_checked_against": "2026-12-06",
+    "reason": "This repository provides a high-performance local LLM inference server tailored for Apple Silicon, featuring continuous batching and SSD caching. It aligns directly with the profile's interest in local agent runners, high-performance runtime systems, and developer tooling.",
+    "stars_at_check": 24579,
+    "verdict": "fit"
   },
   "kajisho5/ffmpeg-skill": {
     "first_seen": "2026-11-17",
@@ -2580,6 +2625,15 @@
     "profile_checked_against": "2026-10-10",
     "reason": "Directly maps to the profile's explicit interest in coding agents such as Claude Code and Codex under the AI agents and orchestration category. Supplying specialized domain context and skills to autonomous coding assistants strengthens developer productivity and agent-driven engineering workflows.",
     "stars_at_check": 5596,
+    "verdict": "fit"
+  },
+  "unslothai/unsloth": {
+    "first_seen": "2026-12-06",
+    "last_checked": "2026-12-06",
+    "latest_release_at_check": "2026-12-04T06:30:35Z",
+    "profile_checked_against": "2026-12-06",
+    "reason": "As a widely recognized high-performance framework for running and fine-tuning LLMs locally, this project strongly aligns with the profile's core focus on LLM orchestration, local model execution, and high-performance Python systems.",
+    "stars_at_check": 81384,
     "verdict": "fit"
   },
   "vectorize-io/hindsight": {

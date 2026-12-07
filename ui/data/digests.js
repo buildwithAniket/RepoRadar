@@ -9433,26 +9433,115 @@ window.REPORADAR_DIGESTS = {
         "useCaseNote": ""
       }
     ]
+  },
+  "2026-12-07": {
+    "date": "2026-12-07",
+    "evaluatedCount": 2,
+    "skippedCount": 10,
+    "stats": {
+      "fit": 2,
+      "maybe": 0,
+      "notFit": 0,
+      "total": 2
+    },
+    "summary": {
+      "evaluated": 2,
+      "skipped": 10,
+      "fit": 2,
+      "maybe": 0,
+      "notFit": 0,
+      "total": 2
+    },
+    "repos": [
+      {
+        "id": "jesdga95/basalt",
+        "owner": "jesdga95",
+        "name": "basalt",
+        "stars": 3727,
+        "language": "Unknown",
+        "pushedAt": "2026-12-06",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "This repository provides a local inference engine optimized for modern NVIDIA hardware, aligning directly with the profile's focus on developer productivity, high-performance systems, and local LLM execution infrastructure. By delivering targeted execution optimizations, it serves as a strong backend foundation for running local AI agent frameworks and models efficiently.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/jesdga95/basalt",
+        "useCases": [
+          {
+            "title": "Deploy high-performance local AI agent backends",
+            "kind": "integrate",
+            "effort": "hour",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Leverage Blackwell-optimized inference to host local LLMs that serve as the high-throughput, low-latency engine for autonomous multi-agent systems. This allows for private, high-context agent execution that adheres to standard OpenAI/Anthropic API specifications.",
+            "firstStep": "Configure `basalt_config.json` with the desired model paths and GPU settings."
+          },
+          {
+            "title": "Benchmark LLM performance on Blackwell hardware",
+            "kind": "learn",
+            "effort": "weekend",
+            "focus": "Developer Productivity & Tooling",
+            "pitch": "Utilize the included benchmarking utilities to profile model inference speeds and hardware utilization on modern NVIDIA architectures. This provides critical data for optimizing the infrastructure stack used in high-performance AI development.",
+            "firstStep": "Run `cmake --build build` to compile the benchmarking binaries."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "RinDig/icm-architect",
+        "owner": "RinDig",
+        "name": "icm-architect",
+        "stars": 7834,
+        "language": "Unknown",
+        "pushedAt": "2026-12-07",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "This repository provides an agent skill for transforming processes and file systems into structured agent architectures, directly aligning with the profile's core focus on AI agents, LLM orchestration, and workflow automation. It introduces practical logic for organizing modular agent workspaces, enhancing developer productivity when designing multi-agent systems.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/RinDig/icm-architect",
+        "useCases": [
+          {
+            "title": "Restructure RepoRadar pipeline into ICM workspace",
+            "kind": "integrate",
+            "effort": "weekend",
+            "focus": "RepoRadar",
+            "pitch": "Convert RepoRadar's prepare-judge-finalize pipeline into an ICM workspace so that intermediate LLM states are logged as inspectable markdown files across numbered sequence folders. This replaces code-heavy orchestration logic with a clear, folder-based agent architecture.",
+            "firstStep": "Place the `icm-architect/` folder into `.agents/skills/` in RepoRadar and ask the agent using `SKILL.md` to audit and propose a migration map for the repository."
+          },
+          {
+            "title": "Scaffold agent workspace architectures across runners",
+            "kind": "automate",
+            "effort": "hour",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Install the skill into a shared directory so local agent runners like Codex, Gemini CLI, and Hermes Agent can design modular, vendor-agnostic workspace structures automatically. This provides a repeatable way to turn complex prompts and workflows into structured file systems with `AGENTS.md` entry points.",
+            "firstStep": "Copy `icm-architect/` to `~/.agents/skills/` and instruct your CLI agent to build a workspace using `SKILL.md`."
+          }
+        ],
+        "useCaseNote": ""
+      }
+    ]
   }
 };
 
 // Non-enumerable metadata helpers for ergonomic access without polluting Object.keys()
 Object.defineProperty(window.REPORADAR_DIGESTS, 'dates', {
-  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06"],
+  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"],
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestDate', {
-  value: "2026-12-06",
+  value: "2026-12-07",
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestActiveDate', {
-  value: "2026-12-06",
+  value: "2026-12-07",
   enumerable: false,
   configurable: true,
   writable: true

@@ -503,6 +503,15 @@
     "stars_at_check": 7048,
     "verdict": "not-fit"
   },
+  "RinDig/icm-architect": {
+    "first_seen": "2026-12-07",
+    "last_checked": "2026-12-07",
+    "latest_release_at_check": null,
+    "profile_checked_against": "2026-12-07",
+    "reason": "This repository provides an agent skill for transforming processes and file systems into structured agent architectures, directly aligning with the profile's core focus on AI agents, LLM orchestration, and workflow automation. It introduces practical logic for organizing modular agent workspaces, enhancing developer productivity when designing multi-agent systems.",
+    "stars_at_check": 7834,
+    "verdict": "fit"
+  },
   "Robbyant/lingbot-map": {
     "first_seen": "2026-10-10",
     "last_checked": "2026-10-10",
@@ -1573,6 +1582,15 @@
     "reason": "This repository is a static link aggregation list for ebook downloads with no source code or technical backend system. It triggers the exclusion criteria for static resource lists lacking architectural innovation or software utility, and holds no relevance to the profile's focus areas.",
     "stars_at_check": 22869,
     "verdict": "not-fit"
+  },
+  "jesdga95/basalt": {
+    "first_seen": "2026-12-07",
+    "last_checked": "2026-12-07",
+    "latest_release_at_check": "2026-12-06T23:45:26Z",
+    "profile_checked_against": "2026-12-07",
+    "reason": "This repository provides a local inference engine optimized for modern NVIDIA hardware, aligning directly with the profile's focus on developer productivity, high-performance systems, and local LLM execution infrastructure. By delivering targeted execution optimizations, it serves as a strong backend foundation for running local AI agent frameworks and models efficiently.",
+    "stars_at_check": 3727,
+    "verdict": "fit"
   },
   "jingyaogong/minimind": {
     "first_seen": "2026-11-18",

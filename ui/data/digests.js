@@ -1575,9 +1575,9 @@ window.REPORADAR_DIGESTS = {
         "id": "rohitg00/ai-engineering-from-scratch",
         "owner": "rohitg00",
         "name": "ai-engineering-from-scratch",
-        "stars": 57733,
+        "stars": 82160,
         "language": "Unknown",
-        "pushedAt": "2026-09-07",
+        "pushedAt": "2026-12-06",
         "confidence": "low",
         "verdict": "not-fit",
         "verdictLabel": "ARCHIVED / PASS",
@@ -9522,26 +9522,277 @@ window.REPORADAR_DIGESTS = {
         "useCaseNote": ""
       }
     ]
+  },
+  "2026-12-08": {
+    "date": "2026-12-08",
+    "evaluatedCount": 11,
+    "skippedCount": 10,
+    "stats": {
+      "fit": 3,
+      "maybe": 0,
+      "notFit": 8,
+      "total": 11
+    },
+    "summary": {
+      "evaluated": 11,
+      "skipped": 10,
+      "fit": 3,
+      "maybe": 0,
+      "notFit": 8,
+      "total": 11
+    },
+    "repos": [
+      {
+        "id": "rohitg00/ai-engineering-from-scratch",
+        "owner": "rohitg00",
+        "name": "ai-engineering-from-scratch",
+        "stars": 82160,
+        "language": "Unknown",
+        "pushedAt": "2026-12-06",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "This repository aligns directly with the profile's core interest in AI Agents & LLM Orchestration by providing hands-on code implementations, patterns, and technical foundations for building and shipping AI engineering systems.",
+        "classification": "profile-changed",
+        "topics": [],
+        "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+        "useCases": [
+          {
+            "title": "Study and implement native ReAct agent loops",
+            "kind": "learn",
+            "effort": "weekend",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Build a zero-dependency ReAct runtime in standard library Python to understand tool execution loops and runtime failure modes. This provides fundamental insights into debugging multi-agent orchestration platforms when high-level framework abstractions break.",
+            "firstStep": "Follow the agent loop curriculum path and execute `npx skills add rohitg00/ai-engineering-from-scratch` to configure an agent tutor."
+          },
+          {
+            "title": "Equip local coding agents with curriculum skills",
+            "kind": "integrate",
+            "effort": "hour",
+            "focus": "Developer Productivity & Tooling",
+            "pitch": "Integrate the repository's interactive skill modules into coding agent environments to enable automated context-aware learning directly within developer workflows. This streamlines technical upskilling across retrieval pipelines and agent runtimes.",
+            "firstStep": "Run `npx skills add rohitg00/ai-engineering-from-scratch` in the terminal to load curriculum skills into the local agent environment."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "magnitudedev/magnitude",
+        "owner": "magnitudedev",
+        "name": "magnitude",
+        "stars": 12444,
+        "language": "Unknown",
+        "pushedAt": "2026-12-08",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "Magnitude directly intersects with the profile's core focus on AI Agents & LLM Orchestration and local runner infrastructure by providing an open-source inference engine designed to distribute model execution across consumer hardware.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/magnitudedev/magnitude",
+        "useCases": [
+          {
+            "title": "Power Local Coding Agents via Magnitude",
+            "kind": "integrate",
+            "effort": "hour",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Serve large sparse MoE models locally across existing GPU, RAM, and SSD hardware to power agent workflows like Hermes and Claude Code without token costs or latency penalties. This provides the profile with a cost-free, private local inference runner tailored for concurrent multi-agent executions.",
+            "firstStep": "Install the CLI engine on macOS or Linux by executing `curl -fsSL https://magnitude.dev/install.sh | sh` and point local agent runners to its OpenAI-compatible API endpoint."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "jackwener/OpenCLI",
+        "owner": "jackwener",
+        "name": "OpenCLI",
+        "stars": 32554,
+        "language": "Unknown",
+        "pushedAt": "2026-11-07",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "OpenCLI strongly aligns with the profile's focus on AI Agents & LLM Orchestration and Developer Productivity by offering browser automation primitives and CLI adapters built specifically for AI agents like Claude Code, Cursor, and MCP integrations.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/jackwener/OpenCLI",
+        "useCases": [
+          {
+            "title": "Provide deterministic browser primitives to AI agents",
+            "kind": "integrate",
+            "effort": "weekend",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Equipping autonomous coding agents with OpenCLI allows them to inspect and operate web pages through an existing logged-in Chrome session via standardized CLI commands. This provides local agent runners with structured JSON responses without LLM token overhead or cookie export hassles.",
+            "firstStep": "Run `opencli browser open https://example.com --session research` to launch an isolated session and inspect the returned JSON contract."
+          },
+          {
+            "title": "Build custom site adapters for web workflows",
+            "kind": "build",
+            "effort": "hour",
+            "focus": "Developer Productivity & Tooling",
+            "pitch": "Developing site adapters turns web portals and SaaS dashboards into deterministic CLI tools that emit clean JSON. This allows scriptable automation in terminal workflows without writing custom Playwright scripts or manually handling session state.",
+            "firstStep": "Run `opencli adapter init <site>/<command>` to draft a new custom adapter scaffold inside `~/.opencli/clis/`."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "helm/helm",
+        "owner": "helm",
+        "name": "helm",
+        "stars": 30651,
+        "language": "Python",
+        "pushedAt": "2026-12-06",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "While Helm is a foundational package manager for Kubernetes infrastructure, it falls outside the profile's core focus on AI agent orchestration, developer productivity utilities for Python workflows, fintech, or career automation.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/helm/helm",
+        "useCases": [],
+        "useCaseNote": ""
+      },
+      {
+        "id": "prettier/prettier",
+        "owner": "prettier",
+        "name": "prettier",
+        "stars": 52542,
+        "language": "Python",
+        "pushedAt": "2026-12-03",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "Although Prettier is a staple developer tool for code formatting, it represents broad frontend and JavaScript ecosystem tooling rather than aligning with the profile's specific focus on high-performance Python systems, AI agent runners, or workflow automation.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/prettier/prettier",
+        "useCases": [],
+        "useCaseNote": ""
+      },
+      {
+        "id": "fluxcd/flux2",
+        "owner": "fluxcd",
+        "name": "flux2",
+        "stars": 8604,
+        "language": "Unknown",
+        "pushedAt": "2026-11-20",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "Flux CD is a GitOps continuous delivery solution tailored for Kubernetes environments, which operates in general cloud-native DevOps infrastructure rather than the profile's primary interest areas of AI agent orchestration, fintech, or developer CLI workflow utilities.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/fluxcd/flux2",
+        "useCases": [],
+        "useCaseNote": ""
+      },
+      {
+        "id": "elastic/elasticsearch",
+        "owner": "elastic",
+        "name": "elasticsearch",
+        "stars": 79009,
+        "language": "Unknown",
+        "pushedAt": "2026-12-07",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "Elasticsearch is a distributed enterprise search engine focused on general log indexing and datastores, making it out of scope for the profile's focus on AI agent systems, local developer workflow CLI tools, and fintech applications.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/elastic/elasticsearch",
+        "useCases": [],
+        "useCaseNote": ""
+      },
+      {
+        "id": "rancher/rancher",
+        "owner": "rancher",
+        "name": "rancher",
+        "stars": 26139,
+        "language": "Unknown",
+        "pushedAt": "2026-11-30",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "Rancher is an enterprise container management platform designed for cluster administration, which falls outside the profile's explicit focus areas such as AI agents, developer tooling, fintech, or career workflow automation.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/rancher/rancher",
+        "useCases": [],
+        "useCaseNote": ""
+      },
+      {
+        "id": "goharbor/harbor",
+        "owner": "goharbor",
+        "name": "harbor",
+        "stars": 29900,
+        "language": "Unknown",
+        "pushedAt": "2026-11-12",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "Harbor is an enterprise container image registry focused on artifact security and vulnerability scanning, operating at the platform DevOps layer rather than meeting the targeted focus areas of the profile.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/goharbor/harbor",
+        "useCases": [],
+        "useCaseNote": ""
+      },
+      {
+        "id": "zeux/meshoptimizer",
+        "owner": "zeux",
+        "name": "meshoptimizer",
+        "stars": 9229,
+        "language": "Unknown",
+        "pushedAt": "2026-09-25",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "Meshoptimizer is a specialized 3D graphics rendering optimization library that does not overlap with the profile's target focus areas in AI engineering, LLM orchestration, CLI utilities, or financial tech.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/zeux/meshoptimizer",
+        "useCases": [],
+        "useCaseNote": ""
+      },
+      {
+        "id": "grafana/loki",
+        "owner": "grafana",
+        "name": "loki",
+        "stars": 29423,
+        "language": "Unknown",
+        "pushedAt": "2026-11-27",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "Loki is a log aggregation system designed for cloud-native observability, operating in general infrastructure management rather than aligning with the profile's priorities around AI agents, developer productivity utilities, or fintech systems.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/grafana/loki",
+        "useCases": [],
+        "useCaseNote": ""
+      }
+    ]
   }
 };
 
 // Non-enumerable metadata helpers for ergonomic access without polluting Object.keys()
 Object.defineProperty(window.REPORADAR_DIGESTS, 'dates', {
-  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"],
+  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"],
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestDate', {
-  value: "2026-12-07",
+  value: "2026-12-08",
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestActiveDate', {
-  value: "2026-12-07",
+  value: "2026-12-08",
   enumerable: false,
   configurable: true,
   writable: true

@@ -485,6 +485,15 @@
     "stars_at_check": 81687,
     "verdict": "fit"
   },
+  "PurpleDoubleD/locally-uncensored": {
+    "first_seen": "2026-12-09",
+    "last_checked": "2026-12-09",
+    "latest_release_at_check": "2026-12-08T18:47:19Z",
+    "profile_checked_against": "2026-12-09",
+    "reason": "Touches on Core Focus Area 1 (AI Agents) and developer tooling via its embedded local coding agent and zero-cloud runner setup. However, it presents primarily as an end-user desktop GUI studio rather than a programmatic framework or headless orchestration system.",
+    "stars_at_check": 5861,
+    "verdict": "maybe"
+  },
   "QwenLM/qwen-code": {
     "first_seen": "2026-11-13",
     "last_checked": "2026-11-13",
@@ -672,6 +681,15 @@
     "profile_checked_against": "2026-11-20",
     "reason": "Does not align with the profile's focus areas, being a general consumer media downloader utility rather than a developer tool, AI agent framework, or financial technology project.",
     "stars_at_check": 13230,
+    "verdict": "not-fit"
+  },
+  "XiaomingX/ai-money-maker-handbook": {
+    "first_seen": "2026-12-09",
+    "last_checked": "2026-12-09",
+    "latest_release_at_check": null,
+    "profile_checked_against": "2026-12-09",
+    "reason": "Does not align with any core focus areas. It is an informational markdown guide and side-hustle handbook rather than an engineering utility, code framework, or production software system.",
+    "stars_at_check": 9405,
     "verdict": "not-fit"
   },
   "ZhuLinsen/daily_stock_analysis": {
@@ -1286,6 +1304,15 @@
     "stars_at_check": 52654,
     "verdict": "not-fit"
   },
+  "ethanplusai/sellbird": {
+    "first_seen": "2026-12-09",
+    "last_checked": "2026-12-09",
+    "latest_release_at_check": "2026-11-25T08:37:30Z",
+    "profile_checked_against": "2026-12-09",
+    "reason": "Aligns closely with Core Focus Area 2 (Career-Ops & Workflow Automation). While targeted at sales, its end-to-end autonomous pipeline for discovering prospects, verifying contacts, synthesizing personalized LLM outreach, and managing replies shares identical architecture with automated candidate sourcing and networking pipelines.",
+    "stars_at_check": 9440,
+    "verdict": "fit"
+  },
   "ever-co/ever-gauzy": {
     "first_seen": "2026-09-15",
     "last_checked": "2026-09-15",
@@ -1547,6 +1574,15 @@
     "stars_at_check": 54919,
     "verdict": "maybe"
   },
+  "hindsightai/hindsight": {
+    "first_seen": "2026-12-09",
+    "last_checked": "2026-12-09",
+    "latest_release_at_check": "2026-12-02T14:51:08Z",
+    "profile_checked_against": "2026-12-09",
+    "reason": "Directly targets Core Focus Area 1 (AI Agents & LLM Orchestration). Providing an adaptive memory layer that learns across interactions, it addresses a fundamental architectural challenge in building persistent autonomous agents and stateful LLM systems.",
+    "stars_at_check": 66997,
+    "verdict": "fit"
+  },
   "hmjz100/LinkSwift": {
     "first_seen": "2026-10-17",
     "last_checked": "2026-10-17",
@@ -1717,6 +1753,15 @@
     "reason": "Kornia is an established geometric computer vision library for PyTorch and Spatial AI. Despite being high-performance vision tooling, computer vision falls outside the profile's focal points of LLM orchestration, career-ops, and fintech.",
     "stars_at_check": 11937,
     "verdict": "not-fit"
+  },
+  "langbot-app/LangBot": {
+    "first_seen": "2026-12-09",
+    "last_checked": "2026-12-09",
+    "latest_release_at_check": "2026-12-08T12:36:15Z",
+    "profile_checked_against": "2026-12-09",
+    "reason": "Aligns strongly with Core Focus Area 1 (AI Agents & LLM Orchestration) and workflow automation. It delivers an enterprise-ready orchestration platform for dispatching agentic bots across IM channels, integrating seamlessly with frameworks such as Hermes, Dify, and Langflow.",
+    "stars_at_check": 20350,
+    "verdict": "fit"
   },
   "leejet/stable-diffusion.cpp": {
     "first_seen": "2026-09-25",

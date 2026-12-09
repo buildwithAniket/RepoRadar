@@ -9773,26 +9773,175 @@ window.REPORADAR_DIGESTS = {
         "useCaseNote": ""
       }
     ]
+  },
+  "2026-12-09": {
+    "date": "2026-12-09",
+    "evaluatedCount": 5,
+    "skippedCount": 8,
+    "stats": {
+      "fit": 3,
+      "maybe": 1,
+      "notFit": 1,
+      "total": 5
+    },
+    "summary": {
+      "evaluated": 5,
+      "skipped": 8,
+      "fit": 3,
+      "maybe": 1,
+      "notFit": 1,
+      "total": 5
+    },
+    "repos": [
+      {
+        "id": "hindsightai/hindsight",
+        "owner": "hindsightai",
+        "name": "hindsight",
+        "stars": 66997,
+        "language": "Unknown",
+        "pushedAt": "2026-12-02",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "Directly targets Core Focus Area 1 (AI Agents & LLM Orchestration). Providing an adaptive memory layer that learns across interactions, it addresses a fundamental architectural challenge in building persistent autonomous agents and stateful LLM systems.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/hindsightai/hindsight",
+        "useCases": [
+          {
+            "title": "Retain cross-run evaluation memory in RepoRadar",
+            "kind": "integrate",
+            "effort": "weekend",
+            "focus": "RepoRadar",
+            "pitch": "Integrate Hindsight into RepoRadar's judge stage to retain evaluation verdicts and recall prior analyses across daily runs. This prevents duplicate repo processing and helps calibrate fit judgements using historical reasoning.",
+            "firstStep": "Install the client via `pip install hindsight-client -U` and import `from hindsight_client import Hindsight` into the RepoRadar judge script to record repository verdicts with `client.retain()`."
+          },
+          {
+            "title": "Build evolving candidate interview memory banks",
+            "kind": "build",
+            "effort": "project",
+            "focus": "Career-Ops & Workflow Automation",
+            "pitch": "Construct an interview preparation and candidate tracking service that retains technical feedback across rounds to model candidate competencies over time. Calling reflection allows interviewers or automated agents to generate disposition-aware summaries and dynamic follow-up questions.",
+            "firstStep": "Spin up a local server using `docker run -it --pull always --name hindsight --restart unless-stopped -p 8888:8888 -p 9999:9999 images.hindsight.ai/hindsight:latest` and call `client.reflect()` against a test candidate memory bank."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "langbot-app/LangBot",
+        "owner": "langbot-app",
+        "name": "LangBot",
+        "stars": 20350,
+        "language": "Unknown",
+        "pushedAt": "2026-12-08",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "Aligns strongly with Core Focus Area 1 (AI Agents & LLM Orchestration) and workflow automation. It delivers an enterprise-ready orchestration platform for dispatching agentic bots across IM channels, integrating seamlessly with frameworks such as Hermes, Dify, and Langflow.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/langbot-app/LangBot",
+        "useCases": [
+          {
+            "title": "Bridge agentic workflows to chat platforms",
+            "kind": "integrate",
+            "effort": "weekend",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Expose orchestrator agents and MCP tools directly to instant messaging channels like Discord, Slack, and Telegram without maintaining custom webhook adapters. This establishes an interactive chat gateway to dispatch tasks, test prompts against Google Gemini, and inspect multi-turn dialogues across environments.",
+            "firstStep": "Run `curl -fsSL https://langbot.app/install.sh | bash` to install `lbctl`, deploy the service natively, and open `http://localhost:5300` to configure a bot connection."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "ethanplusai/sellbird",
+        "owner": "ethanplusai",
+        "name": "sellbird",
+        "stars": 9440,
+        "language": "Unknown",
+        "pushedAt": "2026-11-25",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "Aligns closely with Core Focus Area 2 (Career-Ops & Workflow Automation). While targeted at sales, its end-to-end autonomous pipeline for discovering prospects, verifying contacts, synthesizing personalized LLM outreach, and managing replies shares identical architecture with automated candidate sourcing and networking pipelines.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/ethanplusai/sellbird",
+        "useCases": [
+          {
+            "title": "Automate Target Company Discovery and Outreach",
+            "kind": "automate",
+            "effort": "weekend",
+            "focus": "Career-Ops & Workflow Automation",
+            "pitch": "Configure Sellbird's pipeline to detect companies hiring for specific roles, locate engineering decision-makers, and draft personalized networking messages. This converts an outbound sales engine into an automated career networking pipeline with human-in-the-loop review.",
+            "firstStep": "Execute `sellbird run` to evaluate the discovery and enrichment cycle against test target domains and inspect the resulting drafts."
+          },
+          {
+            "title": "Orchestrate Autonomous Outreach with Agent Guardrails",
+            "kind": "integrate",
+            "effort": "hour",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Embed Sellbird into Claude Code or Codex to study an agent architecture that leverages local desktop subscriptions without API token fees. It demonstrates how to restrict agent scopes by letting models research and draft while strictly gating external sends behind human approvals.",
+            "firstStep": "Run `sellbird connect` in the terminal to pair the local Sellbird daemon with Claude Code or Codex."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "PurpleDoubleD/locally-uncensored",
+        "owner": "PurpleDoubleD",
+        "name": "locally-uncensored",
+        "stars": 5861,
+        "language": "Unknown",
+        "pushedAt": "2026-12-08",
+        "confidence": "medium",
+        "verdict": "maybe",
+        "verdictLabel": "UNDER REVIEW",
+        "reason": "Touches on Core Focus Area 1 (AI Agents) and developer tooling via its embedded local coding agent and zero-cloud runner setup. However, it presents primarily as an end-user desktop GUI studio rather than a programmatic framework or headless orchestration system.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+        "useCases": [],
+        "useCaseNote": "The repository is an end-user desktop GUI application lacking documented CLI tools, programmatic APIs, or headless orchestration interfaces that align with the profile's automated workflows."
+      },
+      {
+        "id": "XiaomingX/ai-money-maker-handbook",
+        "owner": "XiaomingX",
+        "name": "ai-money-maker-handbook",
+        "stars": 9405,
+        "language": "Markdown",
+        "pushedAt": "2026-12-09",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "Does not align with any core focus areas. It is an informational markdown guide and side-hustle handbook rather than an engineering utility, code framework, or production software system.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+        "useCases": [],
+        "useCaseNote": ""
+      }
+    ]
   }
 };
 
 // Non-enumerable metadata helpers for ergonomic access without polluting Object.keys()
 Object.defineProperty(window.REPORADAR_DIGESTS, 'dates', {
-  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08"],
+  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09"],
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestDate', {
-  value: "2026-12-08",
+  value: "2026-12-09",
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestActiveDate', {
-  value: "2026-12-08",
+  value: "2026-12-09",
   enumerable: false,
   configurable: true,
   writable: true

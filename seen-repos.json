@@ -368,6 +368,15 @@
     "stars_at_check": 30674,
     "verdict": "not-fit"
   },
+  "MiniMax-AI/minimax-code": {
+    "first_seen": "2026-12-10",
+    "last_checked": "2026-12-10",
+    "latest_release_at_check": "2026-12-07T17:36:05Z",
+    "profile_checked_against": "2026-12-10",
+    "reason": "This repository presents a coding agent framework designed for cost- and attention-constrained environments. It directly matches the profile's interest in coding agents, developer productivity tooling, and efficient LLM orchestration engines.",
+    "stars_at_check": 2874,
+    "verdict": "fit"
+  },
   "NVIDIA/Model-Optimizer": {
     "first_seen": "2026-09-25",
     "last_checked": "2026-09-25",
@@ -438,6 +447,15 @@
     "profile_checked_against": "2026-12-06",
     "reason": "This repository offers an inference engine designed to execute large models on consumer hardware across multiple operating systems. It aligns well with the profile's focus on local LLM runtimes, execution efficiency, and developer infrastructure.",
     "stars_at_check": 52457,
+    "verdict": "fit"
+  },
+  "NousResearch/hermes-agent": {
+    "first_seen": "2026-12-10",
+    "last_checked": "2026-12-10",
+    "latest_release_at_check": "2026-12-08T12:23:18Z",
+    "profile_checked_against": "2026-12-10",
+    "reason": "This repository directly intersects with the profile's top focus area of AI Agents & LLM Orchestration. As an autonomous, self-improving agent framework directly cited in the profile's focus areas, it provides relevant implementation patterns for agent runners and local deployment.",
+    "stars_at_check": 270024,
     "verdict": "fit"
   },
   "Nutlope/hallmark": {
@@ -1394,6 +1412,15 @@
     "stars_at_check": 8604,
     "verdict": "not-fit"
   },
+  "forcedotcom/sf-skills": {
+    "first_seen": "2026-12-10",
+    "last_checked": "2026-12-10",
+    "latest_release_at_check": "2026-12-09T05:08:53Z",
+    "profile_checked_against": "2026-12-10",
+    "reason": "This repository offers a curated collection of agent skills for enterprise applications within Salesforce's ecosystem. While it aligns with the profile's focus on AI Agents & LLM Orchestration, it primarily provides skill definitions rather than deep architectural logic or agent runner runtimes.",
+    "stars_at_check": 1288,
+    "verdict": "maybe"
+  },
   "garrytan/gbrain": {
     "first_seen": "2026-11-10",
     "last_checked": "2026-11-10",
@@ -1744,6 +1771,15 @@
     "reason": "While an elite resource for systems engineering and deep infrastructure knowledge, it serves as an educational guide rather than a functional tool, framework, or utility matching Aniket's primary core tracks.",
     "stars_at_check": 50163,
     "verdict": "maybe"
+  },
+  "koala73/worldmonitor": {
+    "first_seen": "2026-12-10",
+    "last_checked": "2026-12-10",
+    "latest_release_at_check": "2026-12-07T14:28:58Z",
+    "profile_checked_against": "2026-12-10",
+    "reason": "This real-time global intelligence dashboard and MCP server tracks geopolitics, financial market risks, and international trade chokepoints. It aligns strongly with the profile's interests in FinTech & Global Wealth Systems while providing direct utility for AI agent context integration via its MCP server.",
+    "stars_at_check": 92114,
+    "verdict": "fit"
   },
   "kornia/kornia": {
     "first_seen": "2026-11-02",
@@ -2914,6 +2950,15 @@
     "reason": "This repository provides a cross-platform Xcode replacement aimed at developer productivity and multi-platform build systems. Although it falls outside the AI agent and FinTech domains, it intersects with developer productivity and high-performance tooling interests by streamlining cross-platform compilation workflows.",
     "stars_at_check": 9788,
     "verdict": "maybe"
+  },
+  "zed-industries/gpui": {
+    "first_seen": "2026-12-10",
+    "last_checked": "2026-12-10",
+    "latest_release_at_check": null,
+    "profile_checked_against": "2026-12-10",
+    "reason": "Although GPUI is a high-performance GPU-accelerated UI library for Rust, it falls outside the profile's main interests. The profile emphasizes AI agent orchestration, Python developer utilities, career automation, and fintech systems rather than native desktop UI engines in Rust.",
+    "stars_at_check": 4260,
+    "verdict": "not-fit"
   },
   "zed-industries/zed": {
     "first_seen": "2026-11-07",

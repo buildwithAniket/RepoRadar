@@ -240,9 +240,9 @@ window.REPORADAR_DIGESTS = {
         "id": "NousResearch/hermes-agent",
         "owner": "NousResearch",
         "name": "hermes-agent",
-        "stars": 240294,
+        "stars": 270024,
         "language": "Python",
-        "pushedAt": "2026-09-03",
+        "pushedAt": "2026-12-08",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -9922,26 +9922,192 @@ window.REPORADAR_DIGESTS = {
         "useCaseNote": ""
       }
     ]
+  },
+  "2026-12-10": {
+    "date": "2026-12-10",
+    "evaluatedCount": 5,
+    "skippedCount": 7,
+    "stats": {
+      "fit": 3,
+      "maybe": 1,
+      "notFit": 1,
+      "total": 5
+    },
+    "summary": {
+      "evaluated": 5,
+      "skipped": 7,
+      "fit": 3,
+      "maybe": 1,
+      "notFit": 1,
+      "total": 5
+    },
+    "repos": [
+      {
+        "id": "NousResearch/hermes-agent",
+        "owner": "NousResearch",
+        "name": "hermes-agent",
+        "stars": 270024,
+        "language": "Python",
+        "pushedAt": "2026-12-08",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "This repository directly intersects with the profile's top focus area of AI Agents & LLM Orchestration. As an autonomous, self-improving agent framework directly cited in the profile's focus areas, it provides relevant implementation patterns for agent runners and local deployment.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/NousResearch/hermes-agent",
+        "useCases": [
+          {
+            "title": "Automate RepoRadar daily trend scouting using Hermes cron",
+            "kind": "automate",
+            "effort": "weekend",
+            "focus": "RepoRadar",
+            "pitch": "Integrate Hermes's natural language cron scheduler to automate daily trending repository scouting and dispatch updates across messaging gateways. This expands RepoRadar beyond static GitHub Actions scripts into unattended execution with real-time delivery to Telegram or Discord.",
+            "firstStep": "Run `hermes gateway` to start the messaging process and configure automated digest schedules through `hermes`."
+          },
+          {
+            "title": "Learn stateful agent memory architectures and skill creation",
+            "kind": "learn",
+            "effort": "weekend",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Examine Hermes's implementation of closed-loop learning, self-improving skills, and FTS5 session search to inform persistent memory design. Studying these mechanisms provides architectural blueprints for building robust autonomous multi-agent runners.",
+            "firstStep": "Run `hermes` to launch the interactive CLI and inspect how skills and FTS5 conversation memories are stored and retrieved across sessions."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "koala73/worldmonitor",
+        "owner": "koala73",
+        "name": "worldmonitor",
+        "stars": 92114,
+        "language": "Unknown",
+        "pushedAt": "2026-12-07",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "This real-time global intelligence dashboard and MCP server tracks geopolitics, financial market risks, and international trade chokepoints. It aligns strongly with the profile's interests in FinTech & Global Wealth Systems while providing direct utility for AI agent context integration via its MCP server.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/koala73/worldmonitor",
+        "useCases": [
+          {
+            "title": "Expose Global Macro Context to AI Agents",
+            "kind": "integrate",
+            "effort": "hour",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Connect autonomous LLM agents to World Monitor's live MCP server to supply real-time geopolitical intelligence and risk metrics during execution. This allows agents to adjust decision-making based on live global instability and market signals without building custom API scrapers.",
+            "firstStep": "Register the MCP endpoint `https://worldmonitor.app/mcp` into your LLM agent framework or local agent runner configuration."
+          },
+          {
+            "title": "Augment Wealth Portfolios with Instability Risk Scores",
+            "kind": "build",
+            "effort": "weekend",
+            "focus": "FinTech & Global Wealth Systems",
+            "pitch": "Build an automated risk scoring pipeline for global portfolios by fetching the Country Instability Index (CII) and financial radar metrics programmatically. Incorporating live CII movements into wealth management models provides early warning signals for cross-border asset allocations.",
+            "firstStep": "Install the Python SDK using `pip install worldmonitor-sdk` and query the country instability scores to evaluate asset risk exposure."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "MiniMax-AI/minimax-code",
+        "owner": "MiniMax-AI",
+        "name": "minimax-code",
+        "stars": 2874,
+        "language": "Unknown",
+        "pushedAt": "2026-12-07",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "This repository presents a coding agent framework designed for cost- and attention-constrained environments. It directly matches the profile's interest in coding agents, developer productivity tooling, and efficient LLM orchestration engines.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/MiniMax-AI/minimax-code",
+        "useCases": [
+          {
+            "title": "Automate continuous integration diff reviews with mcode",
+            "kind": "automate",
+            "effort": "hour",
+            "focus": "Developer Productivity & Tooling",
+            "pitch": "Automate pull request diff auditing in CI/CD pipelines using `mcode exec review` to catch architectural flaws without manual supervision. This leverages context-engineering algorithms to minimize token costs across code reviews.",
+            "firstStep": "Execute `mcode exec review` inside a CI test runner to generate an automated audit report of pending repository changes."
+          },
+          {
+            "title": "Orchestrate agentic workflows with the Python SDK",
+            "kind": "build",
+            "effort": "weekend",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Build backend automation scripts using the Python SDK to batch tool operations via embedded QuickJS WebAssembly runtimes. This eliminates token re-reading and round-trip overhead when processing complex repository trajectories.",
+            "firstStep": "Review the documentation in `packages/code-sdk-python/README.md` and import the SDK to programmatically run agents with QuickJS `run_code` support."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "forcedotcom/sf-skills",
+        "owner": "forcedotcom",
+        "name": "sf-skills",
+        "stars": 1288,
+        "language": "Markdown",
+        "pushedAt": "2026-12-09",
+        "confidence": "medium",
+        "verdict": "maybe",
+        "verdictLabel": "UNDER REVIEW",
+        "reason": "This repository offers a curated collection of agent skills for enterprise applications within Salesforce's ecosystem. While it aligns with the profile's focus on AI Agents & LLM Orchestration, it primarily provides skill definitions rather than deep architectural logic or agent runner runtimes.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/forcedotcom/sf-skills",
+        "useCases": [
+          {
+            "title": "Extend Coding Agents with Salesforce Skills",
+            "kind": "integrate",
+            "effort": "hour",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Equip local coding CLI agents like Claude Code or Codex with specialized Salesforce platform skills. This allows agents to generate Apex, SOQL, and LWC code while following standardized enterprise execution workflows.",
+            "firstStep": "Run `npx skills add forcedotcom/sf-skills` to register the standalone agent skills into a compatible CLI agent runtime."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "zed-industries/gpui",
+        "owner": "zed-industries",
+        "name": "gpui",
+        "stars": 4260,
+        "language": "Python",
+        "pushedAt": "2026-12-10",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "Although GPUI is a high-performance GPU-accelerated UI library for Rust, it falls outside the profile's main interests. The profile emphasizes AI agent orchestration, Python developer utilities, career automation, and fintech systems rather than native desktop UI engines in Rust.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/zed-industries/gpui",
+        "useCases": [],
+        "useCaseNote": ""
+      }
+    ]
   }
 };
 
 // Non-enumerable metadata helpers for ergonomic access without polluting Object.keys()
 Object.defineProperty(window.REPORADAR_DIGESTS, 'dates', {
-  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09"],
+  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10"],
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestDate', {
-  value: "2026-12-09",
+  value: "2026-12-10",
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestActiveDate', {
-  value: "2026-12-09",
+  value: "2026-12-10",
   enumerable: false,
   configurable: true,
   writable: true

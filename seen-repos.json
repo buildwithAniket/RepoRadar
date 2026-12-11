@@ -125,6 +125,15 @@
     "stars_at_check": 7514,
     "verdict": "not-fit"
   },
+  "DietrichGebert/ponytail": {
+    "first_seen": "2026-12-11",
+    "last_checked": "2026-12-11",
+    "latest_release_at_check": "2026-10-29T03:11:08Z",
+    "profile_checked_against": "2026-12-11",
+    "reason": "This repository matches the profile's focus on coding agents and developer productivity, offering utilities to streamline and optimize code generation patterns for automated agentic development.",
+    "stars_at_check": 209113,
+    "verdict": "fit"
+  },
   "Donchitos/Claude-Code-Game-Studios": {
     "first_seen": "2026-10-30",
     "last_checked": "2026-10-30",
@@ -296,6 +305,15 @@
     "stars_at_check": 49652,
     "verdict": "fit"
   },
+  "KKKKhazix/khazix-skills": {
+    "first_seen": "2026-12-11",
+    "last_checked": "2026-12-11",
+    "latest_release_at_check": "2026-12-09T21:43:54Z",
+    "profile_checked_against": "2026-12-11",
+    "reason": "This repository aligns directly with the profile's core interest in AI Agents & LLM Orchestration by offering a suite of multi-agent skills and multi-model collaboration tools compatible with coding agents like Claude Code and Codex.",
+    "stars_at_check": 23397,
+    "verdict": "fit"
+  },
   "Kruk2/jasna": {
     "first_seen": "2026-10-19",
     "last_checked": "2026-10-19",
@@ -358,6 +376,15 @@
     "reason": "This repository is a Minecraft game launcher, which has no technical overlap with the profile's interest areas in AI agent orchestration, developer productivity utilities, fintech, or workflow automation.",
     "stars_at_check": 8792,
     "verdict": "not-fit"
+  },
+  "MervinPraison/PraisonAI": {
+    "first_seen": "2026-12-11",
+    "last_checked": "2026-12-11",
+    "latest_release_at_check": "2026-12-10T20:06:49Z",
+    "profile_checked_against": "2026-12-11",
+    "reason": "This project fits the profile's core focus on local AI agent runners and LLM orchestration frameworks by offering an open-source Python ecosystem for running private, offline multi-agent workflows.",
+    "stars_at_check": 9988,
+    "verdict": "fit"
   },
   "MichaelCade/90DaysOfDevOps": {
     "first_seen": "2026-11-05",
@@ -502,6 +529,15 @@
     "reason": "An essential utility for your AI agent stack. Providing agents with zero-fee, CLI-based access to real-time web data (Twitter, GitHub, etc.) is a force multiplier for automating job-search research and market monitoring.",
     "stars_at_check": 81687,
     "verdict": "fit"
+  },
+  "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
+    "first_seen": "2026-12-11",
+    "last_checked": "2026-12-11",
+    "latest_release_at_check": "2026-12-11T12:29:48Z",
+    "profile_checked_against": "2026-12-11",
+    "reason": "This repository falls completely outside the scope of the profile, as it is a gaming build planner for Path of Exile 2 with no relation to AI agents, workflow automation, FinTech, or developer tooling.",
+    "stars_at_check": 2062,
+    "verdict": "not-fit"
   },
   "PurpleDoubleD/locally-uncensored": {
     "first_seen": "2026-12-09",
@@ -2895,6 +2931,15 @@
     "profile_checked_against": "2026-11-11",
     "reason": "we-promise/sure aligns directly with the profile's focus area on FinTech & Global Wealth Systems. As an open-source personal finance application with significant community traction, it offers practical implementation patterns for financial tracking, multi-account management, and self-hosted wealth tooling, avoiding the exclusion criteria for superficial frontend toys.",
     "stars_at_check": 12334,
+    "verdict": "fit"
+  },
+  "weave-os/router": {
+    "first_seen": "2026-12-11",
+    "last_checked": "2026-12-11",
+    "latest_release_at_check": null,
+    "profile_checked_against": "2026-12-11",
+    "reason": "This repository is a strong fit for the profile's LLM orchestration focus area, serving as a low-latency model router designed to cut costs and optimize model selection within agentic workflows.",
+    "stars_at_check": 5937,
     "verdict": "fit"
   },
   "willfaust/Madeira": {

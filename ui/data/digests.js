@@ -223,9 +223,9 @@ window.REPORADAR_DIGESTS = {
         "id": "DietrichGebert/ponytail",
         "owner": "DietrichGebert",
         "name": "ponytail",
-        "stars": 122157,
+        "stars": 209113,
         "language": "Rust",
-        "pushedAt": "2026-09-03",
+        "pushedAt": "2026-10-29",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -10088,26 +10088,192 @@ window.REPORADAR_DIGESTS = {
         "useCaseNote": ""
       }
     ]
+  },
+  "2026-12-11": {
+    "date": "2026-12-11",
+    "evaluatedCount": 5,
+    "skippedCount": 10,
+    "stats": {
+      "fit": 4,
+      "maybe": 0,
+      "notFit": 1,
+      "total": 5
+    },
+    "summary": {
+      "evaluated": 5,
+      "skipped": 10,
+      "fit": 4,
+      "maybe": 0,
+      "notFit": 1,
+      "total": 5
+    },
+    "repos": [
+      {
+        "id": "KKKKhazix/khazix-skills",
+        "owner": "KKKKhazix",
+        "name": "khazix-skills",
+        "stars": 23397,
+        "language": "Markdown",
+        "pushedAt": "2026-12-09",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "This repository aligns directly with the profile's core interest in AI Agents & LLM Orchestration by offering a suite of multi-agent skills and multi-model collaboration tools compatible with coding agents like Claude Code and Codex.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/KKKKhazix/khazix-skills",
+        "useCases": [
+          {
+            "title": "Orchestrate multi-model reviews using agent-cast",
+            "kind": "integrate",
+            "effort": "hour",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Enhance local coding agent workflows by letting the primary agent invoke secondary local CLI models like Gemini CLI or Codex to critique code and independently generate parallel solutions. This mitigates single-model bias and prevents unchecked hallucinations during autonomous software engineering tasks.",
+            "firstStep": "Copy `agent-cast` into `~/.claude/skills/agent-cast/` and inspect `agent-cast/SKILL.md` to enable multi-model verification across local CLI models."
+          },
+          {
+            "title": "Automate task goal harnesses with leader",
+            "kind": "automate",
+            "effort": "hour",
+            "focus": "Developer Productivity & Tooling",
+            "pitch": "Generate explicit task specifications and strict negative constraints before launching long-running agent cycles. This prevents autonomous agents from taking lazy shortcuts or breaking project assumptions during overnight execution sessions.",
+            "firstStep": "Install `leader` into `~/.agents/skills/leader/` and prompt the primary coding agent with `/goal` to synthesize execution boundaries before launching autonomous tasks."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "MervinPraison/PraisonAI",
+        "owner": "MervinPraison",
+        "name": "PraisonAI",
+        "stars": 9988,
+        "language": "Python",
+        "pushedAt": "2026-12-10",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "This project fits the profile's core focus on local AI agent runners and LLM orchestration frameworks by offering an open-source Python ecosystem for running private, offline multi-agent workflows.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/MervinPraison/PraisonAI",
+        "useCases": [
+          {
+            "title": "Build offline agent workflows using Ollama",
+            "kind": "build",
+            "effort": "weekend",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Construct private, local agent pipelines that run entirely offline without reliance on external cloud LLM APIs. This allows the profile to prototype autonomous agent runners with zero API keys or data leakage.",
+            "firstStep": "Run `ollama pull llama3.2` and instantiate `Agent(instructions=\"You are a helpful assistant.\", model=\"ollama/llama3.2\")` from `praisonai`."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "DietrichGebert/ponytail",
+        "owner": "DietrichGebert",
+        "name": "ponytail",
+        "stars": 209113,
+        "language": "Rust",
+        "pushedAt": "2026-10-29",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "This repository matches the profile's focus on coding agents and developer productivity, offering utilities to streamline and optimize code generation patterns for automated agentic development.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/DietrichGebert/ponytail",
+        "useCases": [
+          {
+            "title": "Audit RepoRadar pipeline for redundant logic",
+            "kind": "integrate",
+            "effort": "hour",
+            "focus": "RepoRadar",
+            "pitch": "Run Ponytail's audit mechanism on the profile's RepoRadar Python scripts to identify bloated data transformation patterns and missing test paths. This ensures the daily repo scraping and report generation pipeline remains lightweight and resilient to runtime errors.",
+            "firstStep": "Run `/ponytail-audit` on the RepoRadar codebase to receive a prioritized list of code reductions and structural improvements."
+          },
+          {
+            "title": "Review coding agent diffs for missing tests",
+            "kind": "automate",
+            "effort": "hour",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Integrate Ponytail's code review capability into local agent workflows to check modified code against untouched files in the repository. This automatically catches breaking changes and security vulnerabilities before LLM-generated code gets merged.",
+            "firstStep": "Execute `/ponytail-review` within your Claude Code agent workflow to inspect changes across your active feature branch."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "weave-os/router",
+        "owner": "weave-os",
+        "name": "router",
+        "stars": 5937,
+        "language": "Unknown",
+        "pushedAt": "2026-12-11",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "This repository is a strong fit for the profile's LLM orchestration focus area, serving as a low-latency model router designed to cut costs and optimize model selection within agentic workflows.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/weave-os/router",
+        "useCases": [
+          {
+            "title": "Route RepoRadar LLM calls to cut prompt costs",
+            "kind": "integrate",
+            "effort": "hour",
+            "focus": "RepoRadar",
+            "pitch": "Replace RepoRadar's direct Gemini REST API calls and manual fallback chain with Weave Router's unified model endpoints. This automatically selects optimal models for repo evaluation while keeping prompt pipelines clean.",
+            "firstStep": "Run `make full-setup` to spin up the router locally, then update RepoRadar's request pipeline to point to `http://localhost:8080/v1/chat/completions` using a generated `rk_...` token."
+          },
+          {
+            "title": "Automate cost-optimized CLI coding agent routing",
+            "kind": "automate",
+            "effort": "hour",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Configure CLI agents such as Codex or Claude Code to automatically route prompt turns through a local router proxy. This optimizes model selection per query to reduce overall provider API spending without altering agent workflows.",
+            "firstStep": "Execute `npx @weave-os/router --codex --local` after populating `.env.local` with provider API keys to bind Codex to your local router."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+        "owner": "PathOfBuildingCommunity",
+        "name": "PathOfBuilding-PoE2",
+        "stars": 2062,
+        "language": "Unknown",
+        "pushedAt": "2026-12-11",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "This repository falls completely outside the scope of the profile, as it is a gaming build planner for Path of Exile 2 with no relation to AI agents, workflow automation, FinTech, or developer tooling.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+        "useCases": [],
+        "useCaseNote": ""
+      }
+    ]
   }
 };
 
 // Non-enumerable metadata helpers for ergonomic access without polluting Object.keys()
 Object.defineProperty(window.REPORADAR_DIGESTS, 'dates', {
-  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10"],
+  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11"],
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestDate', {
-  value: "2026-12-10",
+  value: "2026-12-11",
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestActiveDate', {
-  value: "2026-12-10",
+  value: "2026-12-11",
   enumerable: false,
   configurable: true,
   writable: true

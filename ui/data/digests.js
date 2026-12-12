@@ -10254,26 +10254,98 @@ window.REPORADAR_DIGESTS = {
         "useCaseNote": ""
       }
     ]
+  },
+  "2026-12-12": {
+    "date": "2026-12-12",
+    "evaluatedCount": 2,
+    "skippedCount": 10,
+    "stats": {
+      "fit": 1,
+      "maybe": 0,
+      "notFit": 1,
+      "total": 2
+    },
+    "summary": {
+      "evaluated": 2,
+      "skipped": 10,
+      "fit": 1,
+      "maybe": 0,
+      "notFit": 1,
+      "total": 2
+    },
+    "repos": [
+      {
+        "id": "BaaRai/ARTEX",
+        "owner": "BaaRai",
+        "name": "ARTEX",
+        "stars": 38785,
+        "language": "Unknown",
+        "pushedAt": "2026-12-01",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "BaaRai/ARTEX aligns directly with the profile's primary focus on AI Agents and LLM Orchestration. As a self-hosted, model-agnostic autonomous penetration testing agent system, it showcases complex agentic workflows, autonomous tool execution, and evidence-backed decision loops, making it a strong fit for exploring practical multi-agent systems.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/BaaRai/ARTEX",
+        "useCases": [
+          {
+            "title": "Study dual-graph architecture for LLM agent state tracking",
+            "kind": "learn",
+            "effort": "weekend",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Examine how ARTEX decouples target domain state from execution history using linked graphs to maintain evidence trails and avoid context pollution in multi-agent workflows.",
+            "firstStep": "Clone the repository and run `docker compose up -d` to explore the dual-graph visualization in the web panel at `http://localhost:8787`."
+          },
+          {
+            "title": "Automate resilient LLM worker rotation across task queues",
+            "kind": "automate",
+            "effort": "hour",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Configure concurrent multi-LLM provider fallback chains across autonomous worker intents to prevent rate-limiting halts and single-provider downtime.",
+            "firstStep": "Configure worker task parameters by issuing a `PUT /api/tasks/{id}/llm` request containing `llm_rotate: true` and an array of `llm_profile_ids`."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "twobirdsfly/Hentai-Park",
+        "owner": "twobirdsfly",
+        "name": "Hentai-Park",
+        "stars": 9442,
+        "language": "Unknown",
+        "pushedAt": "2026-12-05",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "twobirdsfly/Hentai-Park is a cross-platform media aggregation client focused on adult content playback and downloads. It lacks backend architectural innovation, AI agent components, developer utilities, or financial engineering logic, falling completely outside all focus areas defined in the profile.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/twobirdsfly/Hentai-Park",
+        "useCases": [],
+        "useCaseNote": ""
+      }
+    ]
   }
 };
 
 // Non-enumerable metadata helpers for ergonomic access without polluting Object.keys()
 Object.defineProperty(window.REPORADAR_DIGESTS, 'dates', {
-  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11"],
+  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12"],
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestDate', {
-  value: "2026-12-11",
+  value: "2026-12-12",
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestActiveDate', {
-  value: "2026-12-11",
+  value: "2026-12-12",
   enumerable: false,
   configurable: true,
   writable: true

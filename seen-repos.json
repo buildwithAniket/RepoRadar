@@ -35,6 +35,15 @@
     "stars_at_check": 3378,
     "verdict": "not-fit"
   },
+  "BaaRai/ARTEX": {
+    "first_seen": "2026-12-12",
+    "last_checked": "2026-12-12",
+    "latest_release_at_check": "2026-12-01T03:31:36Z",
+    "profile_checked_against": "2026-12-12",
+    "reason": "BaaRai/ARTEX aligns directly with the profile's primary focus on AI Agents and LLM Orchestration. As a self-hosted, model-agnostic autonomous penetration testing agent system, it showcases complex agentic workflows, autonomous tool execution, and evidence-backed decision loops, making it a strong fit for exploring practical multi-agent systems.",
+    "stars_at_check": 38785,
+    "verdict": "fit"
+  },
   "BerriAI/litellm": {
     "first_seen": "2026-10-10",
     "last_checked": "2026-10-10",
@@ -2833,6 +2842,15 @@
     "reason": "Twenty is an open-source, AI-designed CRM with modern workflow orchestration and relational pipeline capabilities. Although its primary domain is customer relationship management rather than talent tracking or algorithmic finance, its extensible AI-native pipeline architecture overlaps sufficiently with the profile's workflow automation interests to warrant consideration.",
     "stars_at_check": 59379,
     "verdict": "maybe"
+  },
+  "twobirdsfly/Hentai-Park": {
+    "first_seen": "2026-12-12",
+    "last_checked": "2026-12-12",
+    "latest_release_at_check": "2026-12-05T19:42:57Z",
+    "profile_checked_against": "2026-12-12",
+    "reason": "twobirdsfly/Hentai-Park is a cross-platform media aggregation client focused on adult content playback and downloads. It lacks backend architectural innovation, AI agent components, developer utilities, or financial engineering logic, falling completely outside all focus areas defined in the profile.",
+    "stars_at_check": 9442,
+    "verdict": "not-fit"
   },
   "twostraws/SwiftUI-Agent-Skill": {
     "first_seen": "2026-10-10",

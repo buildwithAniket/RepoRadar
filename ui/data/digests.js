@@ -10326,26 +10326,150 @@ window.REPORADAR_DIGESTS = {
         "useCaseNote": ""
       }
     ]
+  },
+  "2026-12-13": {
+    "date": "2026-12-13",
+    "evaluatedCount": 4,
+    "skippedCount": 8,
+    "stats": {
+      "fit": 2,
+      "maybe": 1,
+      "notFit": 1,
+      "total": 4
+    },
+    "summary": {
+      "evaluated": 4,
+      "skipped": 8,
+      "fit": 2,
+      "maybe": 1,
+      "notFit": 1,
+      "total": 4
+    },
+    "repos": [
+      {
+        "id": "KeygraphHQ/shannon",
+        "owner": "KeygraphHQ",
+        "name": "shannon",
+        "stars": 53187,
+        "language": "Unknown",
+        "pushedAt": "2026-12-02",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "This repository aligns directly with the profile's interest in autonomous multi-agent systems and advanced LLM orchestration by implementing an AI-driven penetration testing framework capable of executing complex code analysis and real-world exploits.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/KeygraphHQ/shannon",
+        "useCases": [
+          {
+            "title": "Automate security testing in release pipelines",
+            "kind": "automate",
+            "effort": "hour",
+            "focus": "Developer Productivity & Tooling",
+            "pitch": "Integrate autonomous penetration testing into staging environments to catch vulnerabilities continuously at the cadence code actually ships, reducing reliance on annual manual audits.",
+            "firstStep": "Run `npx @keygraph/shannon@latest` to launch the interactive setup and guide the first penetration test."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "AlexsJones/llmfit",
+        "owner": "AlexsJones",
+        "name": "llmfit",
+        "stars": 40047,
+        "language": "Unknown",
+        "pushedAt": "2026-12-13",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "This project fits the developer productivity and local AI infrastructure focus areas, providing a practical CLI utility to benchmark and evaluate large language models across multiple providers based on local hardware capabilities.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/AlexsJones/llmfit",
+        "useCases": [
+          {
+            "title": "Size local agent model runtimes",
+            "kind": "integrate",
+            "effort": "hour",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Query llmfit's endpoints before initializing local agents to dynamically choose model quantizations that fit within available host VRAM. This prevents out-of-memory failures when spinning up local LLM backends like Ollama or llama.cpp for agent workflows.",
+            "firstStep": "Run `uvx llmfit` to verify local hardware detection, then test calling `/api/v1/models` to parse model fit ratings programmatically."
+          },
+          {
+            "title": "Plan cluster layouts for model serving",
+            "kind": "automate",
+            "effort": "hour",
+            "focus": "Developer Productivity & Tooling",
+            "pitch": "Automate tensor and pipeline parallel layout calculations across Kubernetes GPU clusters before deploying vLLM instances. This replaces manual memory math with direct variant ranking and concurrent session estimation.",
+            "firstStep": "Run `llmfit cluster init --kubernetes` against a cluster context, then run `llmfit cluster plan <family>` to inspect recommended GPU sharding layouts."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "antoniaci/blackbird",
+        "owner": "antoniaci",
+        "name": "blackbird",
+        "stars": 10643,
+        "language": "Unknown",
+        "pushedAt": "2026-12-13",
+        "confidence": "medium",
+        "verdict": "maybe",
+        "verdictLabel": "UNDER REVIEW",
+        "reason": "While this OSINT tool touches upon automated reconnaissance workflows, it represents a standard utility rather than an advanced AI agent system or core developer workflow automation matching the primary pillars of the profile.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/antoniaci/blackbird",
+        "useCases": [
+          {
+            "title": "Automate candidate footprint checks during vetting",
+            "kind": "automate",
+            "effort": "hour",
+            "focus": "Career-Ops & Workflow Automation",
+            "pitch": "Integrate username and email tracking pipelines into talent discovery workflows to quickly aggregate professional public footprint data. This reduces manual reconnaissance time when verifying developer identities and social profiles during candidate pipelines.",
+            "firstStep": "Run `python blackbird.py --username johndoe` to verify account lookup behavior locally."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "abhinavxd/libredesk",
+        "owner": "abhinavxd",
+        "name": "libredesk",
+        "stars": 3926,
+        "language": "Unknown",
+        "pushedAt": "2026-12-02",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "This repository is a self-hosted customer support platform in a single binary, which falls outside the profile's core focus areas of AI agents, fintech systems, career-ops automation, and advanced developer productivity tooling.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/abhinavxd/libredesk",
+        "useCases": [],
+        "useCaseNote": ""
+      }
+    ]
   }
 };
 
 // Non-enumerable metadata helpers for ergonomic access without polluting Object.keys()
 Object.defineProperty(window.REPORADAR_DIGESTS, 'dates', {
-  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12"],
+  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13"],
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestDate', {
-  value: "2026-12-12",
+  value: "2026-12-13",
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestActiveDate', {
-  value: "2026-12-12",
+  value: "2026-12-13",
   enumerable: false,
   configurable: true,
   writable: true

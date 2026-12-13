@@ -17,6 +17,15 @@
     "stars_at_check": 21357,
     "verdict": "fit"
   },
+  "AlexsJones/llmfit": {
+    "first_seen": "2026-12-13",
+    "last_checked": "2026-12-13",
+    "latest_release_at_check": "2026-12-13T13:11:33Z",
+    "profile_checked_against": "2026-12-13",
+    "reason": "This project fits the developer productivity and local AI infrastructure focus areas, providing a practical CLI utility to benchmark and evaluate large language models across multiple providers based on local hardware capabilities.",
+    "stars_at_check": 40047,
+    "verdict": "fit"
+  },
   "Alishahryar1/free-claude-code": {
     "first_seen": "2026-10-13",
     "last_checked": "2026-10-13",
@@ -321,6 +330,15 @@
     "profile_checked_against": "2026-12-11",
     "reason": "This repository aligns directly with the profile's core interest in AI Agents & LLM Orchestration by offering a suite of multi-agent skills and multi-model collaboration tools compatible with coding agents like Claude Code and Codex.",
     "stars_at_check": 23397,
+    "verdict": "fit"
+  },
+  "KeygraphHQ/shannon": {
+    "first_seen": "2026-12-13",
+    "last_checked": "2026-12-13",
+    "latest_release_at_check": "2026-12-02T09:11:26Z",
+    "profile_checked_against": "2026-12-13",
+    "reason": "This repository aligns directly with the profile's interest in autonomous multi-agent systems and advanced LLM orchestration by implementing an AI-driven penetration testing framework capable of executing complex code analysis and real-world exploits.",
+    "stars_at_check": 53187,
     "verdict": "fit"
   },
   "Kruk2/jasna": {
@@ -764,6 +782,15 @@
     "stars_at_check": 69357,
     "verdict": "fit"
   },
+  "abhinavxd/libredesk": {
+    "first_seen": "2026-12-13",
+    "last_checked": "2026-12-13",
+    "latest_release_at_check": "2026-12-02T18:11:08Z",
+    "profile_checked_against": "2026-12-13",
+    "reason": "This repository is a self-hosted customer support platform in a single binary, which falls outside the profile's core focus areas of AI agents, fintech systems, career-ops automation, and advanced developer productivity tooling.",
+    "stars_at_check": 3926,
+    "verdict": "not-fit"
+  },
   "abue-ammar/tinycast": {
     "first_seen": "2026-09-17",
     "last_checked": "2026-09-17",
@@ -961,6 +988,15 @@
     "reason": "This repository is a local inference engine for DeepSeek models optimized for Metal, CUDA, and ROCm. It aligns well with the profile's interest in local agent runners, high-performance systems, and developer productivity tooling for running LLMs locally.",
     "stars_at_check": 23505,
     "verdict": "fit"
+  },
+  "antoniaci/blackbird": {
+    "first_seen": "2026-12-13",
+    "last_checked": "2026-12-13",
+    "latest_release_at_check": null,
+    "profile_checked_against": "2026-12-13",
+    "reason": "While this OSINT tool touches upon automated reconnaissance workflows, it represents a standard utility rather than an advanced AI agent system or core developer workflow automation matching the primary pillars of the profile.",
+    "stars_at_check": 10643,
+    "verdict": "maybe"
   },
   "appwrite/appwrite": {
     "first_seen": "2026-11-19",

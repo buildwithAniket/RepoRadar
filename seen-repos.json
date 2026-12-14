@@ -224,6 +224,15 @@
     "stars_at_check": 5402,
     "verdict": "not-fit"
   },
+  "Genymobile/scrcpy": {
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "latest_release_at_check": "2026-12-11T23:53:47Z",
+    "profile_checked_against": "2026-12-14",
+    "reason": "This utility focuses on displaying and controlling Android devices, which does not intersect with the core focus areas of AI agents, workflow automation, FinTech, or high-performance Python development systems.",
+    "stars_at_check": 157626,
+    "verdict": "not-fit"
+  },
   "GoogleChrome/modern-web-guidance-src": {
     "first_seen": "2026-11-12",
     "last_checked": "2026-11-14",
@@ -1709,6 +1718,15 @@
     "stars_at_check": 6246,
     "verdict": "maybe"
   },
+  "horizon-rust/horizon": {
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "latest_release_at_check": "2026-10-28T20:57:32Z",
+    "profile_checked_against": "2026-12-14",
+    "reason": "This repository is a game rewrite in Rust, which falls completely outside the profile's focus areas of AI agents, workflow automation, FinTech, and developer productivity tooling.",
+    "stars_at_check": 12554,
+    "verdict": "not-fit"
+  },
   "huggingface/transformers": {
     "first_seen": "2026-09-15",
     "last_checked": "2026-10-11",
@@ -2303,6 +2321,24 @@
     "stars_at_check": 11979,
     "verdict": "fit"
   },
+  "openai/openai-cookbook": {
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "latest_release_at_check": null,
+    "profile_checked_against": "2026-12-14",
+    "reason": "While it offers valuable guides and examples for LLM API integration, it leans toward educational guides rather than architectural innovation or autonomous systems, though it remains useful for general LLM orchestration design.",
+    "stars_at_check": 78009,
+    "verdict": "maybe"
+  },
+  "openai/skills": {
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "latest_release_at_check": null,
+    "profile_checked_against": "2026-12-14",
+    "reason": "This repository provides a skills catalog specifically designed for coding assistants like Codex, aligning directly with the profile's core interest in AI agents, coding agents, and LLM orchestration.",
+    "stars_at_check": 29739,
+    "verdict": "fit"
+  },
   "openbao/openbao": {
     "first_seen": "2026-09-25",
     "last_checked": "2026-09-26",
@@ -2472,6 +2508,15 @@
     "profile_checked_against": "2026-10-11",
     "reason": "PyTorch is an underlying deep learning tensor and neural network library. While vital to machine learning infrastructure, it lies well outside the profile's specific focus on LLM agent orchestration, career-ops pipelines, and fintech tooling.",
     "stars_at_check": 104220,
+    "verdict": "not-fit"
+  },
+  "qbittorrent/qBittorrent": {
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "latest_release_at_check": "2026-11-24T08:51:57Z",
+    "profile_checked_against": "2026-12-14",
+    "reason": "As a classic BitTorrent client, this project has no relevance to the profile's primary focus areas spanning AI orchestration, career automation, financial technology, or advanced developer tooling.",
+    "stars_at_check": 42532,
     "verdict": "not-fit"
   },
   "rails/rails": {

@@ -10450,26 +10450,150 @@ window.REPORADAR_DIGESTS = {
         "useCaseNote": ""
       }
     ]
+  },
+  "2026-12-14": {
+    "date": "2026-12-14",
+    "evaluatedCount": 5,
+    "skippedCount": 8,
+    "stats": {
+      "fit": 1,
+      "maybe": 1,
+      "notFit": 3,
+      "total": 5
+    },
+    "summary": {
+      "evaluated": 5,
+      "skipped": 8,
+      "fit": 1,
+      "maybe": 1,
+      "notFit": 3,
+      "total": 5
+    },
+    "repos": [
+      {
+        "id": "openai/skills",
+        "owner": "openai",
+        "name": "skills",
+        "stars": 29739,
+        "language": "Markdown",
+        "pushedAt": "2026-12-14",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "This repository provides a skills catalog specifically designed for coding assistants like Codex, aligning directly with the profile's core interest in AI agents, coding agents, and LLM orchestration.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/openai/skills",
+        "useCases": [
+          {
+            "title": "Explore experimental agent capability patterns",
+            "kind": "learn",
+            "effort": "hour",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Study how instructions, scripts, and resources are packaged for coding agents, providing design patterns applicable to the profile's LLM orchestration projects.",
+            "firstStep": "Inspect folders within the `skills/.experimental/` directory to review the structure of custom skills."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "openai/openai-cookbook",
+        "owner": "openai",
+        "name": "openai-cookbook",
+        "stars": 78009,
+        "language": "Unknown",
+        "pushedAt": "2026-12-14",
+        "confidence": "medium",
+        "verdict": "maybe",
+        "verdictLabel": "UNDER REVIEW",
+        "reason": "While it offers valuable guides and examples for LLM API integration, it leans toward educational guides rather than architectural innovation or autonomous systems, though it remains useful for general LLM orchestration design.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/openai/openai-cookbook",
+        "useCases": [
+          {
+            "title": "Explore LLM API integration patterns",
+            "kind": "learn",
+            "effort": "hour",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Review practical examples to improve prompt construction and API usage patterns, supporting more robust orchestration design. It matters because clean API integration is fundamental to building reliable multi-agent systems.",
+            "firstStep": "Set an environment variable called `OPENAI_API_KEY` with your API key."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "horizon-rust/horizon",
+        "owner": "horizon-rust",
+        "name": "horizon",
+        "stars": 12554,
+        "language": "Rust",
+        "pushedAt": "2026-10-28",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "This repository is a game rewrite in Rust, which falls completely outside the profile's focus areas of AI agents, workflow automation, FinTech, and developer productivity tooling.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/horizon-rust/horizon",
+        "useCases": [],
+        "useCaseNote": ""
+      },
+      {
+        "id": "qbittorrent/qBittorrent",
+        "owner": "qbittorrent",
+        "name": "qBittorrent",
+        "stars": 42532,
+        "language": "Unknown",
+        "pushedAt": "2026-11-24",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "As a classic BitTorrent client, this project has no relevance to the profile's primary focus areas spanning AI orchestration, career automation, financial technology, or advanced developer tooling.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/qbittorrent/qBittorrent",
+        "useCases": [],
+        "useCaseNote": ""
+      },
+      {
+        "id": "Genymobile/scrcpy",
+        "owner": "Genymobile",
+        "name": "scrcpy",
+        "stars": 157626,
+        "language": "Python",
+        "pushedAt": "2026-12-11",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "This utility focuses on displaying and controlling Android devices, which does not intersect with the core focus areas of AI agents, workflow automation, FinTech, or high-performance Python development systems.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/Genymobile/scrcpy",
+        "useCases": [],
+        "useCaseNote": ""
+      }
+    ]
   }
 };
 
 // Non-enumerable metadata helpers for ergonomic access without polluting Object.keys()
 Object.defineProperty(window.REPORADAR_DIGESTS, 'dates', {
-  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13"],
+  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14"],
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestDate', {
-  value: "2026-12-13",
+  value: "2026-12-14",
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestActiveDate', {
-  value: "2026-12-13",
+  value: "2026-12-14",
   enumerable: false,
   configurable: true,
   writable: true

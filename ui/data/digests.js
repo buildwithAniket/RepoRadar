@@ -552,7 +552,7 @@ window.REPORADAR_DIGESTS = {
         "name": "colibri",
         "stars": 32714,
         "language": "C",
-        "pushedAt": "2026-09-13",
+        "pushedAt": "2026-09-15",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -586,7 +586,7 @@ window.REPORADAR_DIGESTS = {
         "name": "Agent-Reach",
         "stars": 81687,
         "language": "Python",
-        "pushedAt": "2026-06-11",
+        "pushedAt": "2026-09-15",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -620,7 +620,7 @@ window.REPORADAR_DIGESTS = {
         "name": "oh-my-hermes",
         "stars": 2272,
         "language": "Python",
-        "pushedAt": "2026-09-12",
+        "pushedAt": "2026-09-15",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -637,7 +637,7 @@ window.REPORADAR_DIGESTS = {
         "name": "TradingAgents",
         "stars": 106402,
         "language": "Python",
-        "pushedAt": "2026-08-31",
+        "pushedAt": "2026-09-15",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -654,7 +654,7 @@ window.REPORADAR_DIGESTS = {
         "name": "agent-skills",
         "stars": 6189,
         "language": "TypeScript",
-        "pushedAt": "2026-09-10",
+        "pushedAt": "2026-09-15",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -671,7 +671,7 @@ window.REPORADAR_DIGESTS = {
         "name": "Claude-Red",
         "stars": 5028,
         "language": "Python",
-        "pushedAt": "2026-08-30",
+        "pushedAt": "2026-09-15",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -688,7 +688,7 @@ window.REPORADAR_DIGESTS = {
         "name": "MiroFish",
         "stars": 73464,
         "language": "Python",
-        "pushedAt": "2026-03-07",
+        "pushedAt": "2026-09-15",
         "confidence": "medium",
         "verdict": "maybe",
         "verdictLabel": "UNDER REVIEW",
@@ -705,7 +705,7 @@ window.REPORADAR_DIGESTS = {
         "name": "vaultwarden",
         "stars": 67602,
         "language": "Rust",
-        "pushedAt": "2026-09-13",
+        "pushedAt": "2026-09-15",
         "confidence": "medium",
         "verdict": "maybe",
         "verdictLabel": "UNDER REVIEW",
@@ -739,7 +739,7 @@ window.REPORADAR_DIGESTS = {
         "name": "ever-gauzy",
         "stars": 6179,
         "language": "TypeScript",
-        "pushedAt": "2026-07-04",
+        "pushedAt": "2026-09-15",
         "confidence": "medium",
         "verdict": "maybe",
         "verdictLabel": "UNDER REVIEW",
@@ -756,7 +756,7 @@ window.REPORADAR_DIGESTS = {
         "name": "project-nomad",
         "stars": 37050,
         "language": "Go",
-        "pushedAt": "2026-09-02",
+        "pushedAt": "2026-09-15",
         "confidence": "medium",
         "verdict": "maybe",
         "verdictLabel": "UNDER REVIEW",
@@ -773,7 +773,7 @@ window.REPORADAR_DIGESTS = {
         "name": "YuE",
         "stars": 8699,
         "language": "Python",
-        "pushedAt": "2026-09-09",
+        "pushedAt": "2026-09-15",
         "confidence": "low",
         "verdict": "not-fit",
         "verdictLabel": "ARCHIVED / PASS",
@@ -790,7 +790,7 @@ window.REPORADAR_DIGESTS = {
         "name": "localsend",
         "stars": 91525,
         "language": "Dart",
-        "pushedAt": "2026-08-21",
+        "pushedAt": "2026-09-15",
         "confidence": "low",
         "verdict": "not-fit",
         "verdictLabel": "ARCHIVED / PASS",
@@ -841,7 +841,7 @@ window.REPORADAR_DIGESTS = {
         "name": "flowsint",
         "stars": 8485,
         "language": "Go",
-        "pushedAt": "2026-08-26",
+        "pushedAt": "2026-09-15",
         "confidence": "low",
         "verdict": "not-fit",
         "verdictLabel": "ARCHIVED / PASS",
@@ -858,7 +858,7 @@ window.REPORADAR_DIGESTS = {
         "name": "opendisplay",
         "stars": 3763,
         "language": "C++",
-        "pushedAt": "2026-09-01",
+        "pushedAt": "2026-09-15",
         "confidence": "low",
         "verdict": "not-fit",
         "verdictLabel": "ARCHIVED / PASS",
@@ -9134,7 +9134,7 @@ window.REPORADAR_DIGESTS = {
         "id": "BitterSecurity/Decepticon",
         "owner": "BitterSecurity",
         "name": "Decepticon",
-        "stars": 7392,
+        "stars": 15717,
         "language": "Unknown",
         "pushedAt": "2026-10-28",
         "confidence": "high",
@@ -10574,26 +10574,115 @@ window.REPORADAR_DIGESTS = {
         "useCaseNote": ""
       }
     ]
+  },
+  "2026-12-15": {
+    "date": "2026-12-15",
+    "evaluatedCount": 3,
+    "skippedCount": 8,
+    "stats": {
+      "fit": 1,
+      "maybe": 0,
+      "notFit": 2,
+      "total": 3
+    },
+    "summary": {
+      "evaluated": 3,
+      "skipped": 8,
+      "fit": 1,
+      "maybe": 0,
+      "notFit": 2,
+      "total": 3
+    },
+    "repos": [
+      {
+        "id": "BitterSecurity/Decepticon",
+        "owner": "BitterSecurity",
+        "name": "Decepticon",
+        "stars": 15717,
+        "language": "Unknown",
+        "pushedAt": "2026-10-28",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "This repository aligns directly with the profile's interest in autonomous multi-agent systems and advanced LLM orchestration by implementing an autonomous hacking agent for red teaming. The sophisticated execution of goal-driven agent loops makes it a high-value candidate for tracking emerging paradigms in agentic automation.",
+        "classification": "resurfaced",
+        "topics": [],
+        "url": "https://github.com/BitterSecurity/Decepticon",
+        "useCases": [
+          {
+            "title": "Integrate Decepticon MCP Server with Coding Agents",
+            "kind": "integrate",
+            "effort": "hour",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Expose Decepticon's security toolset directly to local coding assistants like Claude Code or Codex via MCP. This allows LLM agent runners to leverage Decepticon's environment tools and operator guides during development.",
+            "firstStep": "Execute `claude mcp add --scope user decepticon -- decepticon mcp serve` to register the MCP server with Claude Code after running `decepticon`."
+          },
+          {
+            "title": "Build Custom Agent Workflows with the Python SDK",
+            "kind": "build",
+            "effort": "weekend",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Construct custom multi-agent orchestrators using Decepticon's Python SDK, routing calls through LiteLLM proxies and sandbox execution engines. This enables exploring LangGraph middleware, attack chain graphs, and declarative plugin extensions.",
+            "firstStep": "Install the SDK via `pip install \"decepticon[neo4j]\"` and follow `docs/library-usage.md` to configure custom `PluginBundle` plugins."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "danieldaeschle/rusty-teams",
+        "owner": "danieldaeschle",
+        "name": "rusty-teams",
+        "stars": 1754,
+        "language": "Rust",
+        "pushedAt": "2026-12-15",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "While the project showcases high-performance systems development in Rust, it is a desktop chat client that does not intersect with the core focus areas of AI agents, fintech systems, developer productivity workflows, or career-ops automation outlined in the profile.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/danieldaeschle/rusty-teams",
+        "useCases": [],
+        "useCaseNote": ""
+      },
+      {
+        "id": "openai/plugins",
+        "owner": "openai",
+        "name": "plugins",
+        "stars": 9107,
+        "language": "Unknown",
+        "pushedAt": "2026-12-15",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "This repository represents a legacy or deprecated pattern for tool integration without active architectural innovation or custom logic matching the profile's modern focus on autonomous agent runners and structured orchestration frameworks.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/openai/plugins",
+        "useCases": [],
+        "useCaseNote": ""
+      }
+    ]
   }
 };
 
 // Non-enumerable metadata helpers for ergonomic access without polluting Object.keys()
 Object.defineProperty(window.REPORADAR_DIGESTS, 'dates', {
-  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14"],
+  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15"],
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestDate', {
-  value: "2026-12-14",
+  value: "2026-12-15",
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestActiveDate', {
-  value: "2026-12-14",
+  value: "2026-12-15",
   enumerable: false,
   configurable: true,
   writable: true

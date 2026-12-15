@@ -1,13 +1,4 @@
 {
-  "666ghj/MiroFish": {
-    "first_seen": "2026-09-15",
-    "last_checked": "2026-09-15",
-    "latest_release_at_check": "2026-03-07T13:45:58Z",
-    "profile_checked_against": "2026-09-15",
-    "reason": "The swarm intelligence engine is intriguing for multi-agent systems, but the documentation and practical application for software engineering workflows remain unclear compared to more specialized agent frameworks.",
-    "stars_at_check": 73464,
-    "verdict": "maybe"
-  },
   "AgriciDaniel/claude-seo": {
     "first_seen": "2026-10-26",
     "last_checked": "2026-10-26",
@@ -64,11 +55,11 @@
   },
   "BitterSecurity/Decepticon": {
     "first_seen": "2026-12-05",
-    "last_checked": "2026-12-05",
+    "last_checked": "2026-12-15",
     "latest_release_at_check": "2026-10-28T05:56:43Z",
-    "profile_checked_against": "2026-12-05",
-    "reason": "Strongly aligns with the profile's focus on autonomous multi-agent systems and agent runners. It applies agentic loops and decision-making pipelines directly to autonomous red-team and penetration testing workflows.",
-    "stars_at_check": 7392,
+    "profile_checked_against": "2026-12-15",
+    "reason": "This repository aligns directly with the profile's interest in autonomous multi-agent systems and advanced LLM orchestration by implementing an autonomous hacking agent for red teaming. The sophisticated execution of goal-driven agent loops makes it a high-value candidate for tracking emerging paradigms in agentic automation.",
+    "stars_at_check": 15717,
     "verdict": "fit"
   },
   "ChromeDevTools/chrome-devtools-mcp": {
@@ -115,15 +106,6 @@
     "reason": "OpenBot directly matches the profile's primary focus on AI Agents & LLM Orchestration and autonomous agent runners. Providing dedicated computer environments equipped with browsers, files, and deterministic action tracking for AI coworkers makes it a highly relevant architecture for robust agentic workflows and tooling.",
     "stars_at_check": 8361,
     "verdict": "fit"
-  },
-  "Crosstalk-Solutions/project-nomad": {
-    "first_seen": "2026-09-15",
-    "last_checked": "2026-09-15",
-    "latest_release_at_check": "2026-09-02T18:59:46Z",
-    "profile_checked_against": "2026-09-15",
-    "reason": "Interesting for offline-first knowledge management, but its utility for your specific career-ops or financial automation goals is currently limited.",
-    "stars_at_check": 37050,
-    "verdict": "maybe"
   },
   "D4Vinci/Scrapling": {
     "first_seen": "2026-11-03",
@@ -313,15 +295,6 @@
     "reason": "This repository lacks documentation and focuses on disc image manipulation, which does not intersect with any of the profile's primary focus areas in AI agents, workflow automation, FinTech, or modern developer productivity tooling.",
     "stars_at_check": 6878,
     "verdict": "not-fit"
-  },
-  "JustVugg/colibri": {
-    "first_seen": "2026-09-15",
-    "last_checked": "2026-09-15",
-    "latest_release_at_check": "2026-09-13T13:44:10Z",
-    "profile_checked_against": "2026-09-15",
-    "reason": "Highly relevant for your interest in high-performance local AI orchestration. The zero-dependency, C-based engine for streaming MoE models provides the architectural efficiency needed for running sophisticated agents on local hardware.",
-    "stars_at_check": 32714,
-    "verdict": "fit"
   },
   "K-Dense-AI/scientific-agent-skills": {
     "first_seen": "2026-08-28",
@@ -557,15 +530,6 @@
     "stars_at_check": 7003,
     "verdict": "fit"
   },
-  "Panniantong/Agent-Reach": {
-    "first_seen": "2026-09-15",
-    "last_checked": "2026-09-15",
-    "latest_release_at_check": "2026-06-11T12:29:59Z",
-    "profile_checked_against": "2026-09-15",
-    "reason": "An essential utility for your AI agent stack. Providing agents with zero-fee, CLI-based access to real-time web data (Twitter, GitHub, etc.) is a force multiplier for automating job-search research and market monitoring.",
-    "stars_at_check": 81687,
-    "verdict": "fit"
-  },
   "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
     "first_seen": "2026-12-11",
     "last_checked": "2026-12-11",
@@ -620,15 +584,6 @@
     "stars_at_check": 17833,
     "verdict": "not-fit"
   },
-  "SnailSploit/Claude-Red": {
-    "first_seen": "2026-09-15",
-    "last_checked": "2026-09-15",
-    "latest_release_at_check": "2026-08-30T11:02:25Z",
-    "profile_checked_against": "2026-09-15",
-    "reason": "Highly relevant for your interest in coding agents. By providing structured, expert-level methodology for Claude, it serves as a practical example of how to extend agent capabilities for specialized tasks.",
-    "stars_at_check": 5028,
-    "verdict": "fit"
-  },
   "Stremio/stremio-web": {
     "first_seen": "2026-10-06",
     "last_checked": "2026-10-06",
@@ -645,15 +600,6 @@
     "profile_checked_against": "2026-11-01",
     "reason": "This repository strongly fits the profile's focus on AI Agents & LLM Orchestration. It provides an open multi-agent framework for interactive environments, showcasing scalable agent coordination patterns relevant to modern agentic systems.",
     "stars_at_check": 42314,
-    "verdict": "fit"
-  },
-  "TauricResearch/TradingAgents": {
-    "first_seen": "2026-08-28",
-    "last_checked": "2026-09-15",
-    "latest_release_at_check": "2026-08-31T03:10:43Z",
-    "profile_checked_against": "2026-09-15",
-    "reason": "Remains a strong fit for your wealth-building and cross-border finance interests. The multi-agent approach to financial trading is a sophisticated application of the LLM orchestration frameworks you are currently tracking.",
-    "stars_at_check": 106402,
     "verdict": "fit"
   },
   "Tencent/BrowserSkill": {
@@ -1016,15 +962,6 @@
     "stars_at_check": 58362,
     "verdict": "maybe"
   },
-  "asgeirtj/system_prompts_leaks": {
-    "first_seen": "2026-09-15",
-    "last_checked": "2026-09-15",
-    "latest_release_at_check": null,
-    "profile_checked_against": "2026-09-15",
-    "reason": "High value for your interest in LLM orchestration. Accessing the system prompts of frontier models like Claude Code and Cursor is critical for reverse-engineering their behavior and building better custom agent workflows.",
-    "stars_at_check": 67020,
-    "verdict": "fit"
-  },
   "ashhart/TensorFold": {
     "first_seen": "2026-11-13",
     "last_checked": "2026-11-13",
@@ -1295,14 +1232,14 @@
     "stars_at_check": 19003,
     "verdict": "fit"
   },
-  "dani-garcia/vaultwarden": {
-    "first_seen": "2026-09-15",
-    "last_checked": "2026-09-15",
-    "latest_release_at_check": "2026-09-13T15:03:37Z",
-    "profile_checked_against": "2026-09-15",
-    "reason": "A solid self-hosted security tool, but it lacks direct integration with your primary interests in AI agents or career-ops automation.",
-    "stars_at_check": 67602,
-    "verdict": "maybe"
+  "danieldaeschle/rusty-teams": {
+    "first_seen": "2026-12-15",
+    "last_checked": "2026-12-15",
+    "latest_release_at_check": "2026-12-15T20:14:59Z",
+    "profile_checked_against": "2026-12-15",
+    "reason": "While the project showcases high-performance systems development in Rust, it is a desktop chat client that does not intersect with the core focus areas of AI agents, fintech systems, developer productivity workflows, or career-ops automation outlined in the profile.",
+    "stars_at_check": 1754,
+    "verdict": "not-fit"
   },
   "davila7/claude-code-templates": {
     "first_seen": "2026-09-22",
@@ -1420,15 +1357,6 @@
     "reason": "Aligns closely with Core Focus Area 2 (Career-Ops & Workflow Automation). While targeted at sales, its end-to-end autonomous pipeline for discovering prospects, verifying contacts, synthesizing personalized LLM outreach, and managing replies shares identical architecture with automated candidate sourcing and networking pipelines.",
     "stars_at_check": 9440,
     "verdict": "fit"
-  },
-  "ever-co/ever-gauzy": {
-    "first_seen": "2026-09-15",
-    "last_checked": "2026-09-15",
-    "latest_release_at_check": "2026-07-04T20:25:10Z",
-    "profile_checked_against": "2026-09-15",
-    "reason": "An extensive ERP/ATS platform. While it touches on career-ops (ATS), it is a massive, complex system that may be overkill for your specific goal of automating job-search pipelines.",
-    "stars_at_check": 6179,
-    "verdict": "maybe"
   },
   "expo/skills": {
     "first_seen": "2026-10-29",
@@ -1934,15 +1862,6 @@
     "stars_at_check": 25025,
     "verdict": "not-fit"
   },
-  "localsend/localsend": {
-    "first_seen": "2026-09-15",
-    "last_checked": "2026-09-15",
-    "latest_release_at_check": "2026-08-21T14:02:01Z",
-    "profile_checked_against": "2026-09-15",
-    "reason": "While a useful utility, it is a standalone file-transfer tool that does not contribute to your specific goals in AI orchestration, career automation, or financial tech.",
-    "stars_at_check": 91525,
-    "verdict": "not-fit"
-  },
   "louislam/uptime-kuma": {
     "first_seen": "2026-11-14",
     "last_checked": "2026-11-14",
@@ -2186,15 +2105,6 @@
     "stars_at_check": 218516,
     "verdict": "maybe"
   },
-  "multimodal-art-projection/YuE": {
-    "first_seen": "2026-09-15",
-    "last_checked": "2026-09-15",
-    "latest_release_at_check": "2026-09-09T19:10:05Z",
-    "profile_checked_against": "2026-09-15",
-    "reason": "While technically impressive, this focuses on music generation, which falls outside your core interests in coding agents, financial tech, and career automation.",
-    "stars_at_check": 8699,
-    "verdict": "not-fit"
-  },
   "mvanhorn/last30days-skill": {
     "first_seen": "2026-11-17",
     "last_checked": "2026-11-17",
@@ -2330,6 +2240,15 @@
     "stars_at_check": 78009,
     "verdict": "maybe"
   },
+  "openai/plugins": {
+    "first_seen": "2026-12-15",
+    "last_checked": "2026-12-15",
+    "latest_release_at_check": null,
+    "profile_checked_against": "2026-12-15",
+    "reason": "This repository represents a legacy or deprecated pattern for tool integration without active architectural innovation or custom logic matching the profile's modern focus on autonomous agent runners and structured orchestration frameworks.",
+    "stars_at_check": 9107,
+    "verdict": "not-fit"
+  },
   "openai/skills": {
     "first_seen": "2026-12-14",
     "last_checked": "2026-12-14",
@@ -2419,15 +2338,6 @@
     "reason": "Focused on improving AI agent outputs for design systems, this project connects loosely to coding agent guidance and developer workflow enhancement, though it leans more toward design guidelines than core LLM orchestration or backend tooling.",
     "stars_at_check": 73634,
     "verdict": "maybe"
-  },
-  "peetzweg/opendisplay": {
-    "first_seen": "2026-09-15",
-    "last_checked": "2026-09-15",
-    "latest_release_at_check": "2026-09-01T19:41:24Z",
-    "profile_checked_against": "2026-09-15",
-    "reason": "A hardware-focused productivity utility that does not involve the software engineering or AI automation workflows you are prioritizing.",
-    "stars_at_check": 3763,
-    "verdict": "not-fit"
   },
   "php/php-src": {
     "first_seen": "2026-10-23",
@@ -2572,24 +2482,6 @@
     "reason": "React is a foundational web frontend library, but general frontend UI frameworks fall outside the profile's focus areas, which target AI agent architectures, backend developer tooling, and workflow automation.",
     "stars_at_check": 252320,
     "verdict": "not-fit"
-  },
-  "reconurge/flowsint": {
-    "first_seen": "2026-09-15",
-    "last_checked": "2026-09-15",
-    "latest_release_at_check": "2026-08-26T07:56:39Z",
-    "profile_checked_against": "2026-09-15",
-    "reason": "Primarily focused on cybersecurity investigations; while high-performance, it does not align with your core interests in agent orchestration or wealth-building.",
-    "stars_at_check": 8485,
-    "verdict": "not-fit"
-  },
-  "rlaope/oh-my-hermes": {
-    "first_seen": "2026-09-15",
-    "last_checked": "2026-09-15",
-    "latest_release_at_check": "2026-09-12T02:21:19Z",
-    "profile_checked_against": "2026-09-15",
-    "reason": "Directly supports your interest in coding agents. As a plugin ecosystem for Hermes, it provides the long-term memory and workflow optimizations necessary to turn a basic coding agent into a high-productivity assistant.",
-    "stars_at_check": 2272,
-    "verdict": "fit"
   },
   "roboflow/supervision": {
     "first_seen": "2026-09-17",
@@ -2806,15 +2698,6 @@
     "reason": "Tailwind CSS is a general-purpose frontend styling framework. It falls outside the profile's core focus areas of AI agents, career automation, fintech, and Python/CLI developer productivity tools, offering no backend utility or LLM orchestration features.",
     "stars_at_check": 98601,
     "verdict": "not-fit"
-  },
-  "tech-leads-club/agent-skills": {
-    "first_seen": "2026-09-15",
-    "last_checked": "2026-09-15",
-    "latest_release_at_check": "2026-09-10T13:33:45Z",
-    "profile_checked_against": "2026-09-15",
-    "reason": "Highly relevant for your interest in coding agents. A secure, validated registry for agent skills is a critical piece of infrastructure for building reliable, production-ready autonomous coding pipelines.",
-    "stars_at_check": 6189,
-    "verdict": "fit"
   },
   "tensorflow/tensorflow": {
     "first_seen": "2026-10-11",

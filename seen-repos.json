@@ -728,6 +728,15 @@
     "stars_at_check": 9405,
     "verdict": "not-fit"
   },
+  "Zaneris/passenger": {
+    "first_seen": "2026-12-16",
+    "last_checked": "2026-12-16",
+    "latest_release_at_check": "2026-12-16T11:40:10Z",
+    "profile_checked_against": "2026-12-16",
+    "reason": "This repository strongly matches the profile's interests in developer productivity and AI agents by combining a cross-platform .NET IDE with a built-in MCP (Model Context Protocol) server. The native inclusion of an MCP server specifically designed for coding agent interaction makes it highly relevant to agentic development workflows.",
+    "stars_at_check": 1691,
+    "verdict": "fit"
+  },
   "ZhuLinsen/daily_stock_analysis": {
     "first_seen": "2026-11-10",
     "last_checked": "2026-11-10",
@@ -961,6 +970,15 @@
     "reason": "While positioning itself as a cloud for agents and developers with backend utility, this general-purpose backend-as-a-service lacks direct alignment with the profile's specific interest in specialized AI agent runners or FinTech architectures.",
     "stars_at_check": 58362,
     "verdict": "maybe"
+  },
+  "aquasecurity/trivy": {
+    "first_seen": "2026-12-16",
+    "last_checked": "2026-12-16",
+    "latest_release_at_check": "2026-12-01T10:54:41Z",
+    "profile_checked_against": "2026-12-16",
+    "reason": "Trivy is a comprehensive security and vulnerability scanner for containers, Kubernetes, and cloud infrastructure. While it is a notable open-source project, standard DevSecOps and infrastructure security tools fall outside the profile's primary criteria centered on LLM agents, talent pipelines, financial tech, and Python developer tooling.",
+    "stars_at_check": 40317,
+    "verdict": "not-fit"
   },
   "ashhart/TensorFold": {
     "first_seen": "2026-11-13",
@@ -1509,6 +1527,15 @@
     "profile_checked_against": "2026-10-27",
     "reason": "While postiz-app leverages agentic features for automated social media scheduling, its application domain centers on content marketing and social platform distribution. As a result, it falls outside the profile's core technical priorities, which focus on agent orchestration, developer productivity, career automation, and financial technology.",
     "stars_at_check": 38685,
+    "verdict": "not-fit"
+  },
+  "gofiber/fiber": {
+    "first_seen": "2026-12-16",
+    "last_checked": "2026-12-16",
+    "latest_release_at_check": "2026-12-14T12:00:01Z",
+    "profile_checked_against": "2026-12-16",
+    "reason": "Fiber is a popular general-purpose HTTP web framework for Go inspired by Express. Standard backend web frameworks outside the Python ecosystem do not align with the profile's specified core focus on AI agent runners, career operations, fintech infrastructure, or developer workflow enhancers.",
+    "stars_at_check": 40496,
     "verdict": "not-fit"
   },
   "goharbor/harbor": {
@@ -2546,6 +2573,15 @@
     "stars_at_check": 11240,
     "verdict": "fit"
   },
+  "shanraisshan/claude-code-best-practice": {
+    "first_seen": "2026-12-16",
+    "last_checked": "2026-12-16",
+    "latest_release_at_check": null,
+    "profile_checked_against": "2026-12-16",
+    "reason": "This repository directly aligns with the profile's focus on AI agents and coding agent orchestration, specifically highlighting techniques and best practices for Claude Code and agentic engineering. It offers actionable patterns for maximizing LLM-driven coding agent effectiveness in developer workflows.",
+    "stars_at_check": 70742,
+    "verdict": "fit"
+  },
   "sherlock-project/sherlock": {
     "first_seen": "2026-11-08",
     "last_checked": "2026-11-08",
@@ -2887,6 +2923,15 @@
     "reason": "This repository aligns with the profile's focus on high-performance Python systems and infrastructure for local and cloud LLM execution. As the standard high-throughput, memory-efficient inference engine powering modern structured generation and agent backends, it represents critical foundational technology for LLM orchestration.",
     "stars_at_check": 94557,
     "verdict": "fit"
+  },
+  "vllm-project/vllm-ascend": {
+    "first_seen": "2026-12-16",
+    "last_checked": "2026-12-16",
+    "latest_release_at_check": "2026-12-08T04:07:14Z",
+    "profile_checked_against": "2026-12-16",
+    "reason": "Although related to LLM inference infrastructure, this repository is a niche hardware backend plugin tailored specifically for Huawei Ascend NPUs. It does not align with the profile's primary core focus areas of AI agent orchestration, career workflow automation, fintech systems, or general developer productivity.",
+    "stars_at_check": 3303,
+    "verdict": "not-fit"
   },
   "vorssaint/vorssaint-utils": {
     "first_seen": "2026-11-01",

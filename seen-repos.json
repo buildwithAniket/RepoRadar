@@ -332,15 +332,6 @@
     "stars_at_check": 2597,
     "verdict": "not-fit"
   },
-  "Lakr233/vphone-cli": {
-    "first_seen": "2026-09-17",
-    "last_checked": "2026-09-17",
-    "latest_release_at_check": "2026-09-10T08:13:01Z",
-    "profile_checked_against": "2026-09-17",
-    "reason": "Lacks sufficient documentation and clear architectural utility within your specific focus areas of AI agents or career-ops automation.",
-    "stars_at_check": 13452,
-    "verdict": "not-fit"
-  },
   "LibreSpark/LibreTV": {
     "first_seen": "2026-10-16",
     "last_checked": "2026-10-16",
@@ -620,15 +611,6 @@
     "stars_at_check": 3661,
     "verdict": "fit"
   },
-  "Tencent/WeKnora": {
-    "first_seen": "2026-09-17",
-    "last_checked": "2026-09-17",
-    "latest_release_at_check": "2026-09-03T07:03:36Z",
-    "profile_checked_against": "2026-09-17",
-    "reason": "Highly relevant for your interest in RAG and autonomous reasoning. This provides a structured way to manage knowledge, which is essential for building agents that can handle complex, domain-specific tasks like cross-border finance.",
-    "stars_at_check": 25622,
-    "verdict": "fit"
-  },
   "TencentCloud/Octop": {
     "first_seen": "2026-09-18",
     "last_checked": "2026-09-18",
@@ -755,24 +737,6 @@
     "stars_at_check": 3926,
     "verdict": "not-fit"
   },
-  "abue-ammar/tinycast": {
-    "first_seen": "2026-09-17",
-    "last_checked": "2026-09-17",
-    "latest_release_at_check": "2026-09-13T23:10:18Z",
-    "profile_checked_against": "2026-09-17",
-    "reason": "While a useful utility, it is a frontend-focused macOS tool that lacks the backend complexity or AI-driven automation required for your core focus areas.",
-    "stars_at_check": 5753,
-    "verdict": "not-fit"
-  },
-  "addyosmani/agent-skills": {
-    "first_seen": "2026-09-17",
-    "last_checked": "2026-09-17",
-    "latest_release_at_check": "2026-09-05T03:25:18Z",
-    "profile_checked_against": "2026-09-17",
-    "reason": "Directly addresses your need for high-performance, production-grade engineering skills for AI agents. This is essential for moving beyond toy applications into reliable, autonomous coding workflows.",
-    "stars_at_check": 95607,
-    "verdict": "fit"
-  },
   "ag-ui-protocol/ag-ui": {
     "first_seen": "2026-11-15",
     "last_checked": "2026-11-15",
@@ -818,15 +782,6 @@
     "stars_at_check": 54039,
     "verdict": "fit"
   },
-  "alphaXiv/OpenResearch": {
-    "first_seen": "2026-09-17",
-    "last_checked": "2026-09-17",
-    "latest_release_at_check": "2026-09-17T01:46:04Z",
-    "profile_checked_against": "2026-09-17",
-    "reason": "Strong alignment with your interest in AI agents. Turning coding agents into research agents is a critical evolution for automating complex tasks, including the deep research required for job hunting or financial analysis.",
-    "stars_at_check": 4592,
-    "verdict": "fit"
-  },
   "andrewyng/openworker": {
     "first_seen": "2026-12-05",
     "last_checked": "2026-12-05",
@@ -863,15 +818,6 @@
     "stars_at_check": 101438,
     "verdict": "not-fit"
   },
-  "ankitects/anki": {
-    "first_seen": "2026-09-17",
-    "last_checked": "2026-09-17",
-    "latest_release_at_check": "2026-09-15T21:26:03Z",
-    "profile_checked_against": "2026-09-17",
-    "reason": "While a classic tool, it is not an agentic framework. However, it could be integrated into your career-ops pipeline for interview preparation and technical knowledge retention.",
-    "stars_at_check": 30960,
-    "verdict": "maybe"
-  },
   "anomalyco/hex": {
     "first_seen": "2026-11-02",
     "last_checked": "2026-11-02",
@@ -888,15 +834,6 @@
     "profile_checked_against": "2026-10-18",
     "reason": "This repository matches the profile's primary interest in AI Agents & LLM Orchestration, specifically autonomous coding agents. As an open-source coding agent implementation, it offers high architectural relevance and insights into autonomous code generation and developer productivity systems.",
     "stars_at_check": 215676,
-    "verdict": "fit"
-  },
-  "anthropics/claude-code": {
-    "first_seen": "2026-09-17",
-    "last_checked": "2026-09-17",
-    "latest_release_at_check": "2026-09-17T00:12:02Z",
-    "profile_checked_against": "2026-09-17",
-    "reason": "This is a top-tier match for your interest in coding agents. It represents the current state-of-the-art in terminal-based autonomous development, directly impacting your developer productivity goals.",
-    "stars_at_check": 145644,
     "verdict": "fit"
   },
   "anthropics/claude-plugins-official": {
@@ -925,15 +862,6 @@
     "reason": "While the description is empty, the repository name suggests a focus on financial services, which aligns with your interest in global finance and wealth management. However, without documentation or code visibility, it remains a 'maybe' until its utility for financial engineering or compliance is verified.",
     "stars_at_check": 36020,
     "verdict": "maybe"
-  },
-  "anthropics/knowledge-work-plugins": {
-    "first_seen": "2026-09-17",
-    "last_checked": "2026-09-17",
-    "latest_release_at_check": null,
-    "profile_checked_against": "2026-09-17",
-    "reason": "Highly relevant for your interest in AI agents. These plugins extend the capabilities of Claude Cowork, providing a blueprint for how to build modular, task-specific agentic workflows.",
-    "stars_at_check": 24358,
-    "verdict": "fit"
   },
   "anthropics/skills": {
     "first_seen": "2026-09-25",
@@ -1168,15 +1096,6 @@
     "reason": "While an offline speech-to-text tool can assist personal workflows, it focuses purely on audio transcription rather than LLM orchestration, autonomous agent design, career automation, or fintech systems.",
     "stars_at_check": 36923,
     "verdict": "not-fit"
-  },
-  "cline/cline": {
-    "first_seen": "2026-09-17",
-    "last_checked": "2026-09-17",
-    "latest_release_at_check": "2026-09-17T03:35:22Z",
-    "profile_checked_against": "2026-09-17",
-    "reason": "A critical repository for your interest in autonomous coding agents. Its versatility as an SDK and IDE extension makes it a foundational tool for your developer productivity and agent orchestration goals.",
-    "stars_at_check": 68458,
-    "verdict": "fit"
   },
   "cloudflare/cloudflare-os": {
     "first_seen": "2026-10-04",
@@ -1726,15 +1645,6 @@
     "reason": "OpenCLI strongly aligns with the profile's focus on AI Agents & LLM Orchestration and Developer Productivity by offering browser automation primitives and CLI adapters built specifically for AI agents like Claude Code, Cursor, and MCP integrations.",
     "stars_at_check": 32554,
     "verdict": "fit"
-  },
-  "jamiepine/voicebox": {
-    "first_seen": "2026-09-17",
-    "last_checked": "2026-09-17",
-    "latest_release_at_check": "2026-04-25T22:46:53Z",
-    "profile_checked_against": "2026-09-17",
-    "reason": "Interesting for multi-modal agent capabilities, but currently leans more toward creative voice synthesis than the agentic orchestration or developer productivity tools you are prioritizing.",
-    "stars_at_check": 54536,
-    "verdict": "maybe"
   },
   "jamwithai/production-agentic-rag-course": {
     "first_seen": "2026-10-04",
@@ -2508,15 +2418,6 @@
     "profile_checked_against": "2026-11-07",
     "reason": "React is a foundational web frontend library, but general frontend UI frameworks fall outside the profile's focus areas, which target AI agent architectures, backend developer tooling, and workflow automation.",
     "stars_at_check": 252320,
-    "verdict": "not-fit"
-  },
-  "roboflow/supervision": {
-    "first_seen": "2026-09-17",
-    "last_checked": "2026-09-17",
-    "latest_release_at_check": "2026-09-14T13:08:59Z",
-    "profile_checked_against": "2026-09-17",
-    "reason": "Excellent for computer vision, but falls outside your current focus on LLM orchestration, career-ops, and financial tooling.",
-    "stars_at_check": 50672,
     "verdict": "not-fit"
   },
   "rohitg00/ai-engineering-from-scratch": {

@@ -10815,26 +10815,90 @@ window.REPORADAR_DIGESTS = {
       "total": 0
     },
     "repos": []
+  },
+  "2026-12-18": {
+    "date": "2026-12-18",
+    "evaluatedCount": 2,
+    "skippedCount": 9,
+    "stats": {
+      "fit": 1,
+      "maybe": 0,
+      "notFit": 1,
+      "total": 2
+    },
+    "summary": {
+      "evaluated": 2,
+      "skipped": 9,
+      "fit": 1,
+      "maybe": 0,
+      "notFit": 1,
+      "total": 2
+    },
+    "repos": [
+      {
+        "id": "google-gemini/gemini-skills",
+        "owner": "google-gemini",
+        "name": "gemini-skills",
+        "stars": 6206,
+        "language": "Markdown",
+        "pushedAt": "2026-12-18",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "This repository aligns directly with the profile's primary focus on AI agents and LLM orchestration, specifically emphasizing agent interactions, skills, and tooling for the Gemini API and SDK. Given that the profile actively incorporates the Gemini REST API into its production stack, practical skills and interaction patterns for Gemini agents offer immediate architectural relevance and developer utility.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/google-gemini/gemini-skills",
+        "useCases": [
+          {
+            "title": "Equip Claude Code for RepoRadar Gemini Development",
+            "kind": "integrate",
+            "effort": "hour",
+            "focus": "RepoRadar",
+            "pitch": "Install the Gemini API skill into Claude Code so the assistant adheres to current Gemini API standards and structured output formats when maintaining RepoRadar's Python pipeline. This ensures accurate implementation of model fallback handling and JSON generation without hallucinated SDK methods.",
+            "firstStep": "Run `/plugin marketplace add google-gemini/gemini-skills` and `/plugin install gemini-skills@gemini-skills` within Claude Code to load the `gemini-api-dev` skill."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "commaai/openpilot",
+        "owner": "commaai",
+        "name": "openpilot",
+        "stars": 65533,
+        "language": "Unknown",
+        "pushedAt": "2026-12-15",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "Although this is an accomplished open-source robotics and driver assistance operating system, autonomous vehicle control and embedded automotive hardware systems lie outside the profile's core focus areas of AI agent orchestration, career operations, fintech, and developer productivity tooling.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/commaai/openpilot",
+        "useCases": [],
+        "useCaseNote": ""
+      }
+    ]
   }
 };
 
 // Non-enumerable metadata helpers for ergonomic access without polluting Object.keys()
 Object.defineProperty(window.REPORADAR_DIGESTS, 'dates', {
-  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"],
+  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"],
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestDate', {
-  value: "2026-12-17",
+  value: "2026-12-18",
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestActiveDate', {
-  value: "2026-12-16",
+  value: "2026-12-18",
   enumerable: false,
   configurable: true,
   writable: true

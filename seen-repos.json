@@ -593,15 +593,6 @@
     "stars_at_check": 42314,
     "verdict": "fit"
   },
-  "Tencent/BrowserSkill": {
-    "first_seen": "2026-09-18",
-    "last_checked": "2026-09-18",
-    "latest_release_at_check": "2026-09-17T02:22:24Z",
-    "profile_checked_against": "2026-09-18",
-    "reason": "This aligns perfectly with your interest in AI agents and coding assistants. By enabling agents to interact with logged-in browser sessions, it provides a powerful primitive for automating complex web-based workflows, such as job application portals or financial tracking, which are central to your career-ops and wealth-building goals.",
-    "stars_at_check": 4100,
-    "verdict": "fit"
-  },
   "Tencent/LoopForge": {
     "first_seen": "2026-11-15",
     "last_checked": "2026-11-18",
@@ -609,15 +600,6 @@
     "profile_checked_against": "2026-11-18",
     "reason": "This project fits the profile's core interest in coding agents and local or cloud agent runners by providing self-hosted workflow orchestration for popular coding assistants like Claude Code and Codex, complete with human approval gates.",
     "stars_at_check": 3661,
-    "verdict": "fit"
-  },
-  "TencentCloud/Octop": {
-    "first_seen": "2026-09-18",
-    "last_checked": "2026-09-18",
-    "latest_release_at_check": "2026-09-14T02:48:02Z",
-    "profile_checked_against": "2026-09-18",
-    "reason": "As a self-hosted multi-agent framework, this is highly relevant to your interest in AI orchestration. It offers a robust backend for building custom agents that could be tailored to automate your job search pipelines or manage cross-border financial data, fitting your requirement for architectural depth.",
-    "stars_at_check": 3421,
     "verdict": "fit"
   },
   "The-PR-Agent/pr-agent": {
@@ -1079,15 +1061,6 @@
     "stars_at_check": 74464,
     "verdict": "not-fit"
   },
-  "cilium/cilium": {
-    "first_seen": "2026-09-18",
-    "last_checked": "2026-09-18",
-    "latest_release_at_check": "2026-09-16T01:53:22Z",
-    "profile_checked_against": "2026-09-18",
-    "reason": "While technically impressive, Cilium is a deep infrastructure project focused on eBPF-based networking and security. It lacks direct utility for your current focus on AI orchestration, job-search automation, or personal finance management, and falls outside your immediate scope of developer productivity tooling.",
-    "stars_at_check": 25260,
-    "verdict": "not-fit"
-  },
   "cjpais/Handy": {
     "first_seen": "2026-11-02",
     "last_checked": "2026-11-02",
@@ -1115,15 +1088,6 @@
     "stars_at_check": 64523,
     "verdict": "fit"
   },
-  "coder/coder": {
-    "first_seen": "2026-09-18",
-    "last_checked": "2026-09-18",
-    "latest_release_at_check": "2026-09-10T13:56:21Z",
-    "profile_checked_against": "2026-09-18",
-    "reason": "Coder provides secure, remote development environments which are excellent for developer productivity. While it supports your interest in agent-based workflows, it is primarily an infrastructure tool; it is a 'maybe' depending on whether you need a standardized environment to host your autonomous agents.",
-    "stars_at_check": 14822,
-    "verdict": "maybe"
-  },
   "colbymchenry/codegraph": {
     "first_seen": "2026-10-01",
     "last_checked": "2026-10-01",
@@ -1132,6 +1096,15 @@
     "reason": "This project directly aligns with the profile's focus on coding agents (such as Claude Code, Codex, and Hermes Agent) and developer productivity by providing a local, pre-indexed code knowledge graph that reduces token usage and tool call overhead.",
     "stars_at_check": 72692,
     "verdict": "fit"
+  },
+  "commaai/openpilot": {
+    "first_seen": "2026-12-18",
+    "last_checked": "2026-12-18",
+    "latest_release_at_check": "2026-12-15T22:19:20Z",
+    "profile_checked_against": "2026-12-18",
+    "reason": "Although this is an accomplished open-source robotics and driver assistance operating system, autonomous vehicle control and embedded automotive hardware systems lie outside the profile's core focus areas of AI agent orchestration, career operations, fintech, and developer productivity tooling.",
+    "stars_at_check": 65533,
+    "verdict": "not-fit"
   },
   "coollabsio/coolify": {
     "first_seen": "2026-10-26",
@@ -1482,6 +1455,15 @@
     "profile_checked_against": "2026-10-25",
     "reason": "This project fits the profile's core interest in developer CLI utilities and AI agent runners. Bringing Gemini agent capabilities directly into the terminal environment offers high utility for developer workflows and serves as a strong example of CLI-based LLM integration.",
     "stars_at_check": 108244,
+    "verdict": "fit"
+  },
+  "google-gemini/gemini-skills": {
+    "first_seen": "2026-12-18",
+    "last_checked": "2026-12-18",
+    "latest_release_at_check": null,
+    "profile_checked_against": "2026-12-18",
+    "reason": "This repository aligns directly with the profile's primary focus on AI agents and LLM orchestration, specifically emphasizing agent interactions, skills, and tooling for the Gemini API and SDK. Given that the profile actively incorporates the Gemini REST API into its production stack, practical skills and interaction patterns for Gemini agents offer immediate architectural relevance and developer utility.",
+    "stars_at_check": 6206,
     "verdict": "fit"
   },
   "google-labs-code/stitch-skills": {
@@ -2068,15 +2050,6 @@
     "reason": "While technically impressive, this tool is focused on mobile forensics and security auditing. It falls outside your core interests of AI orchestration, career-ops automation, and financial technology.",
     "stars_at_check": 13779,
     "verdict": "not-fit"
-  },
-  "n8n-io/n8n": {
-    "first_seen": "2026-09-18",
-    "last_checked": "2026-09-18",
-    "latest_release_at_check": "2026-09-17T07:44:43Z",
-    "profile_checked_against": "2026-09-18",
-    "reason": "n8n is a high-utility platform for your career-ops and wealth-building goals. Its ability to integrate disparate APIs makes it ideal for building automated pipelines for job tracking, interview scheduling, and cross-border financial monitoring without needing to write custom boilerplate for every integration.",
-    "stars_at_check": 204969,
-    "verdict": "fit"
   },
   "nginx/nginx": {
     "first_seen": "2026-11-20",

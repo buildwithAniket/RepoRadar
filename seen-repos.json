@@ -332,6 +332,15 @@
     "stars_at_check": 2597,
     "verdict": "not-fit"
   },
+  "Leonxlnx/cinetic": {
+    "first_seen": "2026-12-19",
+    "last_checked": "2026-12-19",
+    "latest_release_at_check": "2026-12-16T15:27:17Z",
+    "profile_checked_against": "2026-12-19",
+    "reason": "Cinetic aligns with the profile's core interest in AI agents and developer workflow automation by providing a framework for coding agents to programmatically generate cinematic launch films and motion design from code.",
+    "stars_at_check": 4337,
+    "verdict": "fit"
+  },
   "LibreSpark/LibreTV": {
     "first_seen": "2026-10-16",
     "last_checked": "2026-10-16",
@@ -448,6 +457,15 @@
     "reason": "This framework aligns directly with the profile's core interest in AI Agents & LLM Orchestration. By providing a graph-based semantic reasoning layer for deterministic query generation and enhanced context retrieval, it directly addresses key architectural challenges in building explainable agent workflows and structured LLM retrieval systems.",
     "stars_at_check": 6010,
     "verdict": "fit"
+  },
+  "NVIDIA/physicsnemo": {
+    "first_seen": "2026-12-19",
+    "last_checked": "2026-12-19",
+    "latest_release_at_check": "2026-11-21T02:46:19Z",
+    "profile_checked_against": "2026-12-19",
+    "reason": "PhysicsNeMo targets physics-informed neural networks and scientific AI simulation frameworks. Despite its technical depth, scientific machine learning research is outside the profile's current focus on LLM agents, career workflows, and software development tooling.",
+    "stars_at_check": 3887,
+    "verdict": "not-fit"
   },
   "NationalSecurityAgency/ghidra": {
     "first_seen": "2026-08-29",
@@ -1285,6 +1303,15 @@
     "reason": "FastAPI strongly aligns with the profile's interest in high-performance Python systems and developer productivity, serving as a primary backbone for modern AI backends and services. However, as an ubiquitous, general-purpose web framework rather than a specialized agent orchestration or workflow automation tool, its relevance is foundational rather than domain-specific.",
     "stars_at_check": 103925,
     "verdict": "maybe"
+  },
+  "fastrepl/anarlog": {
+    "first_seen": "2026-12-19",
+    "last_checked": "2026-12-19",
+    "latest_release_at_check": "2026-12-18T21:54:30Z",
+    "profile_checked_against": "2026-12-19",
+    "reason": "Anarlog is a strong fit for the profile's focus on developer productivity and workflow automation. Built in native Rust with GPUI and local SQLite storage, it serves as a privacy-centric, bot-free AI notepad that automates meeting workflows using bring-your-own-key LLM orchestration.",
+    "stars_at_check": 10708,
+    "verdict": "fit"
   },
   "figma/mcp-server-guide": {
     "first_seen": "2026-12-06",
@@ -2734,6 +2761,15 @@
     "reason": "Directly maps to the profile's explicit interest in coding agents such as Claude Code and Codex under the AI agents and orchestration category. Supplying specialized domain context and skills to autonomous coding assistants strengthens developer productivity and agent-driven engineering workflows.",
     "stars_at_check": 5596,
     "verdict": "fit"
+  },
+  "unitycatalog/unitycatalog": {
+    "first_seen": "2026-12-19",
+    "last_checked": "2026-12-19",
+    "latest_release_at_check": "2026-12-10T21:26:58Z",
+    "profile_checked_against": "2026-12-19",
+    "reason": "While Unity Catalog is a significant open-source project for data and AI asset governance, its focus on enterprise data lakehouse cataloging lies outside the profile's target domains of autonomous agents, developer productivity tooling, and fintech systems.",
+    "stars_at_check": 4120,
+    "verdict": "not-fit"
   },
   "unslothai/unsloth": {
     "first_seen": "2026-12-06",

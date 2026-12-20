@@ -10994,26 +10994,192 @@ window.REPORADAR_DIGESTS = {
         "useCaseNote": ""
       }
     ]
+  },
+  "2026-12-20": {
+    "date": "2026-12-20",
+    "evaluatedCount": 6,
+    "skippedCount": 8,
+    "stats": {
+      "fit": 3,
+      "maybe": 0,
+      "notFit": 3,
+      "total": 6
+    },
+    "summary": {
+      "evaluated": 6,
+      "skipped": 8,
+      "fit": 3,
+      "maybe": 0,
+      "notFit": 3,
+      "total": 6
+    },
+    "repos": [
+      {
+        "id": "HiveForensics-AI/knolo-core",
+        "owner": "HiveForensics-AI",
+        "name": "knolo-core",
+        "stars": 545,
+        "language": "Unknown",
+        "pushedAt": "2026-10-10",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "This project strongly aligns with the profile's focus on AI agents and LLM orchestration. By providing a local-first, deterministic framework to package and share knowledge across agents via the Model Context Protocol (MCP) without requiring vector databases, it directly addresses critical infrastructure for agentic interoperability.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/HiveForensics-AI/knolo-core",
+        "useCases": [
+          {
+            "title": "Mount Deterministic Knowledge via MCP Server",
+            "kind": "integrate",
+            "effort": "weekend",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Connect local coding agents and multi-agent orchestrators to digest-pinned Knowledge Images over the Model Context Protocol without external vector databases. This provides agents with deterministic, immutable context and generates local integrity receipts for accessed evidence.",
+            "firstStep": "Configure `@knolo/mcp` alongside `@knolo/tools` in an MCP client configuration and explore mounting an image following `examples/kar-v6/README.md`."
+          },
+          {
+            "title": "Gate Agent Reasoning with Evidence Verification",
+            "kind": "build",
+            "effort": "weekend",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Implement deterministic evaluation gates in multi-agent pipelines to ensure required evidence sets are satisfied before triggering downstream actions. Generating inspectable receipts and coverage dossiers prevents agents from propagating hallucinated context across tasks.",
+            "firstStep": "Import `createKarSession` and `evaluateKar` from `@knolo/core/kar` to run a sample verification flow as demonstrated in `examples/kar-coverage/README.md`."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "0x4m4/hexstrike-ai",
+        "owner": "0x4m4",
+        "name": "hexstrike-ai",
+        "stars": 15887,
+        "language": "Unknown",
+        "pushedAt": "2026-12-20",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "This repository matches the profile's core interest in AI agent orchestration and MCP tooling. As an advanced MCP server empowering LLMs to autonomously execute complex workflows and bridge models with practical tooling, it serves as a compelling real-world agent execution environment.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/0x4m4/hexstrike-ai",
+        "useCases": [
+          {
+            "title": "Integrate HexStrike MCP server with Claude Desktop",
+            "kind": "integrate",
+            "effort": "hour",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Bridge MCP-compatible desktop clients with HexStrike's tool execution engine to allow AI agents to autonomously coordinate cybersecurity toolchains.",
+            "firstStep": "Launch the local server using `python3 hexstrike_server.py` and register `/path/to/hexstrike-ai/hexstrike_mcp.py` inside `~/.config/Claude/claude_desktop_config.json`."
+          },
+          {
+            "title": "Automate target security analysis via REST API",
+            "kind": "automate",
+            "effort": "hour",
+            "focus": "Developer Productivity & Tooling",
+            "pitch": "Trigger intelligence analysis programmatically from local scripts to evaluate target security postures without manual intervention.",
+            "firstStep": "Start the backend via `python3 hexstrike_server.py` and invoke `http://localhost:8888/api/intelligence/analyze-target` with a sample payload."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "HKUDS/Vibe-Trading",
+        "owner": "HKUDS",
+        "name": "Vibe-Trading",
+        "stars": 40855,
+        "language": "Unknown",
+        "pushedAt": "2026-12-18",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "This repository directly intersects two core focus areas of the profile: AI agents and FinTech algorithmic systems. As an autonomous agent framework tailored for trading workflows, it aligns closely with the profile's interest in autonomous runners and algorithmic wealth management.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/HKUDS/Vibe-Trading",
+        "useCases": [
+          {
+            "title": "Simulate Portfolio Strategies Under Realistic Slippage",
+            "kind": "automate",
+            "effort": "weekend",
+            "focus": "FinTech & Global Wealth Systems",
+            "pitch": "Automate backtesting and fill simulation against market constraints before deploying capital. This protects algorithmic wealth workflows by factoring in slippage, trading fees, and order volume caps.",
+            "firstStep": "Install the tool via `pip install -U vibe-trading-ai==0.1.21` and inspect configured data connectors by running `vibe-trading connector list --evidence`."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "google/GNM",
+        "owner": "google",
+        "name": "GNM",
+        "stars": 3283,
+        "language": "Unknown",
+        "pushedAt": "2026-12-20",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "While an impressive open ecosystem for computer vision and parametric 3D human modeling, this repository falls outside the profile's core focus areas of AI agent orchestration, developer tooling, fintech, and workflow automation.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/google/GNM",
+        "useCases": [],
+        "useCaseNote": ""
+      },
+      {
+        "id": "seemoo-lab/openhaystack",
+        "owner": "seemoo-lab",
+        "name": "openhaystack",
+        "stars": 15069,
+        "language": "Unknown",
+        "pushedAt": "2023-10-09",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "This project is a reverse-engineering framework for tracking Bluetooth devices via Apple's Find My network. Although technically impressive, it is centered on hardware and network reverse-engineering rather than the profile's target areas of LLM orchestration, fintech, career automation, or developer utilities.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/seemoo-lab/openhaystack",
+        "useCases": [],
+        "useCaseNote": ""
+      },
+      {
+        "id": "immich-app/immich",
+        "owner": "immich-app",
+        "name": "immich",
+        "stars": 122484,
+        "language": "Unknown",
+        "pushedAt": "2026-12-18",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "A high-performance self-hosted media storage and management application that, while well-engineered, falls outside the profile's focus on AI agents, fintech infrastructure, career-ops, and developer workflow tooling.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/immich-app/immich",
+        "useCases": [],
+        "useCaseNote": ""
+      }
+    ]
   }
 };
 
 // Non-enumerable metadata helpers for ergonomic access without polluting Object.keys()
 Object.defineProperty(window.REPORADAR_DIGESTS, 'dates', {
-  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19"],
+  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"],
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestDate', {
-  value: "2026-12-19",
+  value: "2026-12-20",
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestActiveDate', {
-  value: "2026-12-19",
+  value: "2026-12-20",
   enumerable: false,
   configurable: true,
   writable: true

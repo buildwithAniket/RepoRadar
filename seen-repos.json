@@ -1,4 +1,13 @@
 {
+  "0x4m4/hexstrike-ai": {
+    "first_seen": "2026-12-20",
+    "last_checked": "2026-12-20",
+    "latest_release_at_check": null,
+    "profile_checked_against": "2026-12-20",
+    "reason": "This repository matches the profile's core interest in AI agent orchestration and MCP tooling. As an advanced MCP server empowering LLMs to autonomously execute complex workflows and bridge models with practical tooling, it serves as a compelling real-world agent execution environment.",
+    "stars_at_check": 15887,
+    "verdict": "fit"
+  },
   "AgriciDaniel/claude-seo": {
     "first_seen": "2026-10-26",
     "last_checked": "2026-10-26",
@@ -250,6 +259,24 @@
     "reason": "DeepTutor explores personalized AI tutoring and interactive instruction frameworks, which leverages LLM orchestration and adaptive learning workflows. Although its primary domain is general education rather than developer tooling or career-ops, its multi-agent orchestration architecture makes it a potential reference point for automated interview preparation systems.",
     "stars_at_check": 46716,
     "verdict": "maybe"
+  },
+  "HKUDS/Vibe-Trading": {
+    "first_seen": "2026-12-20",
+    "last_checked": "2026-12-20",
+    "latest_release_at_check": "2026-12-18T19:47:58Z",
+    "profile_checked_against": "2026-12-20",
+    "reason": "This repository directly intersects two core focus areas of the profile: AI agents and FinTech algorithmic systems. As an autonomous agent framework tailored for trading workflows, it aligns closely with the profile's interest in autonomous runners and algorithmic wealth management.",
+    "stars_at_check": 40855,
+    "verdict": "fit"
+  },
+  "HiveForensics-AI/knolo-core": {
+    "first_seen": "2026-12-20",
+    "last_checked": "2026-12-20",
+    "latest_release_at_check": "2026-10-10T07:46:16Z",
+    "profile_checked_against": "2026-12-20",
+    "reason": "This project strongly aligns with the profile's focus on AI agents and LLM orchestration. By providing a local-first, deterministic framework to package and share knowledge across agents via the Model Context Protocol (MCP) without requiring vector databases, it directly addresses critical infrastructure for agentic interoperability.",
+    "stars_at_check": 545,
+    "verdict": "fit"
   },
   "HunxByts/GhostTrack": {
     "first_seen": "2026-10-01",
@@ -1511,6 +1538,15 @@
     "stars_at_check": 4699,
     "verdict": "fit"
   },
+  "google/GNM": {
+    "first_seen": "2026-12-20",
+    "last_checked": "2026-12-20",
+    "latest_release_at_check": null,
+    "profile_checked_against": "2026-12-20",
+    "reason": "While an impressive open ecosystem for computer vision and parametric 3D human modeling, this repository falls outside the profile's core focus areas of AI agent orchestration, developer tooling, fintech, and workflow automation.",
+    "stars_at_check": 3283,
+    "verdict": "not-fit"
+  },
   "google/ax": {
     "first_seen": "2026-09-22",
     "last_checked": "2026-09-22",
@@ -1645,6 +1681,15 @@
     "reason": "This repository directly addresses the profile's interest in AI agents and LLM orchestration by offering an independent auditing framework designed to verify agent behavior and ensure autonomous systems execute intended tasks correctly.",
     "stars_at_check": 27843,
     "verdict": "fit"
+  },
+  "immich-app/immich": {
+    "first_seen": "2026-12-20",
+    "last_checked": "2026-12-20",
+    "latest_release_at_check": "2026-12-18T14:12:14Z",
+    "profile_checked_against": "2026-12-20",
+    "reason": "A high-performance self-hosted media storage and management application that, while well-engineered, falls outside the profile's focus on AI agents, fintech infrastructure, career-ops, and developer workflow tooling.",
+    "stars_at_check": 122484,
+    "verdict": "not-fit"
   },
   "jackwener/OpenCLI": {
     "first_seen": "2026-12-08",
@@ -2464,6 +2509,15 @@
     "reason": "This repository aligns directly with the profile's focus on AI Agents & LLM Orchestration, specifically regarding Model Context Protocol (MCP) integrations and agent skill expansion. It enables autonomous agents to dynamically price, select, and invoke multi-modal generation tools.",
     "stars_at_check": 2660,
     "verdict": "fit"
+  },
+  "seemoo-lab/openhaystack": {
+    "first_seen": "2026-12-20",
+    "last_checked": "2026-12-20",
+    "latest_release_at_check": "2023-10-09T11:15:51Z",
+    "profile_checked_against": "2026-12-20",
+    "reason": "This project is a reverse-engineering framework for tracking Bluetooth devices via Apple's Find My network. Although technically impressive, it is centered on hardware and network reverse-engineering rather than the profile's target areas of LLM orchestration, fintech, career automation, or developer utilities.",
+    "stars_at_check": 15069,
+    "verdict": "not-fit"
   },
   "shadcn/improve": {
     "first_seen": "2026-11-12",

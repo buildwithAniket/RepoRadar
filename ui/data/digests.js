@@ -410,9 +410,9 @@ window.REPORADAR_DIGESTS = {
         "id": "debpalash/VoiceStudio",
         "owner": "debpalash",
         "name": "VoiceStudio",
-        "stars": 64227,
+        "stars": 132074,
         "language": "Python",
-        "pushedAt": "2026-09-23",
+        "pushedAt": "2026-12-12",
         "confidence": "medium",
         "verdict": "maybe",
         "verdictLabel": "UNDER REVIEW",
@@ -669,9 +669,9 @@ window.REPORADAR_DIGESTS = {
         "id": "SnailSploit/Claude-Red",
         "owner": "SnailSploit",
         "name": "Claude-Red",
-        "stars": 5028,
+        "stars": 13155,
         "language": "Python",
-        "pushedAt": "2026-09-15",
+        "pushedAt": "2026-08-30",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -1647,9 +1647,9 @@ window.REPORADAR_DIGESTS = {
         "id": "debpalash/VoiceStudio",
         "owner": "debpalash",
         "name": "VoiceStudio",
-        "stars": 64227,
+        "stars": 132074,
         "language": "Python",
-        "pushedAt": "2026-09-23",
+        "pushedAt": "2026-12-12",
         "confidence": "low",
         "verdict": "not-fit",
         "verdictLabel": "ARCHIVED / PASS",
@@ -3664,9 +3664,9 @@ window.REPORADAR_DIGESTS = {
         "id": "debpalash/VoiceStudio",
         "owner": "debpalash",
         "name": "VoiceStudio",
-        "stars": 64227,
+        "stars": 132074,
         "language": "Python",
-        "pushedAt": "2026-09-23",
+        "pushedAt": "2026-12-12",
         "confidence": "low",
         "verdict": "not-fit",
         "verdictLabel": "ARCHIVED / PASS",
@@ -11160,26 +11160,149 @@ window.REPORADAR_DIGESTS = {
         "useCaseNote": ""
       }
     ]
+  },
+  "2026-12-21": {
+    "date": "2026-12-21",
+    "evaluatedCount": 5,
+    "skippedCount": 8,
+    "stats": {
+      "fit": 1,
+      "maybe": 0,
+      "notFit": 4,
+      "total": 5
+    },
+    "summary": {
+      "evaluated": 5,
+      "skipped": 8,
+      "fit": 1,
+      "maybe": 0,
+      "notFit": 4,
+      "total": 5
+    },
+    "repos": [
+      {
+        "id": "1jehuang/jcode",
+        "owner": "1jehuang",
+        "name": "jcode",
+        "stars": 23222,
+        "language": "Rust",
+        "pushedAt": "2026-12-19",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "This repository aligns directly with the profile's core focus on AI Agents & LLM Orchestration and Developer Productivity. As a high-performance coding agent harness written in Rust designed for multi-agent development workflows, it offers strong architectural utility for building and running autonomous coding agents.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/1jehuang/jcode",
+        "useCases": [
+          {
+            "title": "Coordinate parallel coding agents using Swarm",
+            "kind": "build",
+            "effort": "weekend",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Leverage jcode's Swarm capabilities to launch multi-agent coding workflows where a main coordinator agent delegates parallel sub-tasks to worker agents within the same codebase. This enables low-overhead autonomous dev workflows while native server-managed file diff notifications prevent conflicting edits.",
+            "firstStep": "Install the tool via `curl -fsSL https://jcode.sh/install | bash` and test spawning coordinator and worker agents within a target workspace."
+          },
+          {
+            "title": "Analyze video bug reports via CLI",
+            "kind": "automate",
+            "effort": "hour",
+            "focus": "Developer Productivity & Tooling",
+            "pitch": "Automate visual context analysis for bug reports by passing terminal screen clips directly into jcode's runner. This allows multimodal coding agents to extract video frames and analyze visual output alongside repository files for rapid root-cause diagnosis.",
+            "firstStep": "Run `jcode run --video clip.mp4 'What changes on screen?'` on a sample screen recording to inspect visual context output."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "google-research/harness2",
+        "owner": "google-research",
+        "name": "harness2",
+        "stars": 31306,
+        "language": "Unknown",
+        "pushedAt": "2026-12-21",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "This repository lacks a description, architectural overview, or context regarding its implementation. In accordance with the profile's exclusion criteria regarding incomplete documentation, it is categorized as not a fit.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/google-research/harness2",
+        "useCases": [],
+        "useCaseNote": ""
+      },
+      {
+        "id": "SnailSploit/Claude-Red",
+        "owner": "SnailSploit",
+        "name": "Claude-Red",
+        "stars": 13155,
+        "language": "Python",
+        "pushedAt": "2026-08-30",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "Although this project utilizes Claude's skill framework, it is primarily a repository of Markdown files priming LLMs for offensive security and exploit methodology. Specialized cybersecurity prompt collections fall outside the profile's primary focus areas of LLM orchestration frameworks, developer productivity, career automation, and fintech.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/SnailSploit/Claude-Red",
+        "useCases": [],
+        "useCaseNote": ""
+      },
+      {
+        "id": "openhackai/OpenHack",
+        "owner": "openhackai",
+        "name": "OpenHack",
+        "stars": 3341,
+        "language": "Unknown",
+        "pushedAt": "2026-12-18",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "This repository is dedicated to penetration testing automation as an open-source pentest harness. Specialized cybersecurity testing systems fall outside the profile's core interests in AI agent orchestration, developer productivity tooling, fintech systems, and career workflow automation.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/openhackai/OpenHack",
+        "useCases": [],
+        "useCaseNote": ""
+      },
+      {
+        "id": "debpalash/VoiceStudio",
+        "owner": "debpalash",
+        "name": "VoiceStudio",
+        "stars": 132074,
+        "language": "Python",
+        "pushedAt": "2026-12-12",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "VoiceStudio is a local voice cloning, transcription, and speech generation platform. While it is a comprehensive local AI application, media generation and audio synthesis fall outside the profile's key focus areas of LLM agent orchestration, developer tooling, fintech, and career workflow automation.",
+        "classification": "resurfaced",
+        "topics": [],
+        "url": "https://github.com/debpalash/VoiceStudio",
+        "useCases": [],
+        "useCaseNote": ""
+      }
+    ]
   }
 };
 
 // Non-enumerable metadata helpers for ergonomic access without polluting Object.keys()
 Object.defineProperty(window.REPORADAR_DIGESTS, 'dates', {
-  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"],
+  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"],
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestDate', {
-  value: "2026-12-20",
+  value: "2026-12-21",
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestActiveDate', {
-  value: "2026-12-20",
+  value: "2026-12-21",
   enumerable: false,
   configurable: true,
   writable: true

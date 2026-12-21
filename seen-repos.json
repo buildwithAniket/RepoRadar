@@ -8,6 +8,15 @@
     "stars_at_check": 15887,
     "verdict": "fit"
   },
+  "1jehuang/jcode": {
+    "first_seen": "2026-12-21",
+    "last_checked": "2026-12-21",
+    "latest_release_at_check": "2026-12-19T13:26:11Z",
+    "profile_checked_against": "2026-12-21",
+    "reason": "This repository aligns directly with the profile's core focus on AI Agents & LLM Orchestration and Developer Productivity. As a high-performance coding agent harness written in Rust designed for multi-agent development workflows, it offers strong architectural utility for building and running autonomous coding agents.",
+    "stars_at_check": 23222,
+    "verdict": "fit"
+  },
   "AgriciDaniel/claude-seo": {
     "first_seen": "2026-10-26",
     "last_checked": "2026-10-26",
@@ -620,6 +629,15 @@
     "stars_at_check": 17833,
     "verdict": "not-fit"
   },
+  "SnailSploit/Claude-Red": {
+    "first_seen": "2026-12-21",
+    "last_checked": "2026-12-21",
+    "latest_release_at_check": "2026-08-30T11:02:25Z",
+    "profile_checked_against": "2026-12-21",
+    "reason": "Although this project utilizes Claude's skill framework, it is primarily a repository of Markdown files priming LLMs for offensive security and exploit methodology. Specialized cybersecurity prompt collections fall outside the profile's primary focus areas of LLM orchestration frameworks, developer productivity, career automation, and fintech.",
+    "stars_at_check": 13155,
+    "verdict": "not-fit"
+  },
   "Stremio/stremio-web": {
     "first_seen": "2026-10-06",
     "last_checked": "2026-10-06",
@@ -1207,11 +1225,11 @@
   },
   "debpalash/VoiceStudio": {
     "first_seen": "2026-09-03",
-    "last_checked": "2026-10-14",
-    "latest_release_at_check": "2026-09-23T08:53:32Z",
-    "profile_checked_against": "2026-10-14",
-    "reason": "While this repository features high-performance audio processing systems, it focuses primarily on local voice cloning, video dubbing, and speech synthesis rather than AI agents, LLM orchestration, developer tooling, or financial systems outlined in the profile. It represents an audio-centric utility rather than core engineering infrastructure matching the designated interests.",
-    "stars_at_check": 64227,
+    "last_checked": "2026-12-21",
+    "latest_release_at_check": "2026-12-12T18:17:55Z",
+    "profile_checked_against": "2026-12-21",
+    "reason": "VoiceStudio is a local voice cloning, transcription, and speech generation platform. While it is a comprehensive local AI application, media generation and audio synthesis fall outside the profile's key focus areas of LLM agent orchestration, developer tooling, fintech, and career workflow automation.",
+    "stars_at_check": 132074,
     "verdict": "not-fit"
   },
   "deepseek-ai/DeepGEMM": {
@@ -1528,6 +1546,15 @@
     "reason": "This repository directly aligns with the profile's core interest in AI Agents & LLM Orchestration, specifically ecosystem tooling and agent skills for coding agents like Claude Code and Gemini CLI. Providing open-standard Agent Skills for MCP servers enhances developer productivity and agent capabilities, making it a strong fit for the profile.",
     "stars_at_check": 9508,
     "verdict": "fit"
+  },
+  "google-research/harness2": {
+    "first_seen": "2026-12-21",
+    "last_checked": "2026-12-21",
+    "latest_release_at_check": null,
+    "profile_checked_against": "2026-12-21",
+    "reason": "This repository lacks a description, architectural overview, or context regarding its implementation. In accordance with the profile's exclusion criteria regarding incomplete documentation, it is categorized as not a fit.",
+    "stars_at_check": 31306,
+    "verdict": "not-fit"
   },
   "google-research/paper-orchestra": {
     "first_seen": "2026-11-17",
@@ -2257,6 +2284,15 @@
     "reason": "This project aligns with the profile's interest in autonomous multi-agent systems and agent execution platforms, providing cross-platform computer-use and OS-level agent automation capabilities.",
     "stars_at_check": 391075,
     "verdict": "fit"
+  },
+  "openhackai/OpenHack": {
+    "first_seen": "2026-12-21",
+    "last_checked": "2026-12-21",
+    "latest_release_at_check": "2026-12-18T23:43:48Z",
+    "profile_checked_against": "2026-12-21",
+    "reason": "This repository is dedicated to penetration testing automation as an open-source pentest harness. Specialized cybersecurity testing systems fall outside the profile's core interests in AI agent orchestration, developer productivity tooling, fintech systems, and career workflow automation.",
+    "stars_at_check": 3341,
+    "verdict": "not-fit"
   },
   "openssl/openssl": {
     "first_seen": "2026-11-07",

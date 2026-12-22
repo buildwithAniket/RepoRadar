@@ -280,11 +280,11 @@
   },
   "HiveForensics-AI/knolo-core": {
     "first_seen": "2026-12-20",
-    "last_checked": "2026-12-20",
+    "last_checked": "2026-12-22",
     "latest_release_at_check": "2026-10-10T07:46:16Z",
-    "profile_checked_against": "2026-12-20",
-    "reason": "This project strongly aligns with the profile's focus on AI agents and LLM orchestration. By providing a local-first, deterministic framework to package and share knowledge across agents via the Model Context Protocol (MCP) without requiring vector databases, it directly addresses critical infrastructure for agentic interoperability.",
-    "stars_at_check": 545,
+    "profile_checked_against": "2026-12-22",
+    "reason": "This repository directly supports the profile's focus on AI agents and LLM orchestration by providing a deterministic, local-first framework for agent-to-agent knowledge sharing via Model Context Protocol.",
+    "stars_at_check": 1289,
     "verdict": "fit"
   },
   "HunxByts/GhostTrack": {
@@ -294,6 +294,15 @@
     "profile_checked_against": "2026-10-01",
     "reason": "This phone and location tracking script falls under basic OSINT tooling and does not align with any of the profile's primary focus areas in AI agents, fintech, career automation, or developer workflows.",
     "stars_at_check": 16367,
+    "verdict": "not-fit"
+  },
+  "HuskerMinion/techo5": {
+    "first_seen": "2026-12-22",
+    "last_checked": "2026-12-22",
+    "latest_release_at_check": "2026-12-22T01:37:05Z",
+    "profile_checked_against": "2026-12-22",
+    "reason": "Providing open firmware and local voice satellite features for smart hardware is outside the scope of the profile, which centers on software AI agents, workflow automation, and developer tooling.",
+    "stars_at_check": 1850,
     "verdict": "not-fit"
   },
   "InfinityLoop1308/PipePipe": {
@@ -370,12 +379,12 @@
   },
   "Leonxlnx/cinetic": {
     "first_seen": "2026-12-19",
-    "last_checked": "2026-12-19",
+    "last_checked": "2026-12-22",
     "latest_release_at_check": "2026-12-16T15:27:17Z",
-    "profile_checked_against": "2026-12-19",
-    "reason": "Cinetic aligns with the profile's core interest in AI agents and developer workflow automation by providing a framework for coding agents to programmatically generate cinematic launch films and motion design from code.",
-    "stars_at_check": 4337,
-    "verdict": "fit"
+    "profile_checked_against": "2026-12-22",
+    "reason": "While it touches on coding agents, its focus on cinematic launch films and motion design falls outside the core profile criteria, leaning more toward creative media generation than developer productivity or core AI orchestration.",
+    "stars_at_check": 9558,
+    "verdict": "maybe"
   },
   "LibreSpark/LibreTV": {
     "first_seen": "2026-10-16",
@@ -421,6 +430,15 @@
     "reason": "This repository is a Minecraft game launcher, which has no technical overlap with the profile's interest areas in AI agent orchestration, developer productivity utilities, fintech, or workflow automation.",
     "stars_at_check": 8792,
     "verdict": "not-fit"
+  },
+  "MengTo/Skills": {
+    "first_seen": "2026-12-22",
+    "last_checked": "2026-12-22",
+    "latest_release_at_check": "2026-12-01T07:13:27Z",
+    "profile_checked_against": "2026-12-22",
+    "reason": "Curated agent skills specifically tailored for AI coding assistants like Claude and Codex align tightly with the profile's core interest in coding agents and developer workflow enhancements.",
+    "stars_at_check": 12739,
+    "verdict": "fit"
   },
   "MervinPraison/PraisonAI": {
     "first_seen": "2026-12-11",
@@ -492,6 +510,15 @@
     "profile_checked_against": "2026-11-05",
     "reason": "This framework aligns directly with the profile's core interest in AI Agents & LLM Orchestration. By providing a graph-based semantic reasoning layer for deterministic query generation and enhanced context retrieval, it directly addresses key architectural challenges in building explainable agent workflows and structured LLM retrieval systems.",
     "stars_at_check": 6010,
+    "verdict": "fit"
+  },
+  "NVIDIA/garak": {
+    "first_seen": "2026-12-22",
+    "last_checked": "2026-12-22",
+    "latest_release_at_check": "2026-12-04T03:02:04Z",
+    "profile_checked_against": "2026-12-22",
+    "reason": "An LLM vulnerability scanner strongly aligns with the profile's emphasis on AI agents, LLM orchestration, and developer tooling, offering essential security evaluation for production systems.",
+    "stars_at_check": 12150,
     "verdict": "fit"
   },
   "NVIDIA/physicsnemo": {
@@ -782,6 +809,15 @@
     "stars_at_check": 3926,
     "verdict": "not-fit"
   },
+  "affaan-m/ECC": {
+    "first_seen": "2026-12-22",
+    "last_checked": "2026-12-22",
+    "latest_release_at_check": "2026-10-01T23:00:36Z",
+    "profile_checked_against": "2026-12-22",
+    "reason": "An agent harness performance optimization system designed for tools like Claude Code and Codex aligns exceptionally well with the profile's core interest in coding agents, agent runners, and developer productivity.",
+    "stars_at_check": 326489,
+    "verdict": "fit"
+  },
   "ag-ui-protocol/ag-ui": {
     "first_seen": "2026-11-15",
     "last_checked": "2026-11-15",
@@ -789,15 +825,6 @@
     "profile_checked_against": "2026-11-15",
     "reason": "This repository aligns strongly with the profile's focus on AI Agents & LLM Orchestration. It provides a standardized agent-user interaction protocol designed to seamlessly integrate autonomous agents into frontend interfaces, facilitating structured UI orchestration and rich interaction patterns for agentic applications.",
     "stars_at_check": 17487,
-    "verdict": "fit"
-  },
-  "agent-substrate/substrate": {
-    "first_seen": "2026-09-22",
-    "last_checked": "2026-09-22",
-    "latest_release_at_check": "2026-09-10T23:39:13Z",
-    "profile_checked_against": "2026-09-22",
-    "reason": "This is a high-signal repository for your interest in AI agent orchestration. As a core system for agents, it likely provides the architectural primitives needed for building complex, autonomous multi-agent workflows, fitting perfectly into your focus on advanced LLM orchestration.",
-    "stars_at_check": 2675,
     "verdict": "fit"
   },
   "akitaonrails/ai-memory": {
@@ -881,6 +908,15 @@
     "stars_at_check": 215676,
     "verdict": "fit"
   },
+  "anomalyco/rune": {
+    "first_seen": "2026-12-22",
+    "last_checked": "2026-12-22",
+    "latest_release_at_check": null,
+    "profile_checked_against": "2026-12-22",
+    "reason": "As a native UI framework without specific backend AI or developer workflow utility, this repository conflicts with the profile's preference against frontend-focused tools lacking architectural depth.",
+    "stars_at_check": 13752,
+    "verdict": "not-fit"
+  },
   "anthropics/claude-plugins-official": {
     "first_seen": "2026-08-28",
     "last_checked": "2026-09-25",
@@ -898,15 +934,6 @@
     "reason": "This repository aligns well with the profile's focus on AI Agents & LLM Orchestration by providing official starter kits and reference architectures for building deployable applications with the Claude API. It offers practical patterns for agentic workflows, function calling, and structured LLM outputs, serving as a useful resource for engineering scalable AI systems.",
     "stars_at_check": 19648,
     "verdict": "fit"
-  },
-  "anthropics/financial-services": {
-    "first_seen": "2026-09-22",
-    "last_checked": "2026-09-22",
-    "latest_release_at_check": null,
-    "profile_checked_against": "2026-09-22",
-    "reason": "While the description is empty, the repository name suggests a focus on financial services, which aligns with your interest in global finance and wealth management. However, without documentation or code visibility, it remains a 'maybe' until its utility for financial engineering or compliance is verified.",
-    "stars_at_check": 36020,
-    "verdict": "maybe"
   },
   "anthropics/skills": {
     "first_seen": "2026-09-25",
@@ -1070,15 +1097,6 @@
     "stars_at_check": 86184,
     "verdict": "maybe"
   },
-  "browser-use/video-use": {
-    "first_seen": "2026-09-22",
-    "last_checked": "2026-09-22",
-    "latest_release_at_check": null,
-    "profile_checked_against": "2026-09-22",
-    "reason": "While it utilizes coding agents, the domain (video editing) does not align with your current focus areas of career-ops, financial management, or general developer productivity tooling. It is a specialized application rather than a foundational orchestration tool.",
-    "stars_at_check": 25490,
-    "verdict": "not-fit"
-  },
   "byoungd/up": {
     "first_seen": "2026-10-01",
     "last_checked": "2026-10-01",
@@ -1214,15 +1232,6 @@
     "stars_at_check": 1754,
     "verdict": "not-fit"
   },
-  "davila7/claude-code-templates": {
-    "first_seen": "2026-09-22",
-    "last_checked": "2026-09-22",
-    "latest_release_at_check": "2026-09-17T01:14:32Z",
-    "profile_checked_against": "2026-09-22",
-    "reason": "Directly supports your interest in coding agents like Claude Code. This tool will enhance your developer productivity by streamlining the configuration and monitoring of your coding agent workflows, making it a practical addition to your toolkit.",
-    "stars_at_check": 30915,
-    "verdict": "fit"
-  },
   "debpalash/VoiceStudio": {
     "first_seen": "2026-09-03",
     "last_checked": "2026-12-21",
@@ -1230,6 +1239,15 @@
     "profile_checked_against": "2026-12-21",
     "reason": "VoiceStudio is a local voice cloning, transcription, and speech generation platform. While it is a comprehensive local AI application, media generation and audio synthesis fall outside the profile's key focus areas of LLM agent orchestration, developer tooling, fintech, and career workflow automation.",
     "stars_at_check": 132074,
+    "verdict": "not-fit"
+  },
+  "deepseek-ai/3FS": {
+    "first_seen": "2026-12-22",
+    "last_checked": "2026-12-22",
+    "latest_release_at_check": null,
+    "profile_checked_against": "2026-12-22",
+    "reason": "A high-performance distributed file system designed for AI training and inference infrastructure sits at the systems level rather than aligning with the profile's focus areas like agent orchestration or workflow automation.",
+    "stars_at_check": 11834,
     "verdict": "not-fit"
   },
   "deepseek-ai/DeepGEMM": {
@@ -1249,15 +1267,6 @@
     "reason": "This is a network security and wireless auditing utility that remains completely outside Aniket's focus areas of AI agents, developer productivity tooling, and FinTech systems.",
     "stars_at_check": 1029,
     "verdict": "not-fit"
-  },
-  "dream-num/univer": {
-    "first_seen": "2026-09-22",
-    "last_checked": "2026-09-22",
-    "latest_release_at_check": "2026-09-17T04:37:21Z",
-    "profile_checked_against": "2026-09-22",
-    "reason": "Univer is highly relevant as an 'Office Harness for AI Agents.' Its ability to unify spreadsheets, docs, and relational tables into a single runtime provides the exact type of structured data environment needed to build sophisticated agents for your career-ops or financial tracking projects.",
-    "stars_at_check": 14885,
-    "verdict": "fit"
   },
   "dsx-ai-factory/nvke": {
     "first_seen": "2026-11-08",
@@ -1567,21 +1576,12 @@
   },
   "google/GNM": {
     "first_seen": "2026-12-20",
-    "last_checked": "2026-12-20",
+    "last_checked": "2026-12-22",
     "latest_release_at_check": null,
-    "profile_checked_against": "2026-12-20",
-    "reason": "While an impressive open ecosystem for computer vision and parametric 3D human modeling, this repository falls outside the profile's core focus areas of AI agent orchestration, developer tooling, fintech, and workflow automation.",
-    "stars_at_check": 3283,
+    "profile_checked_against": "2026-12-22",
+    "reason": "This repository focuses on parametric human models and perception stacks, which has little relevance to the profile's interest in AI agents, developer tooling, or automated workflows.",
+    "stars_at_check": 7395,
     "verdict": "not-fit"
-  },
-  "google/ax": {
-    "first_seen": "2026-09-22",
-    "last_checked": "2026-09-22",
-    "latest_release_at_check": "2026-09-20T03:33:20Z",
-    "profile_checked_against": "2026-09-22",
-    "reason": "As an open agentic orchestration runtime from Google, this is a top-tier candidate for your AI Agents & LLM Orchestration focus. It provides the backend depth and architectural innovation required for building scalable agentic systems.",
-    "stars_at_check": 6720,
-    "verdict": "fit"
   },
   "google/skills": {
     "first_seen": "2026-10-03",
@@ -2141,15 +2141,6 @@
     "stars_at_check": 2273,
     "verdict": "fit"
   },
-  "mvt-project/mvt": {
-    "first_seen": "2026-09-22",
-    "last_checked": "2026-09-22",
-    "latest_release_at_check": "2026-09-21T09:03:53Z",
-    "profile_checked_against": "2026-09-22",
-    "reason": "While technically impressive, this tool is focused on mobile forensics and security auditing. It falls outside your core interests of AI orchestration, career-ops automation, and financial technology.",
-    "stars_at_check": 13779,
-    "verdict": "not-fit"
-  },
   "nginx/nginx": {
     "first_seen": "2026-11-20",
     "last_checked": "2026-11-20",
@@ -2539,11 +2530,11 @@
   },
   "scenario-labs/skills": {
     "first_seen": "2026-11-05",
-    "last_checked": "2026-11-05",
-    "latest_release_at_check": "2026-10-29T15:25:46Z",
-    "profile_checked_against": "2026-11-05",
-    "reason": "This repository aligns directly with the profile's focus on AI Agents & LLM Orchestration, specifically regarding Model Context Protocol (MCP) integrations and agent skill expansion. It enables autonomous agents to dynamically price, select, and invoke multi-modal generation tools.",
-    "stars_at_check": 2660,
+    "last_checked": "2026-12-22",
+    "latest_release_at_check": "2026-12-14T12:52:29Z",
+    "profile_checked_against": "2026-12-22",
+    "reason": "By providing production-ready asset generation skills and Model Context Protocol (MCP) integrations for AI agents, this repository hits directly on the profile's focus on autonomous multi-agent systems and structured generation frameworks.",
+    "stars_at_check": 5884,
     "verdict": "fit"
   },
   "seemoo-lab/openhaystack": {
@@ -2671,15 +2662,6 @@
     "reason": "While Supabase is an established open-source Postgres and backend-as-a-service platform with support for AI applications and vector embeddings, it represents general-purpose cloud infrastructure rather than the profile's targeted focus areas of AI agent orchestration, career-ops pipelines, fintech architecture, or specialized developer productivity utilities.",
     "stars_at_check": 113165,
     "verdict": "not-fit"
-  },
-  "superdesigndev/treg": {
-    "first_seen": "2026-09-22",
-    "last_checked": "2026-09-22",
-    "latest_release_at_check": null,
-    "profile_checked_against": "2026-09-22",
-    "reason": "The concept of an 'OpenRouter for agent tools' is interesting for your interest in LLM orchestration, but the lack of a release and limited documentation makes it a 'maybe.' It requires further investigation to ensure it isn't just a basic wrapper.",
-    "stars_at_check": 1960,
-    "verdict": "maybe"
   },
   "sveltejs/svelte": {
     "first_seen": "2026-11-17",

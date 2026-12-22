@@ -308,9 +308,9 @@ window.REPORADAR_DIGESTS = {
         "id": "affaan-m/ECC",
         "owner": "affaan-m",
         "name": "ECC",
-        "stars": 246513,
+        "stars": 326489,
         "language": "TypeScript",
-        "pushedAt": "2026-09-03",
+        "pushedAt": "2026-10-01",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -1158,7 +1158,7 @@ window.REPORADAR_DIGESTS = {
         "name": "substrate",
         "stars": 2675,
         "language": "TypeScript",
-        "pushedAt": "2026-09-10",
+        "pushedAt": "2026-09-22",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -1175,7 +1175,7 @@ window.REPORADAR_DIGESTS = {
         "name": "univer",
         "stars": 14885,
         "language": "TypeScript",
-        "pushedAt": "2026-09-17",
+        "pushedAt": "2026-09-22",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -1192,7 +1192,7 @@ window.REPORADAR_DIGESTS = {
         "name": "claude-code-templates",
         "stars": 30915,
         "language": "Markdown",
-        "pushedAt": "2026-09-17",
+        "pushedAt": "2026-09-22",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -1209,7 +1209,7 @@ window.REPORADAR_DIGESTS = {
         "name": "ax",
         "stars": 6720,
         "language": "Python",
-        "pushedAt": "2026-09-20",
+        "pushedAt": "2026-09-22",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -1260,7 +1260,7 @@ window.REPORADAR_DIGESTS = {
         "name": "mvt",
         "stars": 13779,
         "language": "Python",
-        "pushedAt": "2026-09-21",
+        "pushedAt": "2026-09-22",
         "confidence": "low",
         "verdict": "not-fit",
         "verdictLabel": "ARCHIVED / PASS",
@@ -6356,9 +6356,9 @@ window.REPORADAR_DIGESTS = {
         "id": "scenario-labs/skills",
         "owner": "scenario-labs",
         "name": "skills",
-        "stars": 2660,
+        "stars": 5884,
         "language": "Markdown",
-        "pushedAt": "2026-10-29",
+        "pushedAt": "2026-12-14",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -10903,7 +10903,7 @@ window.REPORADAR_DIGESTS = {
         "id": "Leonxlnx/cinetic",
         "owner": "Leonxlnx",
         "name": "cinetic",
-        "stars": 4337,
+        "stars": 9558,
         "language": "Unknown",
         "pushedAt": "2026-12-16",
         "confidence": "high",
@@ -11018,7 +11018,7 @@ window.REPORADAR_DIGESTS = {
         "id": "HiveForensics-AI/knolo-core",
         "owner": "HiveForensics-AI",
         "name": "knolo-core",
-        "stars": 545,
+        "stars": 1289,
         "language": "Unknown",
         "pushedAt": "2026-10-10",
         "confidence": "high",
@@ -11112,9 +11112,9 @@ window.REPORADAR_DIGESTS = {
         "id": "google/GNM",
         "owner": "google",
         "name": "GNM",
-        "stars": 3283,
+        "stars": 7395,
         "language": "Unknown",
-        "pushedAt": "2026-12-20",
+        "pushedAt": "2026-12-22",
         "confidence": "low",
         "verdict": "not-fit",
         "verdictLabel": "ARCHIVED / PASS",
@@ -11283,26 +11283,261 @@ window.REPORADAR_DIGESTS = {
         "useCaseNote": ""
       }
     ]
+  },
+  "2026-12-22": {
+    "date": "2026-12-22",
+    "evaluatedCount": 10,
+    "skippedCount": 7,
+    "stats": {
+      "fit": 5,
+      "maybe": 1,
+      "notFit": 4,
+      "total": 10
+    },
+    "summary": {
+      "evaluated": 10,
+      "skipped": 7,
+      "fit": 5,
+      "maybe": 1,
+      "notFit": 4,
+      "total": 10
+    },
+    "repos": [
+      {
+        "id": "NVIDIA/garak",
+        "owner": "NVIDIA",
+        "name": "garak",
+        "stars": 12150,
+        "language": "Unknown",
+        "pushedAt": "2026-12-04",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "An LLM vulnerability scanner strongly aligns with the profile's emphasis on AI agents, LLM orchestration, and developer tooling, offering essential security evaluation for production systems.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/NVIDIA/garak",
+        "useCases": [
+          {
+            "title": "Build a standardized red-teaming evaluation harness",
+            "kind": "build",
+            "effort": "project",
+            "focus": "Developer Productivity & Tooling",
+            "pitch": "Create a custom evaluation suite for internal LLM-based tools by leveraging existing probes and detectors to maintain high-quality, secure development standards. This reduces manual testing overhead by automating the detection of model weaknesses.",
+            "firstStep": "Use `garak --list_probes` to identify relevant plugins for the specific application architecture."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "scenario-labs/skills",
+        "owner": "scenario-labs",
+        "name": "skills",
+        "stars": 5884,
+        "language": "Markdown",
+        "pushedAt": "2026-12-14",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "By providing production-ready asset generation skills and Model Context Protocol (MCP) integrations for AI agents, this repository hits directly on the profile's focus on autonomous multi-agent systems and structured generation frameworks.",
+        "classification": "resurfaced",
+        "topics": [],
+        "url": "https://github.com/scenario-labs/skills",
+        "useCases": [
+          {
+            "title": "Automate game asset generation pipelines",
+            "kind": "automate",
+            "effort": "hour",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Integrate Scenario's MCP server into coding agents to enable autonomous creation of production-ready textures, skyboxes, and 3D assets directly within development workflows. This reduces manual asset sourcing time by allowing agents to trigger specialized generation skills based on project requirements.",
+            "firstStep": "Run `claude mcp add --transport http scenario https://mcp.scenario.com/mcp` to connect the MCP server to a local agent."
+          },
+          {
+            "title": "Build expert-driven DCC automation workflows",
+            "kind": "build",
+            "effort": "weekend",
+            "focus": "Developer Productivity & Tooling",
+            "pitch": "Leverage specialized skill families to automate complex tasks in software like Blender, Maya, and Unreal Engine. By distilling expert tutorials into executable scripts, developers can standardize high-fidelity content creation processes across their local machine environments.",
+            "firstStep": "Execute `npx skills add scenario-labs/skills` and select the desired expert tools group from the installer menu."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "affaan-m/ECC",
+        "owner": "affaan-m",
+        "name": "ECC",
+        "stars": 326489,
+        "language": "TypeScript",
+        "pushedAt": "2026-10-01",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "An agent harness performance optimization system designed for tools like Claude Code and Codex aligns exceptionally well with the profile's core interest in coding agents, agent runners, and developer productivity.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/affaan-m/ECC",
+        "useCases": [
+          {
+            "title": "Optimize Claude Code Performance Using ECC Plugin",
+            "kind": "integrate",
+            "effort": "hour",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Integrate the agent harness performance optimization system to enhance coding agents like Claude Code with structured skills, memory, and instincts. This significantly improves local agent reliability and execution efficiency for autonomous coding workflows.",
+            "firstStep": "Run the guided setup to install the `ecc@ecc` plugin into Claude Code."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "HiveForensics-AI/knolo-core",
+        "owner": "HiveForensics-AI",
+        "name": "knolo-core",
+        "stars": 1289,
+        "language": "Unknown",
+        "pushedAt": "2026-10-10",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "This repository directly supports the profile's focus on AI agents and LLM orchestration by providing a deterministic, local-first framework for agent-to-agent knowledge sharing via Model Context Protocol.",
+        "classification": "resurfaced",
+        "topics": [],
+        "url": "https://github.com/HiveForensics-AI/knolo-core",
+        "useCases": [
+          {
+            "title": "Standardize audit trails for automated technical workflows",
+            "kind": "automate",
+            "effort": "hour",
+            "focus": "Career-Ops & Workflow Automation",
+            "pitch": "Use Knolo's receipt system to generate immutable audit logs for automated candidate screening or interview evaluation pipelines. By pinning the knowledge used during decision-making, the system provides a verifiable record of why specific conclusions were reached.",
+            "firstStep": "Experiment with `knolo receipt export` and `knolo receipt verify` to capture and validate the evidence used in a specific automated task."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "MengTo/Skills",
+        "owner": "MengTo",
+        "name": "Skills",
+        "stars": 12739,
+        "language": "Markdown",
+        "pushedAt": "2026-12-01",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "Curated agent skills specifically tailored for AI coding assistants like Claude and Codex align tightly with the profile's core interest in coding agents and developer workflow enhancements.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/MengTo/Skills",
+        "useCases": [],
+        "useCaseNote": "No suggestion passed quality checks"
+      },
+      {
+        "id": "Leonxlnx/cinetic",
+        "owner": "Leonxlnx",
+        "name": "cinetic",
+        "stars": 9558,
+        "language": "Unknown",
+        "pushedAt": "2026-12-16",
+        "confidence": "medium",
+        "verdict": "maybe",
+        "verdictLabel": "UNDER REVIEW",
+        "reason": "While it touches on coding agents, its focus on cinematic launch films and motion design falls outside the core profile criteria, leaning more toward creative media generation than developer productivity or core AI orchestration.",
+        "classification": "resurfaced",
+        "topics": [],
+        "url": "https://github.com/Leonxlnx/cinetic",
+        "useCases": [],
+        "useCaseNote": "No suggestion passed quality checks"
+      },
+      {
+        "id": "google/GNM",
+        "owner": "google",
+        "name": "GNM",
+        "stars": 7395,
+        "language": "Unknown",
+        "pushedAt": "2026-12-22",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "This repository focuses on parametric human models and perception stacks, which has little relevance to the profile's interest in AI agents, developer tooling, or automated workflows.",
+        "classification": "resurfaced",
+        "topics": [],
+        "url": "https://github.com/google/GNM",
+        "useCases": [],
+        "useCaseNote": ""
+      },
+      {
+        "id": "HuskerMinion/techo5",
+        "owner": "HuskerMinion",
+        "name": "techo5",
+        "stars": 1850,
+        "language": "Unknown",
+        "pushedAt": "2026-12-22",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "Providing open firmware and local voice satellite features for smart hardware is outside the scope of the profile, which centers on software AI agents, workflow automation, and developer tooling.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/HuskerMinion/techo5",
+        "useCases": [],
+        "useCaseNote": ""
+      },
+      {
+        "id": "anomalyco/rune",
+        "owner": "anomalyco",
+        "name": "rune",
+        "stars": 13752,
+        "language": "Unknown",
+        "pushedAt": "2026-12-22",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "As a native UI framework without specific backend AI or developer workflow utility, this repository conflicts with the profile's preference against frontend-focused tools lacking architectural depth.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/anomalyco/rune",
+        "useCases": [],
+        "useCaseNote": ""
+      },
+      {
+        "id": "deepseek-ai/3FS",
+        "owner": "deepseek-ai",
+        "name": "3FS",
+        "stars": 11834,
+        "language": "Unknown",
+        "pushedAt": "2026-12-22",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "A high-performance distributed file system designed for AI training and inference infrastructure sits at the systems level rather than aligning with the profile's focus areas like agent orchestration or workflow automation.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/deepseek-ai/3FS",
+        "useCases": [],
+        "useCaseNote": ""
+      }
+    ]
   }
 };
 
 // Non-enumerable metadata helpers for ergonomic access without polluting Object.keys()
 Object.defineProperty(window.REPORADAR_DIGESTS, 'dates', {
-  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"],
+  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"],
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestDate', {
-  value: "2026-12-21",
+  value: "2026-12-22",
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestActiveDate', {
-  value: "2026-12-21",
+  value: "2026-12-22",
   enumerable: false,
   configurable: true,
   writable: true

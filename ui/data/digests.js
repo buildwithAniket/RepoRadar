@@ -11518,26 +11518,149 @@ window.REPORADAR_DIGESTS = {
         "useCaseNote": ""
       }
     ]
+  },
+  "2026-12-23": {
+    "date": "2026-12-23",
+    "evaluatedCount": 6,
+    "skippedCount": 14,
+    "stats": {
+      "fit": 1,
+      "maybe": 1,
+      "notFit": 4,
+      "total": 6
+    },
+    "summary": {
+      "evaluated": 6,
+      "skipped": 14,
+      "fit": 1,
+      "maybe": 1,
+      "notFit": 4,
+      "total": 6
+    },
+    "repos": [
+      {
+        "id": "NVIDIA/NOCA",
+        "owner": "NVIDIA",
+        "name": "NOCA",
+        "stars": 9691,
+        "language": "Unknown",
+        "pushedAt": "2026-12-23",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "This repository directly aligns with the AI agents and LLM orchestration interest area by providing a computer-use agent and CLI framework for desktop, browser, and terminal automation on isolated targets. Its system architecture and utility for autonomous workflow execution make it an exceptional match for the profile.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/NVIDIA/NOCA",
+        "useCases": [],
+        "useCaseNote": "No suggestion passed quality checks"
+      },
+      {
+        "id": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "owner": "nextlevelbuilder",
+        "name": "ui-ux-pro-max-skill",
+        "stars": 167738,
+        "language": "Unknown",
+        "pushedAt": "2026-08-13",
+        "confidence": "medium",
+        "verdict": "maybe",
+        "verdictLabel": "UNDER REVIEW",
+        "reason": "While it relates to developer productivity and AI-driven skill augmentation for design intelligence, it leans heavily toward frontend UI/UX generation, lacking deep backend or orchestration utility. However, its integration as an AI capability layer warrants consideration regarding developer workflow enhancements.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "useCases": [],
+        "useCaseNote": "No suggestion passed quality checks"
+      },
+      {
+        "id": "twbs/bootstrap",
+        "owner": "twbs",
+        "name": "bootstrap",
+        "stars": 175497,
+        "language": "JavaScript",
+        "pushedAt": "2026-11-11",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "As a classic general-purpose HTML, CSS, and JS framework, this repository fails to meet the core focus areas of the profile, which centers on advanced AI agents, developer productivity tooling, fin-tech systems, and workflow automation rather than traditional UI component libraries.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/twbs/bootstrap",
+        "useCases": [],
+        "useCaseNote": ""
+      },
+      {
+        "id": "Jakubantalik/transitions.dev",
+        "owner": "Jakubantalik",
+        "name": "transitions.dev",
+        "stars": 7635,
+        "language": "Unknown",
+        "pushedAt": "2026-12-23",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "This repository focuses primarily on frontend UI motion and animation transitions, acting as a library and skill for visual design. It offers minimal alignment with the profile's core focus areas like LLM orchestration, agent runners, or workflow automation.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/Jakubantalik/transitions.dev",
+        "useCases": [],
+        "useCaseNote": ""
+      },
+      {
+        "id": "vitejs/vite",
+        "owner": "vitejs",
+        "name": "vite",
+        "stars": 84885,
+        "language": "Python",
+        "pushedAt": "2026-12-21",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "Although Vite is a premier developer tool in the frontend ecosystem, it is a build tool rather than a high-performance Python utility, AI agent, or workflow automation system, rendering it outside the primary scope of the profile.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/vitejs/vite",
+        "useCases": [],
+        "useCaseNote": ""
+      },
+      {
+        "id": "hacksider/Deep-Live-Cam",
+        "owner": "hacksider",
+        "name": "Deep-Live-Cam",
+        "stars": 100998,
+        "language": "Unknown",
+        "pushedAt": "2026-12-14",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "This repository provides real-time face swapping and deepfake video capabilities. While technologically sophisticated, it falls outside the core focus areas of the profile, which prioritizes AI agent orchestration, developer tooling, workflow automation, and financial systems.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/hacksider/Deep-Live-Cam",
+        "useCases": [],
+        "useCaseNote": ""
+      }
+    ]
   }
 };
 
 // Non-enumerable metadata helpers for ergonomic access without polluting Object.keys()
 Object.defineProperty(window.REPORADAR_DIGESTS, 'dates', {
-  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"],
+  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"],
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestDate', {
-  value: "2026-12-22",
+  value: "2026-12-23",
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestActiveDate', {
-  value: "2026-12-22",
+  value: "2026-12-23",
   enumerable: false,
   configurable: true,
   writable: true

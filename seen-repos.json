@@ -323,6 +323,15 @@
     "stars_at_check": 31554,
     "verdict": "fit"
   },
+  "Jakubantalik/transitions.dev": {
+    "first_seen": "2026-12-23",
+    "last_checked": "2026-12-23",
+    "latest_release_at_check": null,
+    "profile_checked_against": "2026-12-23",
+    "reason": "This repository focuses primarily on frontend UI motion and animation transitions, acting as a library and skill for visual design. It offers minimal alignment with the profile's core focus areas like LLM orchestration, agent runners, or workflow automation.",
+    "stars_at_check": 7635,
+    "verdict": "not-fit"
+  },
   "JetBrains/thinkrail": {
     "first_seen": "2026-10-26",
     "last_checked": "2026-10-28",
@@ -474,6 +483,15 @@
     "profile_checked_against": "2026-09-25",
     "reason": "This is a high-performance tool essential for your interest in developer productivity and AI engineering. Mastering model compression and inference optimization is a key differentiator for building scalable, production-grade agent systems.",
     "stars_at_check": 4156,
+    "verdict": "fit"
+  },
+  "NVIDIA/NOCA": {
+    "first_seen": "2026-12-23",
+    "last_checked": "2026-12-23",
+    "latest_release_at_check": "2026-12-23T04:48:08Z",
+    "profile_checked_against": "2026-12-23",
+    "reason": "This repository directly aligns with the AI agents and LLM orchestration interest area by providing a computer-use agent and CLI framework for desktop, browser, and terminal automation on isolated targets. Its system architecture and utility for autonomous workflow execution make it an exceptional match for the profile.",
+    "stars_at_check": 9691,
     "verdict": "fit"
   },
   "NVIDIA/OpenShell": {
@@ -1601,6 +1619,15 @@
     "stars_at_check": 29423,
     "verdict": "not-fit"
   },
+  "hacksider/Deep-Live-Cam": {
+    "first_seen": "2026-12-23",
+    "last_checked": "2026-12-23",
+    "latest_release_at_check": "2026-12-14T07:06:28Z",
+    "profile_checked_against": "2026-12-23",
+    "reason": "This repository provides real-time face swapping and deepfake video capabilities. While technologically sophisticated, it falls outside the core focus areas of the profile, which prioritizes AI agent orchestration, developer tooling, workflow automation, and financial systems.",
+    "stars_at_check": 100998,
+    "verdict": "not-fit"
+  },
   "harry0703/MoneyPrinterTurbo": {
     "first_seen": "2026-10-01",
     "last_checked": "2026-10-01",
@@ -2140,6 +2167,15 @@
     "reason": "This project is a strong fit for the profile's core focus on AI agents and coding agents, as it implements a multi-agent harness to orchestrate systems like Claude Code and Codex together.",
     "stars_at_check": 2273,
     "verdict": "fit"
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+    "first_seen": "2026-12-23",
+    "last_checked": "2026-12-23",
+    "latest_release_at_check": "2026-08-13T17:10:40Z",
+    "profile_checked_against": "2026-12-23",
+    "reason": "While it relates to developer productivity and AI-driven skill augmentation for design intelligence, it leans heavily toward frontend UI/UX generation, lacking deep backend or orchestration utility. However, its integration as an AI capability layer warrants consideration regarding developer workflow enhancements.",
+    "stars_at_check": 167738,
+    "verdict": "maybe"
   },
   "nginx/nginx": {
     "first_seen": "2026-11-20",
@@ -2807,6 +2843,15 @@
     "stars_at_check": 28917,
     "verdict": "fit"
   },
+  "twbs/bootstrap": {
+    "first_seen": "2026-12-23",
+    "last_checked": "2026-12-23",
+    "latest_release_at_check": "2026-11-11T17:53:55Z",
+    "profile_checked_against": "2026-12-23",
+    "reason": "As a classic general-purpose HTML, CSS, and JS framework, this repository fails to meet the core focus areas of the profile, which centers on advanced AI agents, developer productivity tooling, fin-tech systems, and workflow automation rather than traditional UI component libraries.",
+    "stars_at_check": 175497,
+    "verdict": "not-fit"
+  },
   "twentyhq/twenty": {
     "first_seen": "2026-10-22",
     "last_checked": "2026-10-22",
@@ -2896,6 +2941,15 @@
     "reason": "This repository aligns directly with the profile's core focus on AI agents and LLM orchestration. Providing an open agent skills tool via an intuitive command-line interface, it addresses agent capability management and workflow automation, making it a strong addition to modern developer productivity tooling for agent ecosystems.",
     "stars_at_check": 34713,
     "verdict": "fit"
+  },
+  "vitejs/vite": {
+    "first_seen": "2026-12-23",
+    "last_checked": "2026-12-23",
+    "latest_release_at_check": "2026-12-21T08:22:18Z",
+    "profile_checked_against": "2026-12-23",
+    "reason": "Although Vite is a premier developer tool in the frontend ecosystem, it is a build tool rather than a high-performance Python utility, AI agent, or workflow automation system, rendering it outside the primary scope of the profile.",
+    "stars_at_check": 84885,
+    "verdict": "not-fit"
   },
   "vllm-project/vllm": {
     "first_seen": "2026-10-21",

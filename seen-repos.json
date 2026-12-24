@@ -980,6 +980,15 @@
     "stars_at_check": 10643,
     "verdict": "maybe"
   },
+  "apache/kafka": {
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "latest_release_at_check": null,
+    "profile_checked_against": "2026-12-24",
+    "reason": "Represents general event-streaming infrastructure rather than targeting the profile's specific focus areas of AI agent orchestration, developer workflow CLI tools, or financial systems.",
+    "stars_at_check": 34510,
+    "verdict": "not-fit"
+  },
   "appwrite/appwrite": {
     "first_seen": "2026-11-19",
     "last_checked": "2026-11-19",
@@ -1286,6 +1295,15 @@
     "stars_at_check": 1029,
     "verdict": "not-fit"
   },
+  "dmlc/xgboost": {
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "latest_release_at_check": "2026-12-21T11:31:25Z",
+    "profile_checked_against": "2026-12-24",
+    "reason": "Provides scalable gradient boosting for traditional tabular machine learning and quantitative modeling, offering potential relevance to algorithmic wealth management but lacking direct integration with the profile's main focus on LLM agents and workflow automation.",
+    "stars_at_check": 29217,
+    "verdict": "maybe"
+  },
   "dsx-ai-factory/nvke": {
     "first_seen": "2026-11-08",
     "last_checked": "2026-11-08",
@@ -1331,6 +1349,15 @@
     "stars_at_check": 10106,
     "verdict": "not-fit"
   },
+  "electron/electron": {
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "latest_release_at_check": "2026-12-18T04:10:59Z",
+    "profile_checked_against": "2026-12-24",
+    "reason": "Focuses on cross-platform desktop frontend application development, falling outside the profile's specific interests in AI agent runners, high-performance Python utilities, and FinTech systems.",
+    "stars_at_check": 124586,
+    "verdict": "not-fit"
+  },
   "elementalsouls/Claude-BugHunter": {
     "first_seen": "2026-11-16",
     "last_checked": "2026-12-01",
@@ -1339,6 +1366,15 @@
     "reason": "This repository aligns directly with the profile's core interest in AI Agents & LLM Orchestration, specifically building custom skill frameworks for coding agents like Claude Code. By providing 85 specialized skills, slash commands, and hundreds of curated vulnerability patterns, it turns standard LLM capabilities into an automated security and red-teaming workflow. It offers significant practical utility and architectural value for agent-driven developer productivity rather than being a superficial wrapper.",
     "stars_at_check": 31387,
     "verdict": "fit"
+  },
+  "eslint/eslint": {
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "latest_release_at_check": "2026-12-11T19:36:35Z",
+    "profile_checked_against": "2026-12-24",
+    "reason": "Broadly touches developer productivity through JavaScript linting, but lacks direct alignment with the profile's prioritized focus areas in Python developer tooling, LLM orchestration, and workflow automation.",
+    "stars_at_check": 27802,
+    "verdict": "maybe"
   },
   "etcd-io/etcd": {
     "first_seen": "2026-11-07",
@@ -1357,6 +1393,15 @@
     "reason": "Aligns closely with Core Focus Area 2 (Career-Ops & Workflow Automation). While targeted at sales, its end-to-end autonomous pipeline for discovering prospects, verifying contacts, synthesizing personalized LLM outreach, and managing replies shares identical architecture with automated candidate sourcing and networking pipelines.",
     "stars_at_check": 9440,
     "verdict": "fit"
+  },
+  "evanw/esbuild": {
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "latest_release_at_check": "2026-08-08T19:58:58Z",
+    "profile_checked_against": "2026-12-24",
+    "reason": "Represents high-performance developer tooling for JavaScript bundling, providing minor relevance to developer productivity but lacking direct alignment with the profile's focus on Python utilities, LLM workflows, or FinTech applications.",
+    "stars_at_check": 40364,
+    "verdict": "maybe"
   },
   "expo/skills": {
     "first_seen": "2026-10-29",
@@ -1536,6 +1581,24 @@
     "profile_checked_against": "2026-12-08",
     "reason": "Harbor is an enterprise container image registry focused on artifact security and vulnerability scanning, operating at the platform DevOps layer rather than meeting the targeted focus areas of the profile.",
     "stars_at_check": 29900,
+    "verdict": "not-fit"
+  },
+  "gohugoio/hugo": {
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "latest_release_at_check": "2026-12-22T15:33:47Z",
+    "profile_checked_against": "2026-12-24",
+    "reason": "Functioning as a static site generator for web publishing, this repository falls outside the scope of the profile's core interests in AI agents, developer workflow automation, and financial technology.",
+    "stars_at_check": 91009,
+    "verdict": "not-fit"
+  },
+  "golang/go": {
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "latest_release_at_check": null,
+    "profile_checked_against": "2026-12-24",
+    "reason": "Serves as a foundational programming language runtime and toolchain, which is too broad and general to align with the profile's specific focus areas like LLM orchestration, developer workflow automation, or FinTech tooling.",
+    "stars_at_check": 138462,
     "verdict": "not-fit"
   },
   "google-deepmind/mujoco": {
@@ -1826,6 +1889,15 @@
     "stars_at_check": 7393,
     "verdict": "fit"
   },
+  "kalil0321/reverse-api-engineer": {
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "latest_release_at_check": "2026-12-23T03:58:36Z",
+    "profile_checked_against": "2026-12-24",
+    "reason": "Highly relevant to the profile's AI Agents and Developer Productivity focus areas, providing a CLI utility to reverse-engineer websites into typed API clients compatible with coding agents like Claude Code, Codex, and Cursor.",
+    "stars_at_check": 9047,
+    "verdict": "fit"
+  },
   "karpathy/nanochat": {
     "first_seen": "2026-11-03",
     "last_checked": "2026-11-03",
@@ -1842,6 +1914,15 @@
     "profile_checked_against": "2026-09-26",
     "reason": "While an elite resource for systems engineering and deep infrastructure knowledge, it serves as an educational guide rather than a functional tool, framework, or utility matching Aniket's primary core tracks.",
     "stars_at_check": 50163,
+    "verdict": "maybe"
+  },
+  "keycloak/keycloak": {
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "latest_release_at_check": "2026-12-21T08:32:23Z",
+    "profile_checked_against": "2026-12-24",
+    "reason": "Offers identity and access management relevant to enterprise compliance and secure FinTech infrastructure, though it lacks direct connections to AI agent runners, high-performance Python systems, or developer productivity tools.",
+    "stars_at_check": 38688,
     "verdict": "maybe"
   },
   "koala73/worldmonitor": {
@@ -2105,6 +2186,15 @@
     "stars_at_check": 84224,
     "verdict": "maybe"
   },
+  "mlflow/mlflow": {
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "latest_release_at_check": "2026-12-21T05:24:01Z",
+    "profile_checked_against": "2026-12-24",
+    "reason": "Aligns directly with the profile's core focus on AI Agents & LLM Orchestration as an open-source platform designed for evaluating, tracking, monitoring, and optimizing production-grade LLM applications and autonomous agent workflows.",
+    "stars_at_check": 29866,
+    "verdict": "fit"
+  },
   "modelcontextprotocol/servers": {
     "first_seen": "2026-10-01",
     "last_checked": "2026-10-01",
@@ -2113,6 +2203,15 @@
     "reason": "This repository provides essential reference implementations and servers for the Model Context Protocol (MCP), aligning directly with the profile's focus on AI agent orchestration, tool integration, and developer infrastructure.",
     "stars_at_check": 90875,
     "verdict": "fit"
+  },
+  "mongodb/mongo": {
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "latest_release_at_check": null,
+    "profile_checked_against": "2026-12-24",
+    "reason": "Provides general-purpose database infrastructure, which sits outside the targeted domain focus areas of the profile such as LLM orchestration, developer CLI tools, or FinTech platforms.",
+    "stars_at_check": 28826,
+    "verdict": "not-fit"
   },
   "morluto/rea": {
     "first_seen": "2026-10-07",
@@ -2131,6 +2230,15 @@
     "reason": "Although mpv is a versatile command-line media player, it operates in the multimedia utility domain and does not align with the profile's interests in developer productivity systems, AI orchestration, or financial software.",
     "stars_at_check": 37947,
     "verdict": "not-fit"
+  },
+  "mrdoob/three.js": {
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "latest_release_at_check": "2026-12-21T04:44:54Z",
+    "profile_checked_against": "2026-12-24",
+    "reason": "Functions as a general 3D graphics rendering engine for web applications, offering minor visual interface overlap with stack components but falling outside the profile's core priorities in AI agent orchestration and backend developer tooling.",
+    "stars_at_check": 122429,
+    "verdict": "maybe"
   },
   "msitarzewski/agency-agents": {
     "first_seen": "2026-10-06",
@@ -2166,6 +2274,15 @@
     "profile_checked_against": "2026-09-29",
     "reason": "This project is a strong fit for the profile's core focus on AI agents and coding agents, as it implements a multi-agent harness to orchestrate systems like Claude Code and Codex together.",
     "stars_at_check": 2273,
+    "verdict": "fit"
+  },
+  "n8n-io/n8n": {
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "latest_release_at_check": "2026-12-23T09:36:22Z",
+    "profile_checked_against": "2026-12-24",
+    "reason": "Directly aligns with the profile's emphasis on Workflow Automation and AI Agents by providing an extensible automation platform with native LLM orchestration, multi-tool integrations, and self-hosting support.",
+    "stars_at_check": 215278,
     "verdict": "fit"
   },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
@@ -2454,6 +2571,15 @@
     "profile_checked_against": "2026-11-19",
     "reason": "This curated collection directly serves the profile's core interest in AI agents and LLM orchestration by providing extensive resources and servers implementing the Model Context Protocol.",
     "stars_at_check": 98185,
+    "verdict": "fit"
+  },
+  "pydantic/pydantic": {
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "latest_release_at_check": "2026-11-19T13:50:36Z",
+    "profile_checked_against": "2026-12-24",
+    "reason": "Strongly matches the profile's focus on high-performance Python systems and structured generation frameworks, serving as a foundational data validation library heavily used in LLM structured output parsing.",
+    "stars_at_check": 30335,
     "verdict": "fit"
   },
   "pytorch/pytorch": {
@@ -2752,15 +2878,6 @@
     "reason": "TensorFlow is a foundational deep learning framework rather than an agent runner, workflow automation pipeline, or developer tooling utility. Its general-purpose machine learning scope is broader than the specific application layers targeted by the profile.",
     "stars_at_check": 200806,
     "verdict": "not-fit"
-  },
-  "test-org/victory-audit-test": {
-    "first_seen": "2026-09-24",
-    "last_checked": "2026-09-24",
-    "latest_release_at_check": "v1.0.0",
-    "profile_checked_against": "2026-09-24",
-    "reason": "Independent audit dry-run validation.",
-    "stars_at_check": 1234,
-    "verdict": "fit"
   },
   "tester-army/e2e": {
     "first_seen": "2026-10-05",

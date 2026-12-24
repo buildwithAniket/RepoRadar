@@ -11641,26 +11641,380 @@ window.REPORADAR_DIGESTS = {
         "useCaseNote": ""
       }
     ]
+  },
+  "2026-12-24": {
+    "date": "2026-12-24",
+    "evaluatedCount": 14,
+    "skippedCount": 9,
+    "stats": {
+      "fit": 4,
+      "maybe": 5,
+      "notFit": 5,
+      "total": 14
+    },
+    "summary": {
+      "evaluated": 14,
+      "skipped": 9,
+      "fit": 4,
+      "maybe": 5,
+      "notFit": 5,
+      "total": 14
+    },
+    "repos": [
+      {
+        "id": "mlflow/mlflow",
+        "owner": "mlflow",
+        "name": "mlflow",
+        "stars": 29866,
+        "language": "Unknown",
+        "pushedAt": "2026-12-21",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "Aligns directly with the profile's core focus on AI Agents & LLM Orchestration as an open-source platform designed for evaluating, tracking, monitoring, and optimizing production-grade LLM applications and autonomous agent workflows.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/mlflow/mlflow",
+        "useCases": [
+          {
+            "title": "Trace RepoRadar judge evaluations using MLflow",
+            "kind": "integrate",
+            "effort": "weekend",
+            "focus": "RepoRadar",
+            "pitch": "Instrument RepoRadar's LLM judgment pipeline with MLflow tracing to record latencies, API costs, and fallback model decisions. This provides full observability into daily repository scouting evaluation runs.",
+            "firstStep": "Run `uvx mlflow server` to launch a local tracking instance and initialize `mlflow.set_tracking_uri(\"http://localhost:5000\")` inside RepoRadar's judge script."
+          },
+          {
+            "title": "Manage LLM provider fallbacks via AI Gateway",
+            "kind": "build",
+            "effort": "weekend",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Establish a unified API endpoint using MLflow AI Gateway to manage rate limits, credential routing, and failovers across multiple model backends for multi-agent workflows. This keeps provider orchestration logic out of agent runner code while standardizing request routing.",
+            "firstStep": "Start the MLflow service using `uvx mlflow server` and configure OpenAI-compatible route definitions pointing to your target model endpoints."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "pydantic/pydantic",
+        "owner": "pydantic",
+        "name": "pydantic",
+        "stars": 30335,
+        "language": "Python",
+        "pushedAt": "2026-11-19",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "Strongly matches the profile's focus on high-performance Python systems and structured generation frameworks, serving as a foundational data validation library heavily used in LLM structured output parsing.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/pydantic/pydantic",
+        "useCases": [
+          {
+            "title": "Validate RepoRadar pipeline payloads",
+            "kind": "integrate",
+            "effort": "hour",
+            "focus": "RepoRadar",
+            "pitch": "Replace raw dictionary parsing in RepoRadar's judgment pipeline with structured data schemas to catch malformed Gemini REST API responses. This prevents rendering errors in the daily digest build.",
+            "firstStep": "Install the library via `pip install -U pydantic` and subclass `BaseModel` to validate LLM response objects in the judging pipeline."
+          },
+          {
+            "title": "Enforce structured output schemas for AI agents",
+            "kind": "build",
+            "effort": "weekend",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Define strictly typed models for agent tool parameters and structured reasoning steps. This ensures multi-agent orchestrators parse and validate tool calls and JSON responses before downstream execution.",
+            "firstStep": "Import `from pydantic import BaseModel` and create typed schema classes to parse input payloads within autonomous agent runners."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "n8n-io/n8n",
+        "owner": "n8n-io",
+        "name": "n8n",
+        "stars": 215278,
+        "language": "Unknown",
+        "pushedAt": "2026-12-23",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "Directly aligns with the profile's emphasis on Workflow Automation and AI Agents by providing an extensible automation platform with native LLM orchestration, multi-tool integrations, and self-hosting support.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/n8n-io/n8n",
+        "useCases": [
+          {
+            "title": "Automate candidate tracking and career workflows",
+            "kind": "automate",
+            "effort": "hour",
+            "focus": "Career-Ops & Workflow Automation",
+            "pitch": "The profile can deploy self-hosted pipelines that connect applicant tracking databases with messaging services and custom scripts. Combining pre-built nodes with inline code ensures end-to-end recruitment task automation without managing custom backend boilerplate.",
+            "firstStep": "Run `docker run -it --rm --name n8n -p 5678:5678 -v n8n_data:/home/node/.n8n docker.n8n.io/n8nio/n8n` to launch the local engine at `http://localhost:5678`."
+          },
+          {
+            "title": "Build multi-provider LLM agents with custom tooling",
+            "kind": "build",
+            "effort": "weekend",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "The profile can construct multi-step autonomous agents that dynamically switch model backends based on workload requirements. Integrating Python execution nodes alongside model orchestration allows complex tool calling and human approval loops.",
+            "firstStep": "Run `curl -fsSL https://get.n8n.io | sh` to execute the quick start setup."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "kalil0321/reverse-api-engineer",
+        "owner": "kalil0321",
+        "name": "reverse-api-engineer",
+        "stars": 9047,
+        "language": "Unknown",
+        "pushedAt": "2026-12-23",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "Highly relevant to the profile's AI Agents and Developer Productivity focus areas, providing a CLI utility to reverse-engineer websites into typed API clients compatible with coding agents like Claude Code, Codex, and Cursor.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/kalil0321/reverse-api-engineer",
+        "useCases": [
+          {
+            "title": "Reverse-engineer careers pages into typed job APIs",
+            "kind": "automate",
+            "effort": "hour",
+            "focus": "Career-Ops & Workflow Automation",
+            "pitch": "Automate the extraction of structured job listings from un-API'd company career pages by converting browser network traffic into typed Python client packages. This streamlines building custom candidate tracking and job application pipelines for the profile's career-ops stack.",
+            "firstStep": "Run `uv tool install reverse-api-engineer` and execute `reverse-api-engineer` targeting a target careers site to generate `./scripts/apple_jobs_api/`."
+          },
+          {
+            "title": "Integrate RAE skill into local coding agents",
+            "kind": "integrate",
+            "effort": "hour",
+            "focus": "Developer Productivity & Tooling",
+            "pitch": "Equip coding agents like Claude Code or Cursor with reverse-api-engineer CLI skills so they can autonomously capture web traffic and generate typed API clients on demand. This replaces manual cURL copying and DevTools inspection during tool discovery.",
+            "firstStep": "Execute `npx skills add kalil0321/reverse-api-engineer` to register the CLI skill with your local agent runner."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "dmlc/xgboost",
+        "owner": "dmlc",
+        "name": "xgboost",
+        "stars": 29217,
+        "language": "Unknown",
+        "pushedAt": "2026-12-21",
+        "confidence": "medium",
+        "verdict": "maybe",
+        "verdictLabel": "UNDER REVIEW",
+        "reason": "Provides scalable gradient boosting for traditional tabular machine learning and quantitative modeling, offering potential relevance to algorithmic wealth management but lacking direct integration with the profile's main focus on LLM agents and workflow automation.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/dmlc/xgboost",
+        "useCases": [],
+        "useCaseNote": "XGBoost is a general-purpose gradient boosting framework without direct alignment to LLM agents or specific workflow automation requirements of the profile."
+      },
+      {
+        "id": "eslint/eslint",
+        "owner": "eslint",
+        "name": "eslint",
+        "stars": 27802,
+        "language": "Python",
+        "pushedAt": "2026-12-11",
+        "confidence": "medium",
+        "verdict": "maybe",
+        "verdictLabel": "UNDER REVIEW",
+        "reason": "Broadly touches developer productivity through JavaScript linting, but lacks direct alignment with the profile's prioritized focus areas in Python developer tooling, LLM orchestration, and workflow automation.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/eslint/eslint",
+        "useCases": [],
+        "useCaseNote": "Although a prominent developer tool, ESLint focuses on JavaScript/ECMAScript static analysis, lacking alignment with the profile's Python, LLM orchestration, and workflow automation priorities."
+      },
+      {
+        "id": "keycloak/keycloak",
+        "owner": "keycloak",
+        "name": "keycloak",
+        "stars": 38688,
+        "language": "Python",
+        "pushedAt": "2026-12-21",
+        "confidence": "medium",
+        "verdict": "maybe",
+        "verdictLabel": "UNDER REVIEW",
+        "reason": "Offers identity and access management relevant to enterprise compliance and secure FinTech infrastructure, though it lacks direct connections to AI agent runners, high-performance Python systems, or developer productivity tools.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/keycloak/keycloak",
+        "useCases": [
+          {
+            "title": "Secure FinTech services with fine-grained authorization",
+            "kind": "integrate",
+            "effort": "weekend",
+            "focus": "FinTech & Global Wealth Systems",
+            "pitch": "Integrate Keycloak into global wealth systems to provide enterprise-grade user authentication and fine-grained authorization. This enforces strict compliance requirements and protects financial APIs without building custom auth infrastructure.",
+            "firstStep": "Run `docker run quay.io/keycloak/keycloak start-dev` to launch a local Keycloak instance and configure OIDC realms for financial microservices."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "mrdoob/three.js",
+        "owner": "mrdoob",
+        "name": "three.js",
+        "stars": 122429,
+        "language": "JavaScript",
+        "pushedAt": "2026-12-21",
+        "confidence": "medium",
+        "verdict": "maybe",
+        "verdictLabel": "UNDER REVIEW",
+        "reason": "Functions as a general 3D graphics rendering engine for web applications, offering minor visual interface overlap with stack components but falling outside the profile's core priorities in AI agent orchestration and backend developer tooling.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/mrdoob/three.js",
+        "useCases": [
+          {
+            "title": "Enhance RepoRadar frontend with 3D repository visualizations",
+            "kind": "integrate",
+            "effort": "weekend",
+            "focus": "RepoRadar",
+            "pitch": "Upgrade RepoRadar's GitHub Pages interface by rendering daily trending repository clusters as interactive 3D nodes using WebGL. This provides a dynamic visual dashboard for exploring scouted projects directly in the browser.",
+            "firstStep": "Import the package and construct a WebGL container using `THREE.WebGLRenderer` within RepoRadar's static HTML scripts."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "evanw/esbuild",
+        "owner": "evanw",
+        "name": "esbuild",
+        "stars": 40364,
+        "language": "Python",
+        "pushedAt": "2026-08-08",
+        "confidence": "medium",
+        "verdict": "maybe",
+        "verdictLabel": "UNDER REVIEW",
+        "reason": "Represents high-performance developer tooling for JavaScript bundling, providing minor relevance to developer productivity but lacking direct alignment with the profile's focus on Python utilities, LLM workflows, or FinTech applications.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/evanw/esbuild",
+        "useCases": [
+          {
+            "title": "Bundle RepoRadar static assets for GitHub Pages",
+            "kind": "integrate",
+            "effort": "hour",
+            "focus": "RepoRadar",
+            "pitch": "Minify and bundle RepoRadar's three.js, GSAP, and static JavaScript assets before publishing to GitHub Pages. This reduces dashboard payload size and improves initial render performance for visitors.",
+            "firstStep": "Follow the setup guide at `https://esbuild.github.io/getting-started/` to integrate a build step using the `CLI` interface into the RepoRadar GitHub Actions deployment workflow."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "apache/kafka",
+        "owner": "apache",
+        "name": "kafka",
+        "stars": 34510,
+        "language": "Unknown",
+        "pushedAt": "2026-12-24",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "Represents general event-streaming infrastructure rather than targeting the profile's specific focus areas of AI agent orchestration, developer workflow CLI tools, or financial systems.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/apache/kafka",
+        "useCases": [],
+        "useCaseNote": ""
+      },
+      {
+        "id": "golang/go",
+        "owner": "golang",
+        "name": "go",
+        "stars": 138462,
+        "language": "Go",
+        "pushedAt": "2026-12-24",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "Serves as a foundational programming language runtime and toolchain, which is too broad and general to align with the profile's specific focus areas like LLM orchestration, developer workflow automation, or FinTech tooling.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/golang/go",
+        "useCases": [],
+        "useCaseNote": ""
+      },
+      {
+        "id": "electron/electron",
+        "owner": "electron",
+        "name": "electron",
+        "stars": 124586,
+        "language": "Python",
+        "pushedAt": "2026-12-18",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "Focuses on cross-platform desktop frontend application development, falling outside the profile's specific interests in AI agent runners, high-performance Python utilities, and FinTech systems.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/electron/electron",
+        "useCases": [],
+        "useCaseNote": ""
+      },
+      {
+        "id": "gohugoio/hugo",
+        "owner": "gohugoio",
+        "name": "hugo",
+        "stars": 91009,
+        "language": "Unknown",
+        "pushedAt": "2026-12-22",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "Functioning as a static site generator for web publishing, this repository falls outside the scope of the profile's core interests in AI agents, developer workflow automation, and financial technology.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/gohugoio/hugo",
+        "useCases": [],
+        "useCaseNote": ""
+      },
+      {
+        "id": "mongodb/mongo",
+        "owner": "mongodb",
+        "name": "mongo",
+        "stars": 28826,
+        "language": "Unknown",
+        "pushedAt": "2026-12-24",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "Provides general-purpose database infrastructure, which sits outside the targeted domain focus areas of the profile such as LLM orchestration, developer CLI tools, or FinTech platforms.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/mongodb/mongo",
+        "useCases": [],
+        "useCaseNote": ""
+      }
+    ]
   }
 };
 
 // Non-enumerable metadata helpers for ergonomic access without polluting Object.keys()
 Object.defineProperty(window.REPORADAR_DIGESTS, 'dates', {
-  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"],
+  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"],
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestDate', {
-  value: "2026-12-23",
+  value: "2026-12-24",
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestActiveDate', {
-  value: "2026-12-23",
+  value: "2026-12-24",
   enumerable: false,
   configurable: true,
   writable: true

@@ -50,9 +50,15 @@ _SCHEMA = {
 }
 
 
-def _check_coverage(output: dict, expected: list[str]) -> None:
-    """Reject an answer that does not judge exactly the requested repos, once each."""
-    got = [v["repo"] for v in output["verdicts"]]
+def _check_verdicts(output: dict, expected: list[str]) -> None:
+    """Reject a malformed answer, or one that does not judge exactly the requested repos, once each."""
+    verdicts = output.get("verdicts")
+    if not isinstance(verdicts, list) or not all(
+        isinstance(v, dict) and all(isinstance(v.get(k), str) for k in ("repo", "verdict", "judgment"))
+        for v in verdicts
+    ):
+        raise ClaudeCallError("malformed verdicts")
+    got = [v["repo"] for v in verdicts]
     if sorted(got) != sorted(expected):
         missing = sorted(set(expected) - set(got))
         raise ClaudeCallError(f"verdicts do not match the {len(expected)} requested repos (missing: {missing})")
@@ -117,7 +123,7 @@ In judgments, refer to "the profile" and its focus areas. Never use a person's n
 
     expected = [entry["repo"] for entry in repos]
     output = call_claude(
-        prompt, _SCHEMA, label=f"Judging {len(repos)} repo(s)", check=lambda o: _check_coverage(o, expected)
+        prompt, _SCHEMA, label=f"Judging {len(repos)} repo(s)", check=lambda o: _check_verdicts(o, expected)
     )
     verdicts: list[Verdict] = output["verdicts"]
 

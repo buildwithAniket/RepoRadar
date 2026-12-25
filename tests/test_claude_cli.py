@@ -58,6 +58,7 @@ def test_success_passes_prompt_on_stdin_with_tools_disabled():
         done(is_error=True, result="limit reached"),
         done(stdout="not json", stderr="crash"),
         done(),
+        done(stdout="[]"),
         subprocess.TimeoutExpired("claude", 5),
     ],
 )
@@ -98,7 +99,7 @@ def test_judge_writes_verdicts_and_hides_prior_judgment(tmp_path, monkeypatch):
     assert "OLD" not in run.call_args.kwargs["input"]
 
 
-@pytest.mark.parametrize("bad", [[], [VERDICT, VERDICT], [{**VERDICT, "repo": "other/repo"}]])
+@pytest.mark.parametrize("bad", [[], [VERDICT, VERDICT], [{**VERDICT, "repo": "other/repo"}], [{}], "x"])
 def test_judge_never_writes_incomplete_verdicts(tmp_path, monkeypatch, bad):
     out, run = _judge(tmp_path, monkeypatch, done({"verdicts": bad}), done({"verdicts": bad}))
     assert run.call_count == 2 and not out.exists()

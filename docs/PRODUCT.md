@@ -15,7 +15,7 @@ Automates the discovery and evaluation of trending GitHub repositories through a
 Unlike basic trending scrapers, RepoRadar V3 uniquely combines deterministic classification (star jumps ≥2x, new releases, profile changes) with LLM-as-judge for nuanced verdicts (fit/maybe/not-fit), ensuring high-signal output while preserving full transparency and reproducibility.
 
 ## Operating Context
-Runs as a daily cron job (13:00 UTC) on a personal workstation or server; processes GitHub Trending data, applies diff engine to filter repos needing evaluation, invokes LLM API for judgments, renders Markdown digests, sends via SMTP, and auto-commits state changes to git; used during job search and as a portfolio piece.
+Runs as a daily scheduled GitHub Actions workflow; processes GitHub Trending data, applies diff engine to filter repos needing evaluation, calls headless Claude Code for judgments, renders Markdown digests, sends via SMTP, and auto-commits state changes to git; used during job search and as a portfolio piece.
 
 ## Capabilities and Constraints
 - Deterministic scraping & diffing engine (star jumps ≥2x, new releases, profile changes)
@@ -26,7 +26,7 @@ Runs as a daily cron job (13:00 UTC) on a personal workstation or server; proces
 - Configurable state pruning (max age 90 days)
 - Fail-on-empty trending scrape (configurable)
 - Output: Markdown reports in `reports/YYYY-MM-DD.md` and email digest
-- Requires Python 3.9+, requests, beautifulsoup4, pyyaml (dev: pytest, ruff, black)
+- Requires Python 3.9+, requests, beautifulsoup4, pyyaml, and Claude Code with a login or token (dev: pytest, ruff, black)
 - Preserves full pipeline transparency via logged steps and git history
 
 ## Brand Commitments
@@ -48,7 +48,7 @@ Runs as a daily cron job (13:00 UTC) on a personal workstation or server; proces
 1. Deterministic first: mechanics (scraping, diffing, state) are strictly separated from LLM judgment to enable verification and rate-limit safety.
 2. Original over copying: prioritize novel engineering solutions and transparent design over imitation.
 3. Lively interfaces: when extending to UI, embrace motion, tactile feedback, and distinctive aesthetics that reward engagement.
-4. Small controlled chunks: build in isolated, verifiable steps to optimize for free-tier LLM limits and session efficiency.
+4. Small controlled chunks: build in isolated, verifiable steps to optimize for LLM usage limits and session efficiency.
 5. Fail loud: errors surface immediately with actionable context; no silent fallbacks.
 
 ## Accessibility & Inclusion

@@ -67,6 +67,8 @@ def _run_once(prompt: str, schema: dict, model: str, timeout: int) -> dict:
     except ValueError as e:
         detail = (proc.stderr or proc.stdout).strip()[:300]
         raise ClaudeCallError(f"exit {proc.returncode}, no JSON output: {detail}") from e
+    if not isinstance(envelope, dict):
+        raise ClaudeCallError(f"exit {proc.returncode}, unexpected JSON output: {proc.stdout[:300]}")
     if proc.returncode or envelope.get("is_error"):
         raise ClaudeCallError(f"exit {proc.returncode}: {str(envelope.get('result'))[:300]}")
     output = envelope.get("structured_output")

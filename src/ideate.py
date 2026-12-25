@@ -26,6 +26,7 @@ _FIELDS = ("title", "kind", "focus", "pitch", "evidence", "first_step", "effort"
 _MAX_ITEMS = 2
 _MIN_EVIDENCE_CHARS = 12
 _ELIGIBLE_VERDICTS = {"fit", "maybe"}
+_NOT_REACHED = "Suggestion step stopped before reaching this repository"
 
 
 def extract_profile_labels(profile_text: str) -> list[str]:
@@ -197,19 +198,22 @@ def ideate_repositories(
     labels = extract_profile_labels(profile_text)
     schema = _response_schema(labels)
 
-    results: list[dict] = []
-    for entry, verdict in eligible:
+    # Saved up front and after every repo, so a run killed midway keeps its
+    # finished suggestions and says why the rest have none.
+    results = [{"repo": e["repo"], "use_cases": [], "skipped_reason": _NOT_REACHED} for e, _ in eligible]
+    _write(output_path, results)
+    for i, (entry, verdict) in enumerate(eligible):
         repo = entry["repo"]
         readme = readme_fetcher(repo)
         if not readme:
-            results.append({"repo": repo, "use_cases": [], "skipped_reason": "README not found"})
+            results[i]["skipped_reason"] = "README not found"
             continue
         prompt = build_prompt(entry, verdict, readme, profile_text, labels)
         try:
             raw = call_claude(prompt, schema, label=f"Ideating {repo}")
         except RuntimeError as e:
             log.warning("Ideation failed for %s: %s", repo, e)
-            results.append({"repo": repo, "use_cases": [], "skipped_reason": "LLM call failed"})
+            results[i]["skipped_reason"] = "LLM call failed"
             continue
         kept, reasons = validate_use_cases(raw, readme, labels)
         for reason in reasons:
@@ -222,7 +226,8 @@ def ideate_repositories(
                 if isinstance(model_reason, str) and model_reason.strip()
                 else ("No suggestion passed quality checks")
             )
-        results.append({"repo": repo, "use_cases": kept, "skipped_reason": skipped})
+        results[i] = {"repo": repo, "use_cases": kept, "skipped_reason": skipped}
+        _write(output_path, results)
 
     _write(output_path, results)
     total = sum(len(r["use_cases"]) for r in results)

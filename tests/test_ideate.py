@@ -242,6 +242,17 @@ def test_happy_path_writes_file(files):
     assert json.loads(Path(files["output_path"]).read_text()) == out
 
 
+def test_killed_midway_keeps_finished_repos_and_explains_the_rest(files):
+    class Killed(BaseException):
+        pass
+
+    with pytest.raises(Killed):
+        run(files, llm={"side_effect": [{"use_cases": [uc()], "skipped_reason": ""}, Killed()]})
+    first, second = json.loads(Path(files["output_path"]).read_text())
+    assert first["repo"] == "a/fit" and len(first["use_cases"]) == 1
+    assert second == {"repo": "a/maybe", "use_cases": [], "skipped_reason": ideate._NOT_REACHED}
+
+
 # ---- markdown-insensitive matching (from the 2026-10-01 dry run) ---------
 
 MD_README = (

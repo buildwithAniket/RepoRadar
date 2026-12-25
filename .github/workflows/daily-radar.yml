@@ -4,13 +4,13 @@ name: Daily Radar
 # report + state + UI bundle and redeploy Pages.
 #
 # Opt-in: set the repository variable RADAR_ENABLED=true and add the secrets
-# GEMINI_API_KEY (optionally GMAIL_USER and
+# CLAUDE_CODE_OAUTH_TOKEN (from `claude setup-token`; optionally GMAIL_USER and
 # GMAIL_APP_PASSWORD for the email digest).
 
 on:
   schedule:
-    # 04:00 AM CEST (02:00 UTC)
-    - cron: "0 2 * * *"
+    # 02:17 UTC. Off the hour, when GitHub delays scheduled runs the most.
+    - cron: "17 2 * * *"
   workflow_dispatch:
 
 permissions:
@@ -27,9 +27,6 @@ jobs:
     if: vars.RADAR_ENABLED == 'true'
     runs-on: ubuntu-latest
     env:
-      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-      # Optional: tried first; the fallback list lives in config.yaml (judge.gemini_models).
-      GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
       GMAIL_USER: ${{ secrets.GMAIL_USER }}
       GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
     steps:
@@ -42,6 +39,8 @@ jobs:
           python-version: "3.11"
           cache: pip
       - run: pip install -e .
+      - name: Install Claude Code
+        run: npm install -g @anthropic-ai/claude-code@2.1.357
       - name: Configure git identity
         run: |
           git config user.name "reporadar-bot"
@@ -49,9 +48,15 @@ jobs:
       - name: Prepare
         run: python src/scan.py prepare
       - name: Judge
+        timeout-minutes: 15
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
         run: python src/scan.py judge
       - name: Ideate (use-case suggestions)
         continue-on-error: true
+        timeout-minutes: 15
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
         run: python src/scan.py ideate
       - name: Finalize (report, state, UI bundle, commit)
         run: python src/scan.py finalize

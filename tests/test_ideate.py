@@ -15,7 +15,6 @@ for p in (REPO_ROOT, REPO_ROOT / "src"):
         sys.path.insert(0, str(p))
 
 import ideate  # noqa: E402
-import judge  # noqa: E402
 
 README = "# Tool\n\nRun `tool sync --all` to mirror\nyour   repos.  Supports a plugin API for hooks."
 LABELS = ["AI Agents & LLM Orchestration", "Developer Productivity & Tooling"]
@@ -161,8 +160,7 @@ def test_prompt_contents():
 
 @pytest.fixture
 def files(tmp_path, monkeypatch):
-    monkeypatch.setenv("GEMINI_API_KEY", "k")
-    monkeypatch.setattr(judge, "_load_env_file", lambda: None)
+    monkeypatch.setattr(ideate, "load_env_file", lambda: None)
     needs = tmp_path / "needs.json"
     needs.write_text(
         json.dumps(
@@ -196,35 +194,21 @@ def files(tmp_path, monkeypatch):
     }
 
 
-def run(files, fetcher=lambda r: README, llm=None, chain_err=None):
-    chain = patch.object(
-        judge,
-        "_resolve_gemini_chain",
-        side_effect=chain_err,
-        return_value=(["m"], {"attempts_per_model": 1, "timeout_seconds": 5}),
-    )
-    call = patch.object(judge, "_call_with_fallback", **llm) if llm else patch.object(judge, "_call_with_fallback")
-    with chain, call as c:
+def run(files, fetcher=lambda r: README, llm=None):
+    with patch.object(ideate, "call_claude", **(llm or {})) as c:
         return ideate.ideate_repositories(**files, readme_fetcher=fetcher), c
 
 
-def test_no_key_writes_empty(files, monkeypatch):
-    monkeypatch.delenv("GEMINI_API_KEY", raising=False)
-    monkeypatch.delenv("GOOGLE_API_KEY", raising=False)
-    out, _ = run(files)
-    assert out == []
-    assert Path(files["output_path"]).read_text() == "[]"
-
-
-def test_chain_failure_writes_empty(files):
-    out, _ = run(files, chain_err=RuntimeError("no models"))
-    assert out == [] and Path(files["output_path"]).read_text() == "[]"
+def test_schema_limits_closed_fields():
+    item = ideate._response_schema(LABELS)["properties"]["use_cases"]["items"]
+    assert item["properties"]["focus"]["enum"] == LABELS
+    assert set(item["properties"]["kind"]["enum"]) == ideate._KINDS
+    assert set(item["required"]) == set(ideate._FIELDS)
 
 
 def test_not_fit_filtered(files):
     out, c = run(files, llm={"return_value": {"use_cases": [], "skipped_reason": "meh"}})
     assert [r["repo"] for r in out] == ["a/fit", "a/maybe"]
-    assert c.call_args.kwargs["require_nonempty"] is False
     assert out[0]["skipped_reason"] == "meh"
 
 

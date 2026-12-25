@@ -41,10 +41,9 @@ Everything else is skipped without touching an API. Release metadata is fetched 
 ### Stage 2 — LLM-as-judge
 The surviving candidates are evaluated **in a single batched request** against the scouting taxonomy in [`profile.md`](profile.md) ([`src/judge.py`](src/judge.py)):
 
-- Output contract: a JSON array of `{repo, verdict ∈ fit | maybe | not-fit, judgment}`, extracted from fenced or raw responses.
-- Low temperature (0.2) for repeatable verdicts.
-- Gemini only, with a model fallback chain from [`config.yaml`](config.yaml) (`judge.gemini_models`, plus discovered flash models). Transient errors (429/5xx/timeout) are retried with backoff, then the next model is tried.
-- **Fails loud:** with no API key, or after exhausting retries, it raises `RuntimeError` rather than fabricating verdicts.
+- Output contract: `{repo, verdict ∈ fit | maybe | not-fit, judgment}` per repository, enforced with a JSON Schema. An answer that misses a repository is rejected.
+- Runs headless Claude Code (`claude -p`, [`src/claude_cli.py`](src/claude_cli.py)) on a Claude subscription, with all tools disabled because repository text is untrusted. Model, attempts and timeout live in [`config.yaml`](config.yaml) (`claude`).
+- **Fails loud:** if Claude is unavailable after one retry, it raises `RuntimeError` rather than fabricating verdicts.
 
 ### Stage 3 — Sync and presentation
 `finalize` merges verdicts into state, prunes entries older than a **90-day sliding TTL** (configurable in [`config.yaml`](config.yaml)), renders `reports/YYYY-MM-DD.md`, emails the digest, rebuilds the UI bundle, and commits the result. The UI bundle ([`src/build_ui_data.py`](src/build_ui_data.py)) joins every markdown report with state metadata into `ui/data/digests.js`, which the static WebGL archive reads directly. No server, no API.
@@ -58,7 +57,7 @@ flowchart LR
     P[profile.md] --> B
     B -- skip<br/>no API call --> R
     B -- new / resurfaced /<br/>profile-changed --> C[.needs_evaluation.json]
-    C --> D[LLM judge<br/>Gemini model chain]
+    C --> D[LLM judge<br/>headless Claude Code]
     D --> E[verdicts.json]
     E --> F[finalize<br/>merge + 90-day prune]
     F --> S
@@ -101,7 +100,7 @@ The UI uses native ES modules, so it must be served over HTTP; opening `ui/index
 **Run the pipeline**
 
 ```bash
-cp .env.example .env                     # add GEMINI_API_KEY
+cp .env.example .env                     # needs Claude Code: log in with `claude`, or set CLAUDE_CODE_OAUTH_TOKEN
 python src/scan.py prepare               # scrape + diff → .needs_evaluation.json
 python src/scan.py judge                 # LLM verdicts → verdicts.json
 python src/scan.py finalize --dry-run    # report + state + UI bundle, no email/commit
@@ -113,9 +112,9 @@ python src/scan.py finalize --dry-run    # report + state + UI bundle, no email/
 | :--- | :--- | :--- |
 | [`ci.yml`](.github/workflows/ci.yml) | push / PR to `main` | Ruff + Black, pytest with coverage on Python 3.9–3.12, bundle build |
 | [`deploy-pages.yml`](.github/workflows/deploy-pages.yml) | changes to `ui/`, `reports/`, state | Regenerates the bundle and deploys the archive to GitHub Pages |
-| [`daily-radar.yml`](.github/workflows/daily-radar.yml) | cron `0 2 * * *` (04:00 CEST) | `prepare → judge → finalize`, commits the new edition, redeploys Pages |
+| [`daily-radar.yml`](.github/workflows/daily-radar.yml) | cron `17 2 * * *` (UTC) | `prepare → judge → ideate → finalize`, commits the new edition, redeploys Pages |
 
-The daily workflow is inert until you set the repository variable `RADAR_ENABLED=true` and add the `GEMINI_API_KEY` secret (plus `GMAIL_USER` / `GMAIL_APP_PASSWORD` for email).
+The daily workflow is inert until you set the repository variable `RADAR_ENABLED=true` and add the `CLAUDE_CODE_OAUTH_TOKEN` secret, generated with `claude setup-token` (plus `GMAIL_USER` / `GMAIL_APP_PASSWORD` for email).
 
 ## Repository layout
 

@@ -20,7 +20,7 @@ Runs as a daily cron job (13:00 UTC) on a personal workstation or server; proces
 ## Capabilities and Constraints
 - Deterministic scraping & diffing engine (star jumps ≥2x, new releases, profile changes)
 - Monolithic JSON state management (`seen-repos.json`)
-- Automated LLM-as-judge step (Gemini) with exponential backoff and model fallback
+- Automated LLM-as-judge step (headless Claude Code) with one retry, then a visible failure
 - Gmail SMTP daily digest delivery
 - Automated git commit & push sync
 - Configurable state pruning (max age 90 days)

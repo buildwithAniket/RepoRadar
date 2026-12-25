@@ -119,7 +119,7 @@ export function renderTracklist() {
           </svg>
         </div>
         <h3 class="empty-slate-title">CINEMATIC REST SLATE</h3>
-        <p class="empty-slate-text">All candidates in this cycle were filtered or archived during pre-screening. No active discs pressed for this edition.</p>
+        <p class="empty-slate-text">No trending repository needed judging for this edition, so no discs were pressed.</p>
         <span class="empty-slate-meta">ARCHIVE CYCLE ${escapeHtml(getActiveDate())} • 0 CANDIDATES</span>
       </div>
     `;

@@ -13,7 +13,7 @@
    - Runs on: GitHub Actions (daily cron), GitHub Pages for the UI
    - UI: static HTML/JS with three.js and GSAP
    - Delivery: email digest over SMTP; Markdown reports committed to the repo
-   - Checks: pytest, ruff
+   - Checks: pytest, ruff, black, Node unit tests, Playwright
 
 ## Exclusion Criteria
 - Basic wrappers with zero architectural innovation or custom logic.

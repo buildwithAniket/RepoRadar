@@ -9,9 +9,9 @@
 
 **[🚀 Live Interactive 3D Experience](https://buildwithaniket.github.io/RepoRadar/)** &nbsp;·&nbsp; **[📑 System flow](#system-flow)**
 
-[![RepoRadar archive: each judged repository is a vinyl disc; the tracklist shows the LLM verdict for every repository](docs/assets/hero-desktop.jpg)](https://buildwithaniket.github.io/RepoRadar/)
+[![RepoRadar archive: each judged repository is a vinyl disc; the panel beside it shows the LLM verdict, the reasoning and a use-case suggestion](docs/assets/hero-desktop.jpg)](https://buildwithaniket.github.io/RepoRadar/)
 
-<sub>Edition 2026-09-22: 8 repositories judged, split evenly between Side A and Side B. The filmstrip at the bottom is the daily archive.</sub>
+<sub>Edition 2026-12-25: 9 repositories judged. The panel shows the verdict, the reasoning and a suggested use case; the filmstrip at the bottom is the daily archive.</sub>
 
 ---
 
@@ -56,9 +56,9 @@ The surviving candidates are evaluated **in a single batched request** against t
 ```mermaid
 flowchart LR
     A[GitHub Trending<br/>scraper.py] --> B{Diff engine<br/>diff_engine.py}
-    S[(seen-repos.json)] <--> B
+    S[(seen-repos.json)] --> B
     P[profile.md] --> B
-    B -- skip<br/>no API call --> R
+    B -- skip<br/>no LLM call --> R
     B -- new / resurfaced /<br/>profile-changed --> C[.needs_evaluation.json]
     C --> D[LLM judge<br/>headless Claude Code]
     D --> E[verdicts.json]
@@ -82,9 +82,11 @@ flowchart LR
 - **One batched judgment per run,** plus one suggestion call per `fit` or `maybe` repository. Cost scales with *change*, not with the size of the trending page. A quiet day costs nothing.
 - **State hygiene.** Entries expire 90 days after their last verdict, which keeps `seen-repos.json` bounded. An expired repository counts as new the next time it trends.
 - **Static, hardware-accelerated UI.** Each judged repository is a vinyl disc rendered with Three.js: canvas-generated groove and label textures, `MeshPhysicalMaterial` discs, `THREE.Raycaster` picking, and `polygonOffset` on the label and groove layers to prevent coplanar Z-fighting. GSAP drives the transitions. The UI supports light and dark themes and respects `prefers-reduced-motion`. See [`ui/README.md`](ui/README.md).
-- **Tests that don't rot.** The suite asserts invariants (every report is discovered, repo counts match the markdown source, the Node-loaded bundle mirrors the Python build) rather than today's data. Adding a report never breaks CI, and tests never write into the working tree.
+- **Tests that don't rot.** The suite asserts invariants (every report is discovered, repo counts match the markdown source, the Node-loaded bundle mirrors the Python build) rather than today's data. Adding a report never breaks the Python or UI unit tests, and tests never write into the working tree.
 
 ## Quickstart
+
+Needs Python 3.9+ and Node 22 (the Python suite also runs Node).
 
 ```bash
 git clone https://github.com/buildwithAniket/RepoRadar.git && cd RepoRadar
@@ -106,12 +108,15 @@ The UI uses native ES modules, so it must be served over HTTP; opening `ui/index
 **Run the pipeline**
 
 ```bash
-cp .env.example .env                     # needs Claude Code: log in with `claude`, or set CLAUDE_CODE_OAUTH_TOKEN
+npm install -g @anthropic-ai/claude-code # then log in with `claude`, or set CLAUDE_CODE_OAUTH_TOKEN in .env
+cp .env.example .env
 python src/scan.py prepare               # scrape + diff → .needs_evaluation.json
 python src/scan.py judge                 # LLM verdicts → verdicts.json
 python src/scan.py ideate                # use-case suggestions → use_cases.json
 python src/scan.py finalize --dry-run    # report + state + UI bundle, no email/commit
 ```
+
+`prepare` works without a GitHub token; export `GITHUB_TOKEN` in your shell for a higher rate limit. `finalize` writes that day's report, so running it again on the same day replaces the earlier one.
 
 ## Automation
 
@@ -127,15 +132,20 @@ The daily workflow is inert until you set the repository variable `RADAR_ENABLED
 ## Repository layout
 
 ```
-src/        pipeline: scraper, diff engine, state, Claude CLI wrapper, judge, ideate, report,
-            mailer, UI bundle builder
+src/        pipeline: scan.py (entry point), scraper, GitHub API, diff engine, state,
+            Claude CLI wrapper, judge, ideate, report, mailer, UI bundle builder
 tests/      pytest suite (unit, adversarial, and finalize integration tests)
 ui/         static WebGL archive: index.html, css/ and js/ per-feature modules (no build step),
             vendored Three.js + GSAP in lib/, generated data/, Node unit tests in tests/
 e2e/        Playwright suite for the UI (serves ui/ over HTTP)
 reports/    one markdown report per day
+.github/    workflows: tests, Pages deploy and the daily run
 docs/       product definition, ADRs, and notes for coding agents
-GLOSSARY.md the vocabulary used across code and docs
+
+profile.md        what the judge scores repositories against
+config.yaml       Claude model and retries, scraper and state settings
+seen-repos.json   state: every repository judged in the last 90 days
+GLOSSARY.md       the vocabulary used across code and docs
 ```
 
 ## License

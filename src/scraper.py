@@ -1,7 +1,7 @@
 """HTML trending scraper for RepoRadar.
 
 Fetches github.com/trending and parses repo metadata directly from the HTML
-— zero GitHub API calls for discovery and filtering.
+— discovery needs no GitHub API calls. ``prepare`` looks up releases later.
 
 Fails the pipeline when the scrape returns nothing and
 ``scraper.fail_on_empty`` is true in config.yaml.
@@ -65,7 +65,7 @@ def fetch_trending_repos() -> list[dict]:
                 "repo": full_name,
                 "stars": stars,
                 "description": description,
-                "latest_release": None,  # fetched lazily only if needed
+                "latest_release": None,  # filled in by scan.cmd_prepare
             }
         )
 

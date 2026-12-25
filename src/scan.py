@@ -4,7 +4,7 @@ Four-stage pipeline:
   prepare  → fetch trending and releases, diff, write .needs_evaluation.json
   judge    → LLM verdict via headless Claude Code → verdicts.json
   ideate   → use-case suggestions for fit/maybe repos (best-effort) → use_cases.json
-  finalize → merge verdicts into state, render report, email, git commit
+  finalize → merge verdicts into state, render report, rebuild UI bundle, email, git commit
 
 Robustness: structured logging, config-driven state pruning, fail-fast on
 missing scrape data, and RuntimeError propagation from the judge step.
@@ -257,7 +257,7 @@ def cmd_finalize(args: argparse.Namespace) -> None:
     else:
         log.info("[DRY-RUN] Email delivery skipped.")
 
-    # Git commit and push
+    # Git commit (the daily workflow pushes)
     if not dry_run:
         try:
             subprocess.run(

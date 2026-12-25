@@ -19,14 +19,10 @@ scraper:
   # Set to false for lenient mode (continue with empty list).
   fail_on_empty: true
 
-# LLM judge (Gemini). Models are tried in order; the first success wins.
-# A GEMINI_MODEL env var/repo variable, if set, is tried before this list.
-judge:
-  gemini_models:
-    - gemini-3.8-flash
-  # Also append other flash models found via the Gemini model-list API
-  # (newest first) after the configured ones.
-  discover_models: true
-  # Tries per model for transient errors (429/5xx/timeout) before moving on.
-  attempts_per_model: 2
-  timeout_seconds: 60
+# Headless Claude Code (`claude -p`), used by both judge and ideate.
+claude:
+  # Alias or full model name accepted by `claude --model`.
+  model: sonnet
+  # Total tries per call (first try plus retries) before it counts as failed.
+  attempts: 2
+  timeout_seconds: 300

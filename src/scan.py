@@ -2,7 +2,7 @@
 
 Four-stage pipeline:
   prepare  → fetch trending, diff, lazy-release-fetch, write .needs_evaluation.json
-  judge    → LLM verdict via Gemini (model fallback chain) → verdicts.json
+  judge    → LLM verdict via headless Claude Code → verdicts.json
   ideate   → use-case suggestions for fit/maybe repos (best-effort) → use_cases.json
   finalize → merge verdicts into state, render report, email, git commit
 

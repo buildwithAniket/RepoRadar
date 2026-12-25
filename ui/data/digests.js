@@ -1335,7 +1335,7 @@ window.REPORADAR_DIGESTS = {
         "name": "paperclip",
         "stars": 84685,
         "language": "Unknown",
-        "pushedAt": "2026-09-25",
+        "pushedAt": "2026-09-21",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -1386,7 +1386,7 @@ window.REPORADAR_DIGESTS = {
         "name": "starnet",
         "stars": 440,
         "language": "Unknown",
-        "pushedAt": "2026-09-25",
+        "pushedAt": "2026-09-20",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -2312,9 +2312,9 @@ window.REPORADAR_DIGESTS = {
         "id": "pingdotgg/t3code",
         "owner": "pingdotgg",
         "name": "t3code",
-        "stars": 111410,
+        "stars": 24833,
         "language": "Unknown",
-        "pushedAt": "2026-12-19",
+        "pushedAt": "2026-10-02",
         "confidence": "low",
         "verdict": "not-fit",
         "verdictLabel": "ARCHIVED / PASS",
@@ -4108,9 +4108,9 @@ window.REPORADAR_DIGESTS = {
         "id": "stablyai/orca",
         "owner": "stablyai",
         "name": "orca",
-        "stars": 212080,
+        "stars": 95695,
         "language": "Unknown",
-        "pushedAt": "2026-12-24",
+        "pushedAt": "2026-10-17",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -11995,210 +11995,26 @@ window.REPORADAR_DIGESTS = {
         "useCaseNote": ""
       }
     ]
-  },
-  "2026-12-25": {
-    "date": "2026-12-25",
-    "evaluatedCount": 7,
-    "skippedCount": 11,
-    "stats": {
-      "fit": 4,
-      "maybe": 1,
-      "notFit": 2,
-      "total": 7
-    },
-    "summary": {
-      "evaluated": 7,
-      "skipped": 11,
-      "fit": 4,
-      "maybe": 1,
-      "notFit": 2,
-      "total": 7
-    },
-    "repos": [
-      {
-        "id": "stablyai/orca",
-        "owner": "stablyai",
-        "name": "orca",
-        "stars": 212080,
-        "language": "Unknown",
-        "pushedAt": "2026-12-24",
-        "confidence": "high",
-        "verdict": "fit",
-        "verdictLabel": "OFFICIAL SELECTION",
-        "reason": "This repository directly aligns with the profile's core focus on AI Agents & LLM Orchestration by offering a cross-platform fleet management tool for running coding agents such as Claude Code and Codex across desktop, mobile, and remote environments.",
-        "classification": "resurfaced",
-        "topics": [],
-        "url": "https://github.com/stablyai/orca",
-        "useCases": [],
-        "useCaseNote": "No suggestion passed quality checks"
-      },
-      {
-        "id": "pingdotgg/t3code",
-        "owner": "pingdotgg",
-        "name": "t3code",
-        "stars": 111410,
-        "language": "Unknown",
-        "pushedAt": "2026-12-19",
-        "confidence": "high",
-        "verdict": "fit",
-        "verdictLabel": "OFFICIAL SELECTION",
-        "reason": "This tool directly supports the profile's focus areas of Developer Productivity & Tooling and AI Agents by enabling remote control and orchestration of coding agents like Claude Code and Codex across multiple platforms.",
-        "classification": "resurfaced",
-        "topics": [],
-        "url": "https://github.com/pingdotgg/t3code",
-        "useCases": [
-          {
-            "title": "Orchestrate local coding agents remotely across devices",
-            "kind": "integrate",
-            "effort": "hour",
-            "focus": "Developer Productivity & Tooling",
-            "pitch": "Run local CLI coding agents on a desktop server and inspect, approve, or switch models from a mobile phone or web browser. This allows ongoing agent orchestration without being tethered to a desktop terminal.",
-            "firstStep": "Run `npx t3@latest` to launch the local `t3` control plane server and connect to your authenticated agent."
-          }
-        ],
-        "useCaseNote": ""
-      },
-      {
-        "id": "anthropics/sandbox-runtime",
-        "owner": "anthropics",
-        "name": "sandbox-runtime",
-        "stars": 8518,
-        "language": "Unknown",
-        "pushedAt": "2026-12-18",
-        "confidence": "high",
-        "verdict": "fit",
-        "verdictLabel": "OFFICIAL SELECTION",
-        "reason": "This repository matches the profile's focus on AI agent execution infrastructure and developer productivity by providing OS-level filesystem and network sandboxing for untrusted processes without container overhead.",
-        "classification": "new",
-        "topics": [],
-        "url": "https://github.com/anthropics/sandbox-runtime",
-        "useCases": [
-          {
-            "title": "Enforce security boundaries for local MCP servers",
-            "kind": "automate",
-            "effort": "weekend",
-            "focus": "Developer Productivity & Tooling",
-            "pitch": "Automate the isolation of Model Context Protocol servers by wrapping their execution commands in the runtime. This ensures that third-party tools cannot access sensitive directories like SSH keys or make unauthorized network requests.",
-            "firstStep": "Update the `.mcp.json` configuration to prepend `srt` to the command field for existing MCP servers."
-          }
-        ],
-        "useCaseNote": ""
-      },
-      {
-        "id": "pydantic/monty",
-        "owner": "pydantic",
-        "name": "monty",
-        "stars": 9974,
-        "language": "Python",
-        "pushedAt": "2026-11-24",
-        "confidence": "high",
-        "verdict": "fit",
-        "verdictLabel": "OFFICIAL SELECTION",
-        "reason": "Written in Rust, this high-performance Python sandbox aligns strongly with the profile's interests in developer tooling and secure execution environments for AI-generated code.",
-        "classification": "new",
-        "topics": [],
-        "url": "https://github.com/pydantic/monty",
-        "useCases": [
-          {
-            "title": "Execute LLM-generated code safely in agent loops",
-            "kind": "integrate",
-            "effort": "weekend",
-            "focus": "AI Agents & LLM Orchestration",
-            "pitch": "Integrate Monty to run code generated by autonomous AI agents without container startup overhead. This provides sub-millisecond sandbox checkout times while preventing unauthorized network or filesystem access.",
-            "firstStep": "Install the package with `uv add pydantic-monty` and execute LLM code blocks using `from pydantic_monty import Monty`."
-          },
-          {
-            "title": "Evaluate dynamic user-defined wealth management formulas",
-            "kind": "build",
-            "effort": "weekend",
-            "focus": "FinTech & Global Wealth Systems",
-            "pitch": "Build a secure execution service for dynamic financial calculations and portfolio math scripts without security risk to core backends. Host functions and reference data can be safely exposed into the execution sandbox.",
-            "firstStep": "Pass host lookup functions to the sandbox via the `external_lookup` parameter in `session.feed_run`."
-          }
-        ],
-        "useCaseNote": ""
-      },
-      {
-        "id": "google-gemini/demolab",
-        "owner": "google-gemini",
-        "name": "demolab",
-        "stars": 9675,
-        "language": "Markdown",
-        "pushedAt": "2026-12-25",
-        "confidence": "medium",
-        "verdict": "maybe",
-        "verdictLabel": "UNDER REVIEW",
-        "reason": "While this repository provides official scripts and skills for Gemini model demonstrations, it primarily consists of reference code and prompts. It has potential relevance given the profile's interest in Gemini-based workflows, but borders on raw demo material rather than a dedicated orchestration framework.",
-        "classification": "new",
-        "topics": [],
-        "url": "https://github.com/google-gemini/demolab",
-        "useCases": [
-          {
-            "title": "Redesign RepoRadar web interface using Gemini skills",
-            "kind": "integrate",
-            "effort": "weekend",
-            "focus": "RepoRadar",
-            "pitch": "Equip coding agents with Gemini-optimized design skills to generate and refine RepoRadar's static HTML/JS web dashboard. This improves UI visual presentation and styling by using agent prompt directives tuned specifically for Gemini models.",
-            "firstStep": "Install the skill into the local agent workflow using `npx skills add google-gemini/demolab --skill gemini-frontend-design`."
-          }
-        ],
-        "useCaseNote": ""
-      },
-      {
-        "id": "f/prompts.chat",
-        "owner": "f",
-        "name": "prompts.chat",
-        "stars": 181386,
-        "language": "Markdown",
-        "pushedAt": "2026-12-25",
-        "confidence": "low",
-        "verdict": "not-fit",
-        "verdictLabel": "ARCHIVED / PASS",
-        "reason": "This repository is primarily a community prompt collection, which falls under the profile's exclusion criteria for lacking architectural innovation, custom backend logic, and software engineering depth.",
-        "classification": "new",
-        "topics": [],
-        "url": "https://github.com/f/prompts.chat",
-        "useCases": [],
-        "useCaseNote": ""
-      },
-      {
-        "id": "x119/OpenIHU",
-        "owner": "x119",
-        "name": "OpenIHU",
-        "stars": 276,
-        "language": "Unknown",
-        "pushedAt": "2026-12-25",
-        "confidence": "low",
-        "verdict": "not-fit",
-        "verdictLabel": "ARCHIVED / PASS",
-        "reason": "This repository focuses on automotive hardware and infotainment software for Volvo vehicles, which is unrelated to the profile's core focus areas of AI agents, FinTech, career automation, and software developer tooling.",
-        "classification": "new",
-        "topics": [],
-        "url": "https://github.com/x119/OpenIHU",
-        "useCases": [],
-        "useCaseNote": ""
-      }
-    ]
   }
 };
 
 // Non-enumerable metadata helpers for ergonomic access without polluting Object.keys()
 Object.defineProperty(window.REPORADAR_DIGESTS, 'dates', {
-  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"],
+  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"],
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestDate', {
-  value: "2026-12-25",
+  value: "2026-12-24",
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestActiveDate', {
-  value: "2026-12-25",
+  value: "2026-12-24",
   enumerable: false,
   configurable: true,
   writable: true

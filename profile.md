@@ -8,8 +8,8 @@
 
 ## Active Projects & Stack
 1. **RepoRadar** (this repository): a daily scout of GitHub trending repos.
-   - Pipeline: Python scripts (requests, beautifulsoup4, pyyaml), prepare → judge → finalize
-   - LLM: Gemini REST API with a model fallback chain
+   - Pipeline: Python scripts (requests, beautifulsoup4, pyyaml), prepare → judge → ideate → finalize
+   - LLM: headless Claude Code (`claude -p`) with structured output
    - Runs on: GitHub Actions (daily cron), GitHub Pages for the UI
    - UI: static HTML/JS with three.js and GSAP
    - Delivery: email digest over SMTP; Markdown reports committed to the repo

@@ -1,6 +1,6 @@
 """Use-case suggestion step for RepoRadar.
 
-For repos judged "fit" or "maybe" in verdicts.json, asks Gemini for up to two
+For repos judged "fit" or "maybe" in verdicts.json, asks Claude for up to two
 concrete use cases grounded in the repo's README and the profile, and writes
 them to use_cases.json.
 
@@ -14,12 +14,11 @@ blocks the pipeline.
 from __future__ import annotations
 
 import json
-import os
 import re
 from collections.abc import Callable
 from pathlib import Path
 
-import judge
+from claude_cli import call_claude, load_env_file
 
 _KINDS = {"integrate", "build", "automate", "learn"}
 _EFFORTS = {"hour", "weekend", "project"}
@@ -27,6 +26,7 @@ _FIELDS = ("title", "kind", "focus", "pitch", "evidence", "first_step", "effort"
 _MAX_ITEMS = 2
 _MIN_EVIDENCE_CHARS = 12
 _ELIGIBLE_VERDICTS = {"fit", "maybe"}
+_NOT_REACHED = "Suggestion step stopped before reaching this repository"
 
 
 def extract_profile_labels(profile_text: str) -> list[str]:
@@ -119,9 +119,10 @@ README>>>
 Rules:
 - Return 0 to 2 use cases. Return fewer or none rather than a weak one; a use case is weak if it would apply to any repo in the same category.
 - If you return two, they must have different kinds.
-- "evidence" is a quote copied word for word from the README excerpt.
-- "first_step" is one concrete action that names at least one command, file or API in backticks that appears in the README.
+- "evidence" is copied word for word from the README excerpt: one unbroken passage of 5 to 25 words. Do not paraphrase, shorten with "...", fix typos, or join text from separate places. Quote the README only, never the description or judgment.
+- "first_step" is one concrete action that names at least one command, file or API in backticks. Copy that name from the README excerpt exactly; do not add flags or arguments the README does not show. A web link does not count: if the excerpt names no usable command, file or API, return no use case.
 - "focus" is copied exactly from the allowed focus labels.
+- Before answering, find each quote and each backticked name in the excerpt again. Drop any use case where either is not there exactly.
 - Never invent features that are not in the README or description.
 - Refer to "the profile". Never use a person's name, pronouns, or possessives like "the user's".
 
@@ -134,8 +135,25 @@ Fields of each use case:
 - "first_step": see above
 - "effort": one of "hour", "weekend", "project"
 
-Output ONLY a JSON object, no markdown:
-{{"use_cases": [...], "skipped_reason": "<one line, required when use_cases is empty, else empty string>"}}"""
+"skipped_reason": one line when "use_cases" is empty, otherwise an empty string."""
+
+
+def _response_schema(profile_labels: list[str]) -> dict:
+    """JSON Schema for one ideation answer; closed sets are enums so they cannot be misspelled."""
+    props: dict[str, dict] = {field: {"type": "string"} for field in _FIELDS}
+    props["kind"]["enum"] = sorted(_KINDS)
+    props["effort"]["enum"] = sorted(_EFFORTS)
+    if profile_labels:
+        props["focus"]["enum"] = list(dict.fromkeys(profile_labels))
+    item = {"type": "object", "properties": props, "required": list(_FIELDS)}
+    return {
+        "type": "object",
+        "properties": {
+            "use_cases": {"type": "array", "items": item, "maxItems": _MAX_ITEMS},
+            "skipped_reason": {"type": "string"},
+        },
+        "required": ["use_cases", "skipped_reason"],
+    }
 
 
 def _write(output_path: str, results: list[dict]) -> None:
@@ -152,8 +170,8 @@ def ideate_repositories(
 ) -> list[dict]:
     """Suggest use cases for fit/maybe repos and write them to *output_path*.
 
-    Never raises for missing keys or LLM failures; writes ``[]`` or per-repo
-    ``skipped_reason`` instead, so a failure here cannot block the pipeline.
+    Never raises for LLM failures; writes a per-repo ``skipped_reason``
+    instead, so a failure here cannot block the pipeline.
     """
     from logger import log
 
@@ -162,12 +180,7 @@ def ideate_repositories(
 
         readme_fetcher = get_readme_excerpt
 
-    judge._load_env_file()
-    key = os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY")
-    if not key:
-        log.warning("No Gemini API key configured; skipping use-case suggestions.")
-        _write(output_path, [])
-        return []
+    load_env_file()
 
     needs = Path(needs_evaluation_path)
     repos = json.loads(needs.read_text()).get("repos", []) if needs.exists() else []
@@ -181,45 +194,40 @@ def ideate_repositories(
         _write(output_path, [])
         return []
 
-    try:
-        chain, cfg = judge._resolve_gemini_chain(key)
-    except RuntimeError as e:
-        log.warning("Use-case suggestions skipped: %s", e)
-        _write(output_path, [])
-        return []
-
     profile_text = Path(profile_path).read_text() if Path(profile_path).exists() else ""
     labels = extract_profile_labels(profile_text)
-    attempts, timeout = int(cfg["attempts_per_model"]), int(cfg["timeout_seconds"])
+    schema = _response_schema(labels)
 
-    results: list[dict] = []
-    for entry, verdict in eligible:
+    # Saved up front and after every repo, so a run killed midway keeps its
+    # finished suggestions and says why the rest have none.
+    results = [{"repo": e["repo"], "use_cases": [], "skipped_reason": _NOT_REACHED} for e, _ in eligible]
+    _write(output_path, results)
+    for i, (entry, verdict) in enumerate(eligible):
         repo = entry["repo"]
         readme = readme_fetcher(repo)
         if not readme:
-            results.append({"repo": repo, "use_cases": [], "skipped_reason": "README not found"})
+            results[i]["skipped_reason"] = "README not found"
             continue
         prompt = build_prompt(entry, verdict, readme, profile_text, labels)
         try:
-            raw = judge._call_with_fallback(
-                key, chain, prompt, attempts, timeout, label=f"Ideating {repo}", require_nonempty=False
-            )
+            raw = call_claude(prompt, schema, label=f"Ideating {repo}")
         except RuntimeError as e:
             log.warning("Ideation failed for %s: %s", repo, e)
-            results.append({"repo": repo, "use_cases": [], "skipped_reason": "LLM call failed"})
+            results[i]["skipped_reason"] = "LLM call failed"
             continue
         kept, reasons = validate_use_cases(raw, readme, labels)
         for reason in reasons:
             log.info("Dropped suggestion for %s: %s", repo, reason)
         skipped = ""
         if not kept:
-            model_reason = raw.get("skipped_reason") if isinstance(raw, dict) else None
+            model_reason = raw.get("skipped_reason")
             skipped = (
                 model_reason.strip()
                 if isinstance(model_reason, str) and model_reason.strip()
                 else ("No suggestion passed quality checks")
             )
-        results.append({"repo": repo, "use_cases": kept, "skipped_reason": skipped})
+        results[i] = {"repo": repo, "use_cases": kept, "skipped_reason": skipped}
+        _write(output_path, results)
 
     _write(output_path, results)
     total = sum(len(r["use_cases"]) for r in results)

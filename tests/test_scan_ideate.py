@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import datetime
 import json
 import sys
 from pathlib import Path
@@ -24,7 +25,7 @@ def env(tmp_path, monkeypatch):
     needs.write_text(
         json.dumps(
             {
-                "date": "2026-09-24",
+                "date": datetime.date.today().isoformat(),
                 "skipped": 0,
                 "repos": [
                     {"repo": "a/one", "stars": 1, "reason": "new", "latest_release": None},

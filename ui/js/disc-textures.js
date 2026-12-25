@@ -192,7 +192,7 @@ export function createLabelTexture(repo, activeDate) {
   const catCode = `RR-${String(repo.name || '001').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 7)}`;
   ctx.fillText(`CAT NO · ${catCode}`, rx, ry);
   ctx.fillText(`GAUGE · 35MM CELLULOID`, rx, ry + 25);
-  ctx.fillText(`PUSH · ${repo.pushedAt || activeDate || '2026'}`, rx, ry + 50);
+  ctx.fillText(`ACTIVITY · ${repo.pushedAt || activeDate || '2026'}`, rx, ry + 50);
   ctx.fillText(`RPM · 33 ⅓ STEREO`, rx, ry + 75);
 
   // VERDICT MEDALLION

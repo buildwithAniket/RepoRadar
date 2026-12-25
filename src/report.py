@@ -1,4 +1,4 @@
-"""Report renderer for RepoRadar V3 digests.
+"""Report renderer for RepoRadar digests.
 
 Turns a list of evaluated repos into a Markdown digest with 🟢 Fit / 🟡 Maybe / 🔴 Not Fit sections.
 """

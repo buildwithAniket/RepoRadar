@@ -2,56 +2,35 @@
 
 <!-- impeccable:product-schema 1 -->
 
+How the system works lives in the [README](../README.md), its vocabulary in [GLOSSARY.md](../GLOSSARY.md), and its settings in [config.yaml](../config.yaml). This file covers what the product is for and how it should feel.
+
 ## Platform
 web
 
 ## Users
-Aniket (the developer) uses RepoRadar to discover relevant GitHub repositories for AI agents, developer tooling, workflow automation, and financial systems; also showcases the project as a demonstration of production-grade engineering skills during his job hunt.
+- **Aniket**, who uses it to find GitHub repositories relevant to AI agents, developer tooling, workflow automation and financial systems.
+- **People judging the work**, such as recruiters and engineers, who meet it as a portfolio piece through the README and the live archive.
 
 ## Product Purpose
-Automates the discovery and evaluation of trending GitHub repositories through a deterministic pipeline that combines rule-based diffing with LLM-as-judge, delivering curated daily digests via email and git-committed reports, enabling efficient technology scouting and personal skill demonstration.
+Turn GitHub Trending from a popularity feed into a short, reasoned daily read: which repositories matter to a personal profile, why, and what to do with them. Each day's result is emailed, committed as a report, and added to a browsable 3D archive.
 
 ## Positioning
-Unlike basic trending scrapers, RepoRadar V3 uniquely combines deterministic classification (star jumps ≥2x, new releases, profile changes) with LLM-as-judge for nuanced verdicts (fit/maybe/not-fit), ensuring high-signal output while preserving full transparency and reproducibility.
-
-## Operating Context
-Runs as a daily scheduled GitHub Actions workflow; processes GitHub Trending data, applies diff engine to filter repos needing evaluation, calls headless Claude Code for judgments, renders Markdown digests, sends via SMTP, and auto-commits state changes to git; used during job search and as a portfolio piece.
-
-## Capabilities and Constraints
-- Deterministic scraping & diffing engine (star jumps ≥2x, new releases, profile changes)
-- Monolithic JSON state management (`seen-repos.json`)
-- Automated LLM-as-judge step (headless Claude Code) with one retry, then a visible failure
-- Gmail SMTP daily digest delivery
-- Automated git commit & push sync
-- Configurable state pruning (max age 90 days)
-- Fail-on-empty trending scrape (configurable)
-- Output: Markdown reports in `reports/YYYY-MM-DD.md` and email digest
-- Requires Python 3.9+, requests, beautifulsoup4, pyyaml, and Claude Code with a login or token (dev: pytest, ruff, black)
-- Preserves full pipeline transparency via logged steps and git history
+Trending scrapers list everything; LLM summarizers pay to re-read everything. RepoRadar uses deterministic rules to decide what deserves judgment, and a model only for the judgment itself.
 
 ## Brand Commitments
-- Name: RepoRadar V3
-- Voice: Technical, precise, production-grade (as reflected in documentation and code)
-- Assets: None explicitly bound; project showcases original engineering over copying
-- Personality: Reliable, efficient, insightful — built for the discerning developer
-- Identity constraints: Must preserve deterministic mechanics strictly separate from LLM judgment; no silent fallbacks — fail loud
-
-## Evidence on Hand
-- Functional pipeline: daily cron job produces verified digests (see `reports/` directory)
-- Architecture documentation: `reporadarv3-architecture.html`
-- UI exploration: `UI_PLAN.md` outlines a web dashboard vision
-- Profile alignment: `profile.md` defines user interests matching pipeline focus
-- Test suite: `tests/` directory with pytest configuration
-- Version history: git commits show iterative improvements
+- Name: RepoRadar, without a version number
+- Voice: technical, precise, plain
+- Personality: reliable, efficient, insightful
+- Metaphor: a film archive of vinyl discs, as defined in the glossary
 
 ## Product Principles
-1. Deterministic first: mechanics (scraping, diffing, state) are strictly separated from LLM judgment to enable verification and rate-limit safety.
-2. Original over copying: prioritize novel engineering solutions and transparent design over imitation.
-3. Lively interfaces: when extending to UI, embrace motion, tactile feedback, and distinctive aesthetics that reward engagement.
-4. Small controlled chunks: build in isolated, verifiable steps to optimize for LLM usage limits and session efficiency.
-5. Fail loud: errors surface immediately with actionable context; no silent fallbacks.
+1. Deterministic first: scraping, diffing and state stay strictly separate from LLM judgment.
+2. Never fabricate: if judging fails, the run fails and no digest goes out. Suggestions and email are best-effort; when they fail, the failure is logged and the digest is still published.
+3. Grounded suggestions: a use case that cannot be traced to the README is dropped, not shown.
+4. Original over copying: prefer novel engineering and transparent design to imitation.
+5. Lively interfaces: motion, tactile feedback and a distinctive look that reward engagement.
 
 ## Accessibility & Inclusion
-- Currently a CLI/email product; accessibility not applicable beyond clear communication in digests.
-- Future web UI must meet WCAG 2.1 AA standards, including color contrast, keyboard navigation, and screen-reader support.
-- No known exclusionary barriers in current output (Markdown is inherently accessible).
+- The web archive targets WCAG 2.1 AA: contrast, keyboard navigation and screen-reader support.
+- It already announces navigation and theme changes and respects `prefers-reduced-motion`; `e2e/tests/a11y.spec.js` covers this.
+- Reports and emails are plain Markdown.

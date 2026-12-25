@@ -1,4 +1,4 @@
-# RepoRadar V3 Configuration
+# RepoRadar Configuration
 
 # State management
 state:
@@ -7,11 +7,6 @@ state:
   prune_after_days: 90
   # Max entries to keep when pruning (keeps newest). 0 = no cap.
   max_entries: 0
-
-# Email delivery
-email:
-  # Delivery method: "smtp" or "mcp" (Gmail MCP/GAPI script)
-  method: smtp
 
 # Trending scraper
 scraper:

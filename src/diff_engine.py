@@ -1,4 +1,4 @@
-"""Deterministic diff engine for RepoRadar V3.
+"""Deterministic diff engine for RepoRadar.
 
 Classifies trending repos into one of:
 - ``new``           — never seen before

@@ -1,4 +1,4 @@
-"""Persistent state management for RepoRadar V3.
+"""Persistent state management for RepoRadar.
 
 Loads/saves seen-repos.json with optional TTL-based pruning to prevent
 unbounded growth over time.

@@ -8,7 +8,6 @@ on:
       - "reports/**"
       - "seen-repos.json"
       - "src/build_ui_data.py"
-      - "docs/architecture.html"
   workflow_dispatch:
   # Called by daily-radar.yml: pushes made with GITHUB_TOKEN do not trigger other workflows.
   workflow_call:
@@ -38,11 +37,10 @@ jobs:
       # build_ui_data.py uses only the standard library.
       - name: Regenerate UI data bundle
         run: python src/build_ui_data.py
-      - name: Assemble site (UI + architecture deep dive)
+      - name: Assemble site
         run: |
           mkdir -p _site
           cp -R ui/. _site/
-          cp docs/architecture.html _site/architecture.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

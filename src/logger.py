@@ -1,4 +1,4 @@
-"""Logging configuration for RepoRadar V3.
+"""Logging configuration for RepoRadar.
 
 Uses a module-level logger so every source file can do:
     from logger import log

@@ -4,11 +4,12 @@ Minimal, read-only calls:
 - Repository metadata (stars, description)
 - Latest release published_at
 
-Uses lazy fetching — only called for repos that passed the diff engine.
+Uses GITHUB_TOKEN when set, for a higher rate limit; works without it.
 """
 
 from __future__ import annotations
 
+import os
 from typing import TypedDict
 
 import requests
@@ -23,7 +24,11 @@ class RepoMeta(TypedDict):
 
 
 def _headers() -> dict[str, str]:
-    return {"User-Agent": UA, "Accept": "application/vnd.github+json"}
+    headers = {"User-Agent": UA, "Accept": "application/vnd.github+json"}
+    token = os.environ.get("GITHUB_TOKEN")
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    return headers
 
 
 def get_repo_metadata(full_name: str) -> RepoMeta:
@@ -80,7 +85,7 @@ def get_readme_excerpt(full_name: str, max_chars: int = 8000) -> str:
     for fname in _README_NAMES:
         url = f"https://raw.githubusercontent.com/{full_name}/HEAD/{fname}"
         try:
-            resp = requests.get(url, headers=_headers(), timeout=10)
+            resp = requests.get(url, headers={"User-Agent": UA}, timeout=10)
             if resp.status_code == 200:
                 log.debug("README for %s: %s", full_name, fname)
                 return resp.text[:max_chars]

@@ -1,7 +1,7 @@
 """CLI orchestrator for RepoRadar.
 
 Four-stage pipeline:
-  prepare  → fetch trending, diff, lazy-release-fetch, write .needs_evaluation.json
+  prepare  → fetch trending and releases, diff, write .needs_evaluation.json
   judge    → LLM verdict via headless Claude Code → verdicts.json
   ideate   → use-case suggestions for fit/maybe repos (best-effort) → use_cases.json
   finalize → merge verdicts into state, render report, email, git commit
@@ -114,6 +114,11 @@ def cmd_prepare(args: argparse.Namespace) -> None:
             raise RuntimeError("Trending scrape returned no repositories")
         log.warning("Trending scrape returned 0 repos; continuing with empty list (fail_on_empty=false)")
 
+    # A new release is one of the diff rules, so previously seen repos need theirs first.
+    for entry in trending:
+        if entry["repo"] in state and not entry.get("latest_release"):
+            entry["latest_release"] = get_latest_release(entry["repo"])
+
     needs_evaluation, skipped = split_by_classification(trending, state, profile_mtime)
     log.info(
         "Diff engine: %d repo(s) need evaluation, %d skipped",
@@ -121,11 +126,9 @@ def cmd_prepare(args: argparse.Namespace) -> None:
         skipped,
     )
 
-    # Lazy fetch: only call the API for repos that pass the diff
-    pending_release = [e for e in needs_evaluation if not e.get("latest_release")]
-    if pending_release:
-        log.info("Lazy-fetching latest release for %d repo(s)...", len(pending_release))
-        for entry in pending_release:
+    # Never-seen repos are judged regardless; record their release for next time.
+    for entry in needs_evaluation:
+        if entry["repo"] not in state and not entry.get("latest_release"):
             entry["latest_release"] = get_latest_release(entry["repo"])
 
     payload = {"date": today, "skipped": skipped, "repos": needs_evaluation}
@@ -278,7 +281,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="RepoRadar Pipeline")
     subparsers = parser.add_subparsers(dest="command", required=True)
 
-    prep = subparsers.add_parser("prepare", help="Fetch trending, diff, lazy-fetch releases")
+    prep = subparsers.add_parser("prepare", help="Fetch trending and releases, diff")
     prep.add_argument("--profile", default="profile.md")
     prep.add_argument("--repo", default=None, help="Single repo mode (owner/name)")
 

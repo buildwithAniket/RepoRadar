@@ -1,4 +1,4 @@
-"""GitHub API helpers for RepoRadar V3.
+"""GitHub API helpers for RepoRadar.
 
 Minimal, read-only calls:
 - Repository metadata (stars, description)

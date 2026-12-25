@@ -1,4 +1,4 @@
-"""LLM-as-judge step for RepoRadar V3.
+"""LLM-as-judge step for RepoRadar.
 
 Evaluates repos from .needs_evaluation.json against the user's profile
 and writes structured verdicts to verdicts.json.

@@ -1,4 +1,4 @@
-"""CLI orchestrator for RepoRadar V3.
+"""CLI orchestrator for RepoRadar.
 
 Four-stage pipeline:
   prepare  → fetch trending, diff, lazy-release-fetch, write .needs_evaluation.json
@@ -275,7 +275,7 @@ def cmd_finalize(args: argparse.Namespace) -> None:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="RepoRadar V3 Pipeline")
+    parser = argparse.ArgumentParser(description="RepoRadar Pipeline")
     subparsers = parser.add_subparsers(dest="command", required=True)
 
     prep = subparsers.add_parser("prepare", help="Fetch trending, diff, lazy-fetch releases")

@@ -1,4 +1,4 @@
-"""HTML trending scraper for RepoRadar V3.
+"""HTML trending scraper for RepoRadar.
 
 Fetches github.com/trending and parses repo metadata directly from the HTML
 — zero GitHub API calls for discovery and filtering.

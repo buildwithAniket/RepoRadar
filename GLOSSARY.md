@@ -24,8 +24,12 @@ _Avoid_: Edition (when meaning the bundle)
 The judge's call on a Repo: **fit**, **maybe**, or **not fit**.
 _Avoid_: Selects, review, pass (display labels only)
 
+**Use case**:
+A suggested way to apply a fit or maybe Repo to the profile's work, checked against its README.
+_Avoid_: Director's Notes (display label only), idea
+
 **Docket**:
-The detail panel showing the focused Repo's verdict, rationale, specs and actions.
+The detail panel showing the focused Repo's verdict, rationale, use cases, specs and actions.
 _Avoid_: Detail view, card
 
 **Tracklist**:

@@ -2,7 +2,7 @@
 
 Pure Python 3 standard library script.
 Scans reports/*.md, parses daily digests, joins with seen-repos.json,
-and generates ui/data/digests.js for offline UI and Node test execution.
+and generates ui/data/digests.js for the UI and the Node tests.
 """
 
 from __future__ import annotations

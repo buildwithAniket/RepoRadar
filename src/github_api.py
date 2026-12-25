@@ -3,6 +3,7 @@
 Minimal, read-only calls:
 - Repository metadata (stars, description)
 - Latest release published_at
+- README excerpt (raw.githubusercontent.com, never sent the token)
 
 Uses GITHUB_TOKEN when set, for a higher rate limit; works without it.
 """

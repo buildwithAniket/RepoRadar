@@ -57,11 +57,11 @@ export function renderEmptyEdition(dateStr, skippedCount, onRendered) {
     setText('docket-tag', `ARCHIVE EDITION · ${dateStr}`);
     document.getElementById('docket-laurel').className = 'verdict-laurel-badge not-fit';
     setText('docket-verdict-text', 'ARCHIVE REST · 0 CANDIDATES');
-    setText('docket-title', 'All Repositories Filtered');
+    setText('docket-title', 'Nothing New to Judge');
     setText('docket-author', 'RepoRadar Engine');
     setText('docket-stars', `${skippedCount || 0} SKIPPED / UNCHANGED`);
     setText('docket-quote',
-      `“On ${dateStr}, all scanned trending repositories were either previously evaluated or filtered by domain criteria. No new candidate records met the threshold for pressing.”`);
+      `“On ${dateStr}, no trending repository was new or had changed enough to be judged again.”`);
     const ucSection = document.getElementById('docket-use-cases');
     if (ucSection) ucSection.hidden = true;
     setText('docket-iso', 'ISO 25 · REST SLATE');

@@ -10,14 +10,19 @@ Each judged Repo is a Disc. Its real data is shown in film terms:
 | :--- | :--- | :--- |
 | **Festival laurel** | Verdict: `OFFICIAL SELECTION` is fit; the others are maybe and not fit | `VERDICTS` in `js/specs.js` |
 | **ISO** | Star count, in six bands from `ISO 25` to `ISO 1600` | `isoFromStars` |
-| **Film gauge** | Primary language | `gaugeFromLanguage` |
+| **Film gauge** | Language, guessed by `src/build_ui_data.py` from a curated list and the judgment text; often `Unknown` | `gaugeFromLanguage` |
 | **Exposure** | Derived from the Verdict; the judge does not report a confidence | `exposureFromConfidence` |
+
+Stars and Last Activity come from the latest state in `seen-repos.json`, so an older Edition can show newer values. Last Activity is the latest release date or, without one, the date last judged.
 
 ## 🎛 Interaction
 
 - Click or tap a neighbouring Disc, or drag past a threshold, to move between Repos.
-- `←` / `→` or `A` / `D` also move between Repos.
-- The Filmstrip switches Editions, and the Tracklist searches and filters the active one.
+- `←` / `→`, `A` / `D`, the scroll wheel, and the arrow buttons and dots also move between Repos.
+- The Filmstrip or `[` / `]` switches Editions.
+- `T` opens or closes the Tracklist, which searches and filters the active Edition. `Esc` closes it.
+- The Docket shows the judgment, the use-case suggestions (labelled Director's Notes), a GitHub link and a button that copies the clone command.
+- An Edition with nothing to judge shows a broken Disc.
 - The theme toggle switches between light and dark.
 
 ## 🚀 How to View
@@ -48,6 +53,7 @@ ui/
     tracklist.js    Tracklist drawer, search and filters
     input.js, theme.js, a11y.js, clipboard.js
     specs.js, fallback-repos.js
+  assets/           vinyl and broken-Disc images as data URIs
   lib/              vendored Three.js and GSAP
   data/digests.js   generated Digest (see src/build_ui_data.py)
   tests/            Node unit tests

@@ -1,4 +1,13 @@
 {
+  "0x0funky/agent-sprite-forge": {
+    "first_seen": "2026-12-25",
+    "last_checked": "2026-12-25",
+    "latest_release_at_check": "2026-12-24T06:23:52Z",
+    "profile_checked_against": "2026-12-25",
+    "reason": "These agent skills generate 2D game art and browser-playable games. Although they are built as agent skills, the domain is creative game production, which does not advance the profile's orchestration infrastructure, career automation, FinTech or developer-productivity goals.",
+    "stars_at_check": 7212,
+    "verdict": "not-fit"
+  },
   "0x4m4/hexstrike-ai": {
     "first_seen": "2026-12-20",
     "last_checked": "2026-12-20",
@@ -215,13 +224,13 @@
     "stars_at_check": 1054,
     "verdict": "not-fit"
   },
-  "FxEmbed/FxEmbed": {
-    "first_seen": "2026-09-25",
-    "last_checked": "2026-09-25",
-    "latest_release_at_check": null,
-    "profile_checked_against": "2026-09-25",
-    "reason": "This repository is a utility for social media embeds. It does not align with your core focus areas of AI agents, career-ops, or financial technology, and falls under the category of frontend-adjacent tooling.",
-    "stars_at_check": 5402,
+  "Gamer92000/echo-dot-assist": {
+    "first_seen": "2026-12-25",
+    "last_checked": "2026-12-25",
+    "latest_release_at_check": "2026-12-08T16:14:09Z",
+    "profile_checked_against": "2026-12-25",
+    "reason": "This repurposes Amazon Echo hardware into local Home Assistant voice satellites using a C daemon. It looks like substantive embedded and smart-home engineering, but it does not touch the profile's agent orchestration, career automation, FinTech or developer-tooling areas.",
+    "stars_at_check": 3541,
     "verdict": "not-fit"
   },
   "Genymobile/scrcpy": {
@@ -249,15 +258,6 @@
     "profile_checked_against": "2026-10-21",
     "reason": "This repository aligns directly with the profile's focus on AI agents, coding assistants (such as Claude Code, Codex, and Cursor), and developer productivity tooling. By offering a deterministic AST-based codebase knowledge graph without external vector stores, it delivers an innovative approach to augmenting coding agent context and reasoning capabilities.",
     "stars_at_check": 130617,
-    "verdict": "fit"
-  },
-  "HKUDS/CLI-Anything": {
-    "first_seen": "2026-09-25",
-    "last_checked": "2026-09-25",
-    "latest_release_at_check": "2026-06-25T15:17:49Z",
-    "profile_checked_against": "2026-09-25",
-    "reason": "This is highly relevant to your interest in developer productivity and agent-native workflows. By making software 'agent-native' via CLI, it provides a powerful primitive for building the autonomous coding agents you are tracking.",
-    "stars_at_check": 50401,
     "verdict": "fit"
   },
   "HKUDS/DeepTutor": {
@@ -474,15 +474,6 @@
     "profile_checked_against": "2026-12-10",
     "reason": "This repository presents a coding agent framework designed for cost- and attention-constrained environments. It directly matches the profile's interest in coding agents, developer productivity tooling, and efficient LLM orchestration engines.",
     "stars_at_check": 2874,
-    "verdict": "fit"
-  },
-  "NVIDIA/Model-Optimizer": {
-    "first_seen": "2026-09-25",
-    "last_checked": "2026-09-25",
-    "latest_release_at_check": "2026-09-23T18:55:03Z",
-    "profile_checked_against": "2026-09-25",
-    "reason": "This is a high-performance tool essential for your interest in developer productivity and AI engineering. Mastering model compression and inference optimization is a key differentiator for building scalable, production-grade agent systems.",
-    "stars_at_check": 4156,
     "verdict": "fit"
   },
   "NVIDIA/NOCA": {
@@ -890,15 +881,6 @@
     "stars_at_check": 8152,
     "verdict": "not-fit"
   },
-  "androoAGI/starnet": {
-    "first_seen": "2026-09-25",
-    "last_checked": "2026-09-25",
-    "latest_release_at_check": "2026-09-20T11:05:19Z",
-    "profile_checked_against": "2026-09-25",
-    "reason": "This local-first desktop agent harness matches Aniket's interest in local agent runners and autonomous multi-agent workflows, combining custom execution logic with a unique visualization layer.",
-    "stars_at_check": 440,
-    "verdict": "fit"
-  },
   "angular/angular": {
     "first_seen": "2026-11-07",
     "last_checked": "2026-11-07",
@@ -935,15 +917,6 @@
     "stars_at_check": 13752,
     "verdict": "not-fit"
   },
-  "anthropics/claude-plugins-official": {
-    "first_seen": "2026-08-28",
-    "last_checked": "2026-09-25",
-    "latest_release_at_check": null,
-    "profile_checked_against": "2026-09-25",
-    "reason": "Essential for maintaining a competitive edge in AI-driven development and coding agent orchestration, this official directory tracks high-quality plugins specifically designed for Claude Code.",
-    "stars_at_check": 36885,
-    "verdict": "fit"
-  },
   "anthropics/claude-quickstarts": {
     "first_seen": "2026-11-09",
     "last_checked": "2026-11-09",
@@ -951,15 +924,6 @@
     "profile_checked_against": "2026-11-09",
     "reason": "This repository aligns well with the profile's focus on AI Agents & LLM Orchestration by providing official starter kits and reference architectures for building deployable applications with the Claude API. It offers practical patterns for agentic workflows, function calling, and structured LLM outputs, serving as a useful resource for engineering scalable AI systems.",
     "stars_at_check": 19648,
-    "verdict": "fit"
-  },
-  "anthropics/skills": {
-    "first_seen": "2026-09-25",
-    "last_checked": "2026-09-25",
-    "latest_release_at_check": null,
-    "profile_checked_against": "2026-09-25",
-    "reason": "This repository provides core architectural components and standardized patterns for Agent Skills, mapping directly onto Aniket's deep focus on LLM orchestration and coding agent ecosystems.",
-    "stars_at_check": 178260,
     "verdict": "fit"
   },
   "antirez/ds4": {
@@ -1005,6 +969,15 @@
     "profile_checked_against": "2026-12-16",
     "reason": "Trivy is a comprehensive security and vulnerability scanner for containers, Kubernetes, and cloud infrastructure. While it is a notable open-source project, standard DevSecOps and infrastructure security tools fall outside the profile's primary criteria centered on LLM agents, talent pipelines, financial tech, and Python developer tooling.",
     "stars_at_check": 40317,
+    "verdict": "not-fit"
+  },
+  "armanlife/arman-vpn-client": {
+    "first_seen": "2026-12-25",
+    "last_checked": "2026-12-25",
+    "latest_release_at_check": "2026-12-09T21:50:39Z",
+    "profile_checked_against": "2026-12-25",
+    "reason": "An unofficial cross-platform client for the Firefox VPN is a consumer networking application. It has no evident link to agents, career workflows, FinTech or developer tooling in the profile.",
+    "stars_at_check": 2198,
     "verdict": "not-fit"
   },
   "ashhart/TensorFold": {
@@ -1159,6 +1132,24 @@
     "reason": "This repository aligns well with the profile's interests in coding agent tooling (specifically highlighting systems like Claude Code and Codex) and developer productivity. By providing structured, self-contained visual output formats for AI assistants, it improves how agents communicate architectural and visual information.",
     "stars_at_check": 44278,
     "verdict": "fit"
+  },
+  "ccch1mneyyy/dsh-Go": {
+    "first_seen": "2026-12-25",
+    "last_checked": "2026-12-25",
+    "latest_release_at_check": "2026-12-23T10:23:40Z",
+    "profile_checked_against": "2026-12-25",
+    "reason": "Running DeepSeek Harness, Claude Code, Codex and other coding agents on a phone, or remote-controlling a computer from it, matches the profile's agent-runner and developer-productivity areas. The description alone does not show how much orchestration logic it adds beyond packaging existing agents, or what testing it has, so check its architecture and security model before adopting it.",
+    "stars_at_check": 76658,
+    "verdict": "maybe"
+  },
+  "ccch1mneyyy/dsh-TUI": {
+    "first_seen": "2026-12-25",
+    "last_checked": "2026-12-25",
+    "latest_release_at_check": "2026-12-25T08:42:18Z",
+    "profile_checked_against": "2026-12-25",
+    "reason": "A terminal UI plugin for the DSH coding agent, installable through npm, sits near the profile's coding-agent and developer-workflow interests. It is mainly an interface layer specific to one harness, with a Node-based distribution rather than the profile's Python stack, so its value depends on whether DSH is in use.",
+    "stars_at_check": 9512,
+    "verdict": "maybe"
   },
   "chrislgarry/Apollo-11": {
     "first_seen": "2026-10-12",
@@ -1610,6 +1601,15 @@
     "stars_at_check": 16649,
     "verdict": "not-fit"
   },
+  "google-gemini/demolab": {
+    "first_seen": "2026-12-25",
+    "last_checked": "2026-12-25",
+    "latest_release_at_check": null,
+    "profile_checked_against": "2026-12-25",
+    "reason": "A collection of skills, prompts and scripts for reproducing Gemini model demos could offer useful patterns for agent skills and structured prompting. It appears to be demo material rather than a framework or tool, is tied to Gemini while the RepoRadar pipeline runs on Claude Code, and has no listed release.",
+    "stars_at_check": 9841,
+    "verdict": "maybe"
+  },
   "google-gemini/gemini-cli": {
     "first_seen": "2026-10-25",
     "last_checked": "2026-10-25",
@@ -1862,15 +1862,6 @@
     "stars_at_check": 60088,
     "verdict": "not-fit"
   },
-  "julyx10/lap": {
-    "first_seen": "2026-09-25",
-    "last_checked": "2026-09-25",
-    "latest_release_at_check": "2026-09-12T14:36:17Z",
-    "profile_checked_against": "2026-09-25",
-    "reason": "While an offline-first photo manager is a useful tool, it does not intersect with your core interests in AI engineering, career-ops, or financial technology. It lacks the backend complexity or agentic utility you prioritize.",
-    "stars_at_check": 2945,
-    "verdict": "not-fit"
-  },
   "jundot/omlx": {
     "first_seen": "2026-12-06",
     "last_checked": "2026-12-06",
@@ -1951,15 +1942,6 @@
     "reason": "Aligns strongly with Core Focus Area 1 (AI Agents & LLM Orchestration) and workflow automation. It delivers an enterprise-ready orchestration platform for dispatching agentic bots across IM channels, integrating seamlessly with frameworks such as Hermes, Dify, and Langflow.",
     "stars_at_check": 20350,
     "verdict": "fit"
-  },
-  "leejet/stable-diffusion.cpp": {
-    "first_seen": "2026-09-25",
-    "last_checked": "2026-09-25",
-    "latest_release_at_check": "2026-09-24T22:21:34Z",
-    "profile_checked_against": "2026-09-25",
-    "reason": "While this is a high-performance C++ implementation, its utility depends on whether you intend to integrate generative image capabilities into your agent workflows. It is technically impressive but currently tangential to your primary focus on agent orchestration.",
-    "stars_at_check": 7291,
-    "verdict": "maybe"
   },
   "lightpanda-io/browser": {
     "first_seen": "2026-10-31",
@@ -2287,11 +2269,11 @@
   },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
     "first_seen": "2026-12-23",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-25",
     "latest_release_at_check": "2026-08-13T17:10:40Z",
-    "profile_checked_against": "2026-12-23",
-    "reason": "While it relates to developer productivity and AI-driven skill augmentation for design intelligence, it leans heavily toward frontend UI/UX generation, lacking deep backend or orchestration utility. However, its integration as an AI capability layer warrants consideration regarding developer workflow enhancements.",
-    "stars_at_check": 167738,
+    "profile_checked_against": "2026-12-25",
+    "reason": "This agent skill for UI/UX design intelligence works in the coding-agent space and could help polish the RepoRadar static UI on GitHub Pages. Its focus is design guidance rather than agent orchestration, automation or FinTech, so it is a secondary utility for the profile.",
+    "stars_at_check": 171155,
     "verdict": "maybe"
   },
   "nginx/nginx": {
@@ -2356,15 +2338,6 @@
     "reason": "This self-hosted deployment platform falls outside the profile's specific focus areas, lacking direct ties to AI orchestration, developer workflow automation utilities, or financial systems.",
     "stars_at_check": 13722,
     "verdict": "not-fit"
-  },
-  "obra/superpowers": {
-    "first_seen": "2026-09-25",
-    "last_checked": "2026-09-25",
-    "latest_release_at_check": "2026-09-19T00:32:44Z",
-    "profile_checked_against": "2026-09-25",
-    "reason": "As an agentic skills framework, this directly addresses your interest in multi-agent systems and coding agents. Its focus on methodology and production-ready software development makes it a high-value repository for your professional growth.",
-    "stars_at_check": 291305,
-    "verdict": "fit"
   },
   "open-webui/open-webui": {
     "first_seen": "2026-10-13",
@@ -2474,15 +2447,6 @@
     "stars_at_check": 2896,
     "verdict": "not-fit"
   },
-  "paperclipai/paperclip": {
-    "first_seen": "2026-09-25",
-    "last_checked": "2026-09-25",
-    "latest_release_at_check": "2026-09-21T21:22:44Z",
-    "profile_checked_against": "2026-09-25",
-    "reason": "This repository aligns directly with Aniket's core interest in autonomous multi-agent systems and enterprise agent orchestration, providing an established, high-scale open-source framework for managing and coordinating AI agents in a workplace environment.",
-    "stars_at_check": 84685,
-    "verdict": "fit"
-  },
   "patchy631/ai-engineering-hub": {
     "first_seen": "2026-11-02",
     "last_checked": "2026-11-02",
@@ -2512,12 +2476,12 @@
   },
   "pingdotgg/t3code": {
     "first_seen": "2026-10-04",
-    "last_checked": "2026-10-04",
-    "latest_release_at_check": "2026-10-02T18:17:31Z",
-    "profile_checked_against": "2026-10-04",
-    "reason": "This repository lacks a description and appears to be a web-based coding platform or tutorial repository associated with the T3 stack. It does not align with the profile's core focus areas of AI agents, career-ops, fintech, or high-performance developer productivity tooling.",
-    "stars_at_check": 24833,
-    "verdict": "not-fit"
+    "last_checked": "2026-12-25",
+    "latest_release_at_check": "2026-12-19T03:06:50Z",
+    "profile_checked_against": "2026-12-25",
+    "reason": "A control surface for Claude Code, Codex and other coding agents from computers or phones squarely matches the profile's coding-agent, agent-runner and developer-productivity areas. It has a published release and has grown from 24,833 to 111,670 stars since the earlier check, which makes it worth a fresh look.",
+    "stars_at_check": 111670,
+    "verdict": "fit"
   },
   "pollen-robotics/microduck": {
     "first_seen": "2026-10-25",
@@ -2571,6 +2535,15 @@
     "profile_checked_against": "2026-11-19",
     "reason": "This curated collection directly serves the profile's core interest in AI agents and LLM orchestration by providing extensive resources and servers implementing the Model Context Protocol.",
     "stars_at_check": 98185,
+    "verdict": "fit"
+  },
+  "pydantic/monty": {
+    "first_seen": "2026-12-25",
+    "last_checked": "2026-12-25",
+    "latest_release_at_check": "2026-11-24T14:37:41Z",
+    "profile_checked_against": "2026-12-25",
+    "reason": "A Rust-based secure sandbox for running AI-written Python directly serves the profile's agent orchestration and high-performance Python interests. Safe code execution is a core building block for autonomous agents and coding workflows, and it comes from the established Pydantic organisation, with a published release.",
+    "stars_at_check": 10050,
     "verdict": "fit"
   },
   "pydantic/pydantic": {
@@ -2744,15 +2717,6 @@
     "stars_at_check": 41871,
     "verdict": "fit"
   },
-  "shy3130/tick-stock-panel": {
-    "first_seen": "2026-09-25",
-    "last_checked": "2026-09-25",
-    "latest_release_at_check": null,
-    "profile_checked_against": "2026-09-25",
-    "reason": "This repository targets Aniket's FinTech & Global Wealth Systems interest perfectly, offering an LLM-driven quantitative workspace for stock screening, monitoring, backtesting, and personalized strategy formulation.",
-    "stars_at_check": 5117,
-    "verdict": "fit"
-  },
   "sickn33/agentic-awesome-skills": {
     "first_seen": "2026-10-21",
     "last_checked": "2026-10-21",
@@ -2797,15 +2761,6 @@
     "reason": "ArtCraft focuses on creative workflows and intentional crafting for artists, designers, and filmmakers. It does not align with the profile's core focus areas of AI agents, career automation, financial technology, or developer productivity tooling.",
     "stars_at_check": 19318,
     "verdict": "not-fit"
-  },
-  "strands-agents/harness-sdk": {
-    "first_seen": "2026-09-25",
-    "last_checked": "2026-09-25",
-    "latest_release_at_check": "2026-09-24T21:27:30Z",
-    "profile_checked_against": "2026-09-25",
-    "reason": "This is a direct hit for your AI Agents & LLM Orchestration focus. An SDK designed for end-to-end control of production agents is exactly the type of infrastructure you need to build and deploy your own autonomous systems.",
-    "stars_at_check": 8328,
-    "verdict": "fit"
   },
   "strelov1/freehire": {
     "first_seen": "2026-10-22",
@@ -3012,15 +2967,6 @@
     "profile_checked_against": "2026-12-06",
     "reason": "As a widely recognized high-performance framework for running and fine-tuning LLMs locally, this project strongly aligns with the profile's core focus on LLM orchestration, local model execution, and high-performance Python systems.",
     "stars_at_check": 81384,
-    "verdict": "fit"
-  },
-  "vectorize-io/hindsight": {
-    "first_seen": "2026-09-25",
-    "last_checked": "2026-09-25",
-    "latest_release_at_check": "2026-09-21T15:24:30Z",
-    "profile_checked_against": "2026-09-25",
-    "reason": "This aligns perfectly with your interest in AI Agents & LLM Orchestration. Memory management is a critical bottleneck for autonomous agents; a framework that enables agents to 'learn' from history provides the exact type of architectural innovation you are looking for.",
-    "stars_at_check": 28172,
     "verdict": "fit"
   },
   "vercel-labs/agent-browser": {

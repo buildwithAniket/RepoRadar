@@ -1335,7 +1335,7 @@ window.REPORADAR_DIGESTS = {
         "name": "paperclip",
         "stars": 84685,
         "language": "Unknown",
-        "pushedAt": "2026-09-21",
+        "pushedAt": "2026-09-25",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -1386,7 +1386,7 @@ window.REPORADAR_DIGESTS = {
         "name": "starnet",
         "stars": 440,
         "language": "Unknown",
-        "pushedAt": "2026-09-20",
+        "pushedAt": "2026-09-25",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -2312,9 +2312,9 @@ window.REPORADAR_DIGESTS = {
         "id": "pingdotgg/t3code",
         "owner": "pingdotgg",
         "name": "t3code",
-        "stars": 24833,
+        "stars": 111670,
         "language": "Unknown",
-        "pushedAt": "2026-10-02",
+        "pushedAt": "2026-12-19",
         "confidence": "low",
         "verdict": "not-fit",
         "verdictLabel": "ARCHIVED / PASS",
@@ -11559,7 +11559,7 @@ window.REPORADAR_DIGESTS = {
         "id": "nextlevelbuilder/ui-ux-pro-max-skill",
         "owner": "nextlevelbuilder",
         "name": "ui-ux-pro-max-skill",
-        "stars": 167738,
+        "stars": 171155,
         "language": "Unknown",
         "pushedAt": "2026-08-13",
         "confidence": "medium",
@@ -11995,26 +11995,227 @@ window.REPORADAR_DIGESTS = {
         "useCaseNote": ""
       }
     ]
+  },
+  "2026-12-25": {
+    "date": "2026-12-25",
+    "evaluatedCount": 9,
+    "skippedCount": 5,
+    "stats": {
+      "fit": 2,
+      "maybe": 4,
+      "notFit": 3,
+      "total": 9
+    },
+    "summary": {
+      "evaluated": 9,
+      "skipped": 5,
+      "fit": 2,
+      "maybe": 4,
+      "notFit": 3,
+      "total": 9
+    },
+    "repos": [
+      {
+        "id": "pydantic/monty",
+        "owner": "pydantic",
+        "name": "monty",
+        "stars": 10050,
+        "language": "Python",
+        "pushedAt": "2026-11-24",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "A Rust-based secure sandbox for running AI-written Python directly serves the profile's agent orchestration and high-performance Python interests. Safe code execution is a core building block for autonomous agents and coding workflows, and it comes from the established Pydantic organisation, with a published release.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/pydantic/monty",
+        "useCases": [
+          {
+            "title": "Build an agent code-execution tool with host functions",
+            "kind": "build",
+            "effort": "weekend",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Let a model write Python that calls only the host functions passed in, so an agent can chain tool calls in code without a container. This gives a concrete base for measuring sandboxed code execution against one-call-per-tool loops.",
+            "firstStep": "Run `uv add pydantic-monty`, then expose one real tool to a `Monty` session through `external_lookup` in `session.feed_run`."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "pingdotgg/t3code",
+        "owner": "pingdotgg",
+        "name": "t3code",
+        "stars": 111670,
+        "language": "Unknown",
+        "pushedAt": "2026-12-19",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "A control surface for Claude Code, Codex and other coding agents from computers or phones squarely matches the profile's coding-agent, agent-runner and developer-productivity areas. It has a published release and has grown from 24,833 to 111,670 stars since the earlier check, which makes it worth a fresh look.",
+        "classification": "profile-changed",
+        "topics": [],
+        "url": "https://github.com/pingdotgg/t3code",
+        "useCases": [
+          {
+            "title": "Approve RepoRadar coding-agent sessions from a phone",
+            "kind": "integrate",
+            "effort": "hour",
+            "focus": "RepoRadar",
+            "pitch": "Running RepoRadar development through T3 Code puts Claude Code threads in their own git worktrees, with diff review and pull requests, and lets the next step be approved away from the desk. The daily `claude -p` pipeline stays as it is.",
+            "firstStep": "Run `npx t3@latest` on the machine holding the RepoRadar checkout, with Claude Code already signed in through `claude auth login`."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "ccch1mneyyy/dsh-Go",
+        "owner": "ccch1mneyyy",
+        "name": "dsh-Go",
+        "stars": 76658,
+        "language": "Go",
+        "pushedAt": "2026-12-23",
+        "confidence": "medium",
+        "verdict": "maybe",
+        "verdictLabel": "UNDER REVIEW",
+        "reason": "Running DeepSeek Harness, Claude Code, Codex and other coding agents on a phone, or remote-controlling a computer from it, matches the profile's agent-runner and developer-productivity areas. The description alone does not show how much orchestration logic it adds beyond packaging existing agents, or what testing it has, so check its architecture and security model before adopting it.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/ccch1mneyyy/dsh-Go",
+        "useCases": [],
+        "useCaseNote": "No suggestion passed quality checks"
+      },
+      {
+        "id": "google-gemini/demolab",
+        "owner": "google-gemini",
+        "name": "demolab",
+        "stars": 9841,
+        "language": "Markdown",
+        "pushedAt": "2026-12-25",
+        "confidence": "medium",
+        "verdict": "maybe",
+        "verdictLabel": "UNDER REVIEW",
+        "reason": "A collection of skills, prompts and scripts for reproducing Gemini model demos could offer useful patterns for agent skills and structured prompting. It appears to be demo material rather than a framework or tool, is tied to Gemini while the RepoRadar pipeline runs on Claude Code, and has no listed release.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/google-gemini/demolab",
+        "useCases": [
+          {
+            "title": "Study deep-research skill's parallel source-verification pattern",
+            "kind": "learn",
+            "effort": "hour",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "The skill describes parallel subagents that search, verify primary sources and synthesize cited reports. Reading how it structures delegation and verification could inform multi-agent designs, including under Claude Code.",
+            "firstStep": "Install it with `npx skills add google-gemini/demolab --skill deep-research` and read how it briefs subagents and checks primary sources."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "owner": "nextlevelbuilder",
+        "name": "ui-ux-pro-max-skill",
+        "stars": 171155,
+        "language": "Unknown",
+        "pushedAt": "2026-08-13",
+        "confidence": "medium",
+        "verdict": "maybe",
+        "verdictLabel": "UNDER REVIEW",
+        "reason": "This agent skill for UI/UX design intelligence works in the coding-agent space and could help polish the RepoRadar static UI on GitHub Pages. Its focus is design guidance rather than agent orchestration, automation or FinTech, so it is a secondary utility for the profile.",
+        "classification": "profile-changed",
+        "topics": [],
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "useCases": [],
+        "useCaseNote": "The README excerpt names no usable command, file or API for running the skill (the CLI package appears only in web links), so no concrete first step can be grounded."
+      },
+      {
+        "id": "ccch1mneyyy/dsh-TUI",
+        "owner": "ccch1mneyyy",
+        "name": "dsh-TUI",
+        "stars": 9512,
+        "language": "Python",
+        "pushedAt": "2026-12-25",
+        "confidence": "medium",
+        "verdict": "maybe",
+        "verdictLabel": "UNDER REVIEW",
+        "reason": "A terminal UI plugin for the DSH coding agent, installable through npm, sits near the profile's coding-agent and developer-workflow interests. It is mainly an interface layer specific to one harness, with a Node-based distribution rather than the profile's Python stack, so its value depends on whether DSH is in use.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+        "useCases": [],
+        "useCaseNote": "No suggestion passed quality checks"
+      },
+      {
+        "id": "Gamer92000/echo-dot-assist",
+        "owner": "Gamer92000",
+        "name": "echo-dot-assist",
+        "stars": 3541,
+        "language": "Unknown",
+        "pushedAt": "2026-12-08",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "This repurposes Amazon Echo hardware into local Home Assistant voice satellites using a C daemon. It looks like substantive embedded and smart-home engineering, but it does not touch the profile's agent orchestration, career automation, FinTech or developer-tooling areas.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/Gamer92000/echo-dot-assist",
+        "useCases": [],
+        "useCaseNote": ""
+      },
+      {
+        "id": "armanlife/arman-vpn-client",
+        "owner": "armanlife",
+        "name": "arman-vpn-client",
+        "stars": 2198,
+        "language": "Unknown",
+        "pushedAt": "2026-12-09",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "An unofficial cross-platform client for the Firefox VPN is a consumer networking application. It has no evident link to agents, career workflows, FinTech or developer tooling in the profile.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/armanlife/arman-vpn-client",
+        "useCases": [],
+        "useCaseNote": ""
+      },
+      {
+        "id": "0x0funky/agent-sprite-forge",
+        "owner": "0x0funky",
+        "name": "agent-sprite-forge",
+        "stars": 7212,
+        "language": "Markdown",
+        "pushedAt": "2026-12-24",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "These agent skills generate 2D game art and browser-playable games. Although they are built as agent skills, the domain is creative game production, which does not advance the profile's orchestration infrastructure, career automation, FinTech or developer-productivity goals.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/0x0funky/agent-sprite-forge",
+        "useCases": [],
+        "useCaseNote": ""
+      }
+    ]
   }
 };
 
 // Non-enumerable metadata helpers for ergonomic access without polluting Object.keys()
 Object.defineProperty(window.REPORADAR_DIGESTS, 'dates', {
-  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"],
+  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"],
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestDate', {
-  value: "2026-12-24",
+  value: "2026-12-25",
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestActiveDate', {
-  value: "2026-12-24",
+  value: "2026-12-25",
   enumerable: false,
   configurable: true,
   writable: true

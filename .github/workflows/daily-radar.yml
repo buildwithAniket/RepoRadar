@@ -46,6 +46,8 @@ jobs:
           git config user.name "reporadar-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
       - name: Prepare
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: python src/scan.py prepare
       - name: Judge
         timeout-minutes: 15

@@ -31,10 +31,10 @@ Every trending repository is compared against a persistent state store (`seen-re
 | Rule | Trigger |
 | :--- | :--- |
 | `new` | Never seen before |
-| `resurfaced` | Stars **≥ 2×** the count at last check |
+| `resurfaced` | Stars **≥ 2×** the count at last check, or a **new release** since then |
 | `profile-changed` | Previously judged `maybe` / `not-fit`, and `profile.md` has changed since |
 
-Everything else is skipped. Release metadata is fetched lazily, only for the candidates that survive the diff.
+Everything else is skipped. The latest release of each trending repository is looked up through the GitHub API, using the workflow token for a higher rate limit.
 
 **Measured on the 99 daily reports in [`reports/`](reports/), as of 25 December 2026:** 1,383 trending repositories scanned, **934 (68%) skipped deterministically**, 449 judged. **16 days needed no LLM call at all.** A repository is judged once, then again only when a rule fires or its last verdict is more than 90 days old.
 

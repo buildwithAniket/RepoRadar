@@ -1,12 +1,12 @@
 {
   "0x0funky/agent-sprite-forge": {
     "first_seen": "2026-12-25",
-    "last_checked": "2026-12-25",
-    "latest_release_at_check": "2026-12-24T06:23:52Z",
-    "profile_checked_against": "2026-12-25",
-    "reason": "These agent skills generate 2D game art and browser-playable games. Although they are built as agent skills, the domain is creative game production, which does not advance the profile's orchestration infrastructure, career automation, FinTech or developer-productivity goals.",
-    "stars_at_check": 7212,
-    "verdict": "not-fit"
+    "last_checked": "2026-12-26",
+    "latest_release_at_check": "2026-12-26T01:13:00Z",
+    "profile_checked_against": "2026-12-26",
+    "reason": "It consists of agent skills, which touches the profile's coding agent interest and may offer ideas on how to package multi-step generation workflows. The domain is 2D game art and browser games, which falls outside career automation, FinTech and developer productivity. The description does not establish the depth of its tests or architecture. Growth from 7,212 to 7,597 stars in about a day shows momentum but does not change its limited relevance.",
+    "stars_at_check": 7597,
+    "verdict": "maybe"
   },
   "0x4m4/hexstrike-ai": {
     "first_seen": "2026-12-20",
@@ -73,11 +73,11 @@
   },
   "BerriAI/litellm": {
     "first_seen": "2026-10-10",
-    "last_checked": "2026-10-10",
-    "latest_release_at_check": "2026-10-08T08:39:07Z",
-    "profile_checked_against": "2026-10-10",
-    "reason": "Aligns strongly with the profile's focus on AI agents, LLM orchestration, and developer productivity tooling. As an AI gateway offering unified API interfaces, load balancing, cost tracking, and fallback chains across multiple LLM providers, it directly complements LLM pipeline architectures and high-performance Python systems.",
-    "stars_at_check": 60810,
+    "last_checked": "2026-12-26",
+    "latest_release_at_check": "2026-12-25T02:10:08Z",
+    "profile_checked_against": "2026-12-26",
+    "reason": "Directly relevant to the profile's LLM orchestration and Python tooling areas. It is an AI gateway with a Rust core and Python SDK that provides a unified API across 100+ providers, with cost tracking, guardrails, load balancing and logging. RepoRadar currently calls headless Claude Code, so adoption is not needed today, but it would be a practical option for multi-provider fallback or cost visibility. Stars grew from 60,810 to 66,124 since 2026-10-10, with a release on 2026-12-25.",
+    "stars_at_check": 66124,
     "verdict": "fit"
   },
   "BitterSecurity/Decepticon": {
@@ -856,11 +856,11 @@
   },
   "alibaba/open-code-review": {
     "first_seen": "2026-09-15",
-    "last_checked": "2026-11-18",
-    "latest_release_at_check": "2026-11-18T03:33:12Z",
-    "profile_checked_against": "2026-11-18",
-    "reason": "This repository aligns directly with the profile's focus on AI agents and LLM orchestration, specifically through its hybrid architecture that combines deterministic code pipelines with an LLM agent for precise line-level security and quality reviews.",
-    "stars_at_check": 54039,
+    "last_checked": "2026-12-26",
+    "latest_release_at_check": "2026-12-25T14:12:49Z",
+    "profile_checked_against": "2026-12-26",
+    "reason": "A strong match for the profile's AI agent and developer productivity areas. The description outlines a hybrid design that pairs deterministic pipelines with an LLM agent, gives line-level comments, ships multi-language rulesets and supports OpenAI and Anthropic APIs, which is well beyond a basic wrapper. It could apply to reviewing RepoRadar's Python and JavaScript changes, though the description does not say how well those languages are covered. Stars rose from 54,039 to 61,409 since first seen on 2026-09-15, and the listed release is very recent.",
+    "stars_at_check": 61409,
     "verdict": "fit"
   },
   "andrewyng/openworker": {
@@ -1276,15 +1276,6 @@
     "reason": "DeepGEMM is a high-performance GPU kernel library for BLAS operations, which aligns broadly with underlying AI infrastructure. However, because it operates at the low-level CUDA kernel layer rather than higher-level Python systems, LLM orchestration, or developer workflow automation, it is only tangentially relevant to the profile's core application interests.",
     "stars_at_check": 8799,
     "verdict": "maybe"
-  },
-  "derv82/wifit3": {
-    "first_seen": "2026-09-25",
-    "last_checked": "2026-09-26",
-    "latest_release_at_check": "2026-09-22T17:20:03Z",
-    "profile_checked_against": "2026-09-26",
-    "reason": "This is a network security and wireless auditing utility that remains completely outside Aniket's focus areas of AI agents, developer productivity tooling, and FinTech systems.",
-    "stars_at_check": 1029,
-    "verdict": "not-fit"
   },
   "dmlc/xgboost": {
     "first_seen": "2026-12-24",
@@ -1898,15 +1889,6 @@
     "stars_at_check": 60091,
     "verdict": "fit"
   },
-  "kelseyhightower/kubernetes-the-hard-way": {
-    "first_seen": "2026-09-25",
-    "last_checked": "2026-09-26",
-    "latest_release_at_check": null,
-    "profile_checked_against": "2026-09-26",
-    "reason": "While an elite resource for systems engineering and deep infrastructure knowledge, it serves as an educational guide rather than a functional tool, framework, or utility matching Aniket's primary core tracks.",
-    "stars_at_check": 50163,
-    "verdict": "maybe"
-  },
   "keycloak/keycloak": {
     "first_seen": "2026-12-24",
     "last_checked": "2026-12-24",
@@ -2384,15 +2366,6 @@
     "stars_at_check": 29739,
     "verdict": "fit"
   },
-  "openbao/openbao": {
-    "first_seen": "2026-09-25",
-    "last_checked": "2026-09-26",
-    "latest_release_at_check": "2026-09-23T17:39:54Z",
-    "profile_checked_against": "2026-09-26",
-    "reason": "Though it provides robust secrets and data management infrastructure useful in secure backend architectures, it tilts more toward enterprise DevOps and security than Aniket's direct focus on AI agents, automation, and wealth systems.",
-    "stars_at_check": 7819,
-    "verdict": "maybe"
-  },
   "openclaw/openclaw": {
     "first_seen": "2026-10-01",
     "last_checked": "2026-10-01",
@@ -2476,11 +2449,11 @@
   },
   "pingdotgg/t3code": {
     "first_seen": "2026-10-04",
-    "last_checked": "2026-12-25",
-    "latest_release_at_check": "2026-12-19T03:06:50Z",
-    "profile_checked_against": "2026-12-25",
-    "reason": "A control surface for Claude Code, Codex and other coding agents from computers or phones squarely matches the profile's coding-agent, agent-runner and developer-productivity areas. It has a published release and has grown from 24,833 to 111,670 stars since the earlier check, which makes it worth a fresh look.",
-    "stars_at_check": 111670,
+    "last_checked": "2026-12-26",
+    "latest_release_at_check": "2026-12-26T00:39:33Z",
+    "profile_checked_against": "2026-12-26",
+    "reason": "Fits the profile's focus on agent runners and coding agents, as it offers a way to control Claude Code, Codex and others from any computer or phone, which also serves developer workflow. It is a control layer over existing agents, and the description gives no detail on its internal architecture or testing, but remote multi-agent control is more than a trivial wrapper. Stars rose modestly from 111,670 to 112,650 since 2026-10-04, and a release landed on 2026-12-26.",
+    "stars_at_check": 112650,
     "verdict": "fit"
   },
   "pollen-robotics/microduck": {
@@ -2854,12 +2827,12 @@
   },
   "thesysdev/openui": {
     "first_seen": "2026-12-05",
-    "last_checked": "2026-12-05",
-    "latest_release_at_check": "2026-12-04T20:34:50Z",
-    "profile_checked_against": "2026-12-05",
-    "reason": "Aligns closely with the profile's focus on structured generation frameworks and LLM orchestration. By standardizing generative UI patterns driven by AI outputs, it bridges agent reasoning with dynamic frontend interfaces.",
-    "stars_at_check": 17591,
-    "verdict": "fit"
+    "last_checked": "2026-12-26",
+    "latest_release_at_check": "2026-12-23T20:37:26Z",
+    "profile_checked_against": "2026-12-26",
+    "reason": "Generative UI is adjacent to the profile's LLM orchestration and structured generation interests, and growth from 17,591 to 26,286 stars since 2026-12-05 is notable. The focus is on model-driven front-end rendering, while RepoRadar uses a static HTML/JS interface and the profile gives little weight to frontend-only work. The short description does not show how much backend or API depth it has, so it is worth watching rather than prioritizing.",
+    "stars_at_check": 26286,
+    "verdict": "maybe"
   },
   "tile-ai/tilelang": {
     "first_seen": "2026-10-01",

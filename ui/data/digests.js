@@ -567,9 +567,9 @@ window.REPORADAR_DIGESTS = {
         "id": "alibaba/open-code-review",
         "owner": "alibaba",
         "name": "open-code-review",
-        "stars": 61409,
+        "stars": 62036,
         "language": "Python",
-        "pushedAt": "2026-12-25",
+        "pushedAt": "2026-12-27",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -1615,7 +1615,7 @@ window.REPORADAR_DIGESTS = {
         "name": "scriptc",
         "stars": 5212,
         "language": "TypeScript",
-        "pushedAt": "2026-09-26",
+        "pushedAt": "2026-09-27",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -1666,7 +1666,7 @@ window.REPORADAR_DIGESTS = {
         "name": "PipePipe",
         "stars": 6383,
         "language": "Unknown",
-        "pushedAt": "2026-09-24",
+        "pushedAt": "2026-09-27",
         "confidence": "low",
         "verdict": "not-fit",
         "verdictLabel": "ARCHIVED / PASS",
@@ -6330,9 +6330,9 @@ window.REPORADAR_DIGESTS = {
         "id": "Thysrael/Horizon",
         "owner": "Thysrael",
         "name": "Horizon",
-        "stars": 12757,
+        "stars": 20097,
         "language": "Unknown",
-        "pushedAt": "2026-11-05",
+        "pushedAt": "2026-12-24",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -6940,9 +6940,9 @@ window.REPORADAR_DIGESTS = {
         "id": "meta/astryx",
         "owner": "meta",
         "name": "astryx",
-        "stars": 14837,
+        "stars": 37962,
         "language": "Unknown",
-        "pushedAt": "2026-11-07",
+        "pushedAt": "2026-12-25",
         "confidence": "medium",
         "verdict": "maybe",
         "verdictLabel": "UNDER REVIEW",
@@ -8157,9 +8157,9 @@ window.REPORADAR_DIGESTS = {
         "id": "alibaba/open-code-review",
         "owner": "alibaba",
         "name": "open-code-review",
-        "stars": 61409,
+        "stars": 62036,
         "language": "Python",
-        "pushedAt": "2026-12-25",
+        "pushedAt": "2026-12-27",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -12220,9 +12220,9 @@ window.REPORADAR_DIGESTS = {
         "id": "alibaba/open-code-review",
         "owner": "alibaba",
         "name": "open-code-review",
-        "stars": 61409,
+        "stars": 62036,
         "language": "Python",
-        "pushedAt": "2026-12-25",
+        "pushedAt": "2026-12-27",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -12346,26 +12346,261 @@ window.REPORADAR_DIGESTS = {
         "useCaseNote": "No suggestion passed quality checks"
       }
     ]
+  },
+  "2026-12-27": {
+    "date": "2026-12-27",
+    "evaluatedCount": 10,
+    "skippedCount": 5,
+    "stats": {
+      "fit": 5,
+      "maybe": 3,
+      "notFit": 2,
+      "total": 10
+    },
+    "summary": {
+      "evaluated": 10,
+      "skipped": 5,
+      "fit": 5,
+      "maybe": 3,
+      "notFit": 2,
+      "total": 10
+    },
+    "repos": [
+      {
+        "id": "Thysrael/Horizon",
+        "owner": "Thysrael",
+        "name": "Horizon",
+        "stars": 20097,
+        "language": "Unknown",
+        "pushedAt": "2026-12-24",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "An AI-powered news radar that generates daily briefings is a close analogue to the profile's RepoRadar project: scheduled collection, LLM judging and summarizing, and digest delivery. It is relevant to the LLM orchestration and workflow automation focus areas and offers ideas on source aggregation, scoring and deduplication. It has resurfaced with substantial star growth (about 12.8k to 20k) and a very recent release.",
+        "classification": "resurfaced",
+        "topics": [],
+        "url": "https://github.com/Thysrael/Horizon",
+        "useCases": [],
+        "useCaseNote": "The README excerpt is mostly badges and a tagline, with no usable command, file or API to ground a concrete first step."
+      },
+      {
+        "id": "anthropics/claude-code-action",
+        "owner": "anthropics",
+        "name": "claude-code-action",
+        "stars": 11119,
+        "language": "Unknown",
+        "pushedAt": "2025-08-26",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "The official GitHub Action for running Claude Code inside GitHub workflows maps directly onto the profile's stack of headless Claude Code on GitHub Actions. It is relevant to coding agents and developer productivity, and could support automated PR review, issue triage or scheduled agent runs, including structured outputs. It is a useful reference even though the description field is empty.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/anthropics/claude-code-action",
+        "useCases": [
+          {
+            "title": "Trial the judge stage on structured outputs",
+            "kind": "integrate",
+            "effort": "weekend",
+            "focus": "RepoRadar",
+            "pitch": "Run one RepoRadar judge call through the action instead of a direct `claude -p` call, and compare the two. Validated JSON arriving as step outputs could simplify the handoff to later pipeline stages.",
+            "firstStep": "In a manually triggered test workflow, add an `anthropics/claude-code-action` step that passes the judge instructions for one repository through `prompt` and the output schema options through `claude_args`."
+          },
+          {
+            "title": "Automate reviews of pipeline file changes",
+            "kind": "automate",
+            "effort": "hour",
+            "focus": "Developer Productivity & Tooling",
+            "pitch": "Trigger Claude review only when a pull request touches the RepoRadar pipeline scripts or workflow files. This adds a check for logic and prompt-contract problems alongside pytest, ruff and Playwright.",
+            "firstStep": "Open `claude` in the RepoRadar checkout, run `/install-github-app`, then adapt the path-specific review example from `./docs/solutions.md` to the pipeline paths."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "alibaba/open-code-review",
+        "owner": "alibaba",
+        "name": "open-code-review",
+        "stars": 62036,
+        "language": "Python",
+        "pushedAt": "2026-12-27",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "A hybrid code review tool that combines deterministic pipelines with an LLM agent for line-level comments, with Anthropic-compatible backends. This is real architecture rather than a thin wrapper, and it fits the coding agent and developer tooling focus areas. It could be added to CI, and its deterministic-plus-LLM design parallels a staged prepare, judge and finalize pipeline.",
+        "classification": "resurfaced",
+        "topics": [],
+        "url": "https://github.com/alibaba/open-code-review",
+        "useCases": [
+          {
+            "title": "Audit RepoRadar pipeline scripts with a full-file scan",
+            "kind": "integrate",
+            "effort": "hour",
+            "focus": "RepoRadar",
+            "pitch": "A whole-file review can surface defects in existing prepare, judge, ideate and finalize code that diff-only review would not revisit. Comparing its findings with what pytest and ruff already catch shows whether it deserves a permanent place among the checks.",
+            "firstStep": "Install the CLI, configure a model endpoint, then run `ocr scan` on a local RepoRadar checkout and triage each finding as real or false alarm."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "future-agi/future-agi",
+        "owner": "future-agi",
+        "name": "future-agi",
+        "stars": 6705,
+        "language": "Unknown",
+        "pushedAt": "2026-12-25",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "A self-hostable Apache 2.0 platform for tracing, evals, simulations, datasets, gateway and guardrails for LLM and agent applications. It fits the agent orchestration focus and could help evaluate the quality of LLM judging and ideation steps. It is likely much heavier to run than a small cron-based pipeline needs, so the value is mainly in its evaluation and observability patterns.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/future-agi/future-agi",
+        "useCases": [],
+        "useCaseNote": "No suggestion passed quality checks"
+      },
+      {
+        "id": "opendatalab/MinerU",
+        "owner": "opendatalab",
+        "name": "MinerU",
+        "stars": 86620,
+        "language": "Markdown",
+        "pushedAt": "2026-12-26",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "A substantial, actively released document parsing engine that turns PDFs and Office files into LLM-ready Markdown or JSON for agent workflows. It is useful as an ingestion layer for agent pipelines, resume and job description processing under Career-Ops, or financial statement extraction under FinTech. It is not a thin wrapper, though RepoRadar itself has no immediate need for heavy document parsing.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/opendatalab/MinerU",
+        "useCases": [],
+        "useCaseNote": "The README excerpt is only skill frontmatter, badges and links, and names no usable command, file or API to anchor a concrete first step."
+      },
+      {
+        "id": "google/or-tools",
+        "owner": "google",
+        "name": "or-tools",
+        "stars": 15554,
+        "language": "Python",
+        "pushedAt": "2026-01-12",
+        "confidence": "medium",
+        "verdict": "maybe",
+        "verdictLabel": "UNDER REVIEW",
+        "reason": "A mature, well-tested optimization library with Python bindings, covering constraint programming, linear and integer programming, and routing. It could support portfolio optimization under the FinTech focus or performance-oriented Python work, but it is a general operations research toolkit with no direct tie to agents, career automation or the RepoRadar pipeline.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/google/or-tools",
+        "useCases": [],
+        "useCaseNote": "No suggestion passed quality checks"
+      },
+      {
+        "id": "sergebulaev/linkedin-skills",
+        "owner": "sergebulaev",
+        "name": "linkedin-skills",
+        "stars": 7483,
+        "language": "Markdown",
+        "pushedAt": "2026-12-23",
+        "confidence": "medium",
+        "verdict": "maybe",
+        "verdictLabel": "UNDER REVIEW",
+        "reason": "A set of Claude Code and Codex skills for writing LinkedIn posts and comments and planning a publishing cadence. It touches coding agent skills and, loosely, professional visibility for career purposes. It is content marketing rather than talent discovery, application tracking or interview preparation, and much of it is likely prompt material with limited engineering depth.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/sergebulaev/linkedin-skills",
+        "useCases": [
+          {
+            "title": "Study the rubric-and-edits loop for judging",
+            "kind": "learn",
+            "effort": "hour",
+            "focus": "RepoRadar",
+            "pitch": "The skills describe building a rubric from sample writing, judging drafts against it and learning from edits. If the SKILL.md instructions hold a reusable method, RepoRadar's judge stage could adopt it to calibrate verdicts from hand-corrected examples.",
+            "firstStep": "Clone the repo, search `skills/*/SKILL.md` for the rubric instructions, and note how edits are turned into rules that could apply to judge verdicts."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "agegr/pi-web",
+        "owner": "agegr",
+        "name": "pi-web",
+        "stars": 9406,
+        "language": "Unknown",
+        "pushedAt": "2026-12-24",
+        "confidence": "medium",
+        "verdict": "maybe",
+        "verdictLabel": "UNDER REVIEW",
+        "reason": "A web interface for the pi coding agent, relevant to the coding agent and developer workflow focus areas. Its usefulness depends on using pi, while the profile's pipeline is built on Claude Code, and a UI layer is likely to offer limited orchestration innovation. It is worth a look for session management and agent UX ideas.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/agegr/pi-web",
+        "useCases": [
+          {
+            "title": "Study extension web cards for human-in-the-loop UX",
+            "kind": "learn",
+            "effort": "hour",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Try the ask-user extension to see how an agent's multiple-choice question becomes an interactive card while the extension keeps its terminal interface. This is a concrete pattern for adding approval or clarification steps to agents that need to work in both browser and CLI.",
+            "firstStep": "Run `pi install npm:@agegr/pi-ask-user`, start a new session in `pi-web`, run `/ask-user-demo`, and note how the question and answer pass between agent and card."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "meta/astryx",
+        "owner": "meta",
+        "name": "astryx",
+        "stars": 37962,
+        "language": "JavaScript",
+        "pushedAt": "2026-12-25",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "A customizable, agent-ready design system is primarily frontend UI infrastructure. The agent-ready angle is of passing interest, but it offers no backend utility or orchestration relevant to the focus areas, and the RepoRadar UI is static HTML and JavaScript with three.js and GSAP, so adoption would be unlikely to pay off.",
+        "classification": "profile-changed",
+        "topics": [],
+        "url": "https://github.com/meta/astryx",
+        "useCases": [],
+        "useCaseNote": ""
+      },
+      {
+        "id": "RxinnotRstar/Rxinns-video-museum",
+        "owner": "RxinnotRstar",
+        "name": "Rxinns-video-museum",
+        "stars": 6528,
+        "language": "Unknown",
+        "pushedAt": "2026-12-27",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "A collection of unusual videos, according to its description. It has no software tooling, agent, FinTech or career automation relevance to the profile, and there is no release or sign of engineering content.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+        "useCases": [],
+        "useCaseNote": ""
+      }
+    ]
   }
 };
 
 // Non-enumerable metadata helpers for ergonomic access without polluting Object.keys()
 Object.defineProperty(window.REPORADAR_DIGESTS, 'dates', {
-  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"],
+  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"],
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestDate', {
-  value: "2026-12-26",
+  value: "2026-12-27",
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestActiveDate', {
-  value: "2026-12-26",
+  value: "2026-12-27",
   enumerable: false,
   configurable: true,
   writable: true

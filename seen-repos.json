@@ -305,15 +305,6 @@
     "stars_at_check": 1850,
     "verdict": "not-fit"
   },
-  "InfinityLoop1308/PipePipe": {
-    "first_seen": "2026-09-27",
-    "last_checked": "2026-09-27",
-    "latest_release_at_check": "2026-09-24T23:36:27Z",
-    "profile_checked_against": "2026-09-27",
-    "reason": "This repository is an Android front-end client for streaming YouTube and other media services, falling entirely outside the profile's core interests in AI agents, developer productivity tooling, career-ops, and FinTech systems.",
-    "stars_at_check": 6383,
-    "verdict": "not-fit"
-  },
   "Infisical/infisical": {
     "first_seen": "2026-12-05",
     "last_checked": "2026-12-05",
@@ -665,6 +656,15 @@
     "stars_at_check": 17833,
     "verdict": "not-fit"
   },
+  "RxinnotRstar/Rxinns-video-museum": {
+    "first_seen": "2026-12-27",
+    "last_checked": "2026-12-27",
+    "latest_release_at_check": null,
+    "profile_checked_against": "2026-12-27",
+    "reason": "A collection of unusual videos, according to its description. It has no software tooling, agent, FinTech or career automation relevance to the profile, and there is no release or sign of engineering content.",
+    "stars_at_check": 6528,
+    "verdict": "not-fit"
+  },
   "SnailSploit/Claude-Red": {
     "first_seen": "2026-12-21",
     "last_checked": "2026-12-21",
@@ -721,11 +721,11 @@
   },
   "Thysrael/Horizon": {
     "first_seen": "2026-11-05",
-    "last_checked": "2026-11-05",
-    "latest_release_at_check": null,
-    "profile_checked_against": "2026-11-05",
-    "reason": "This project aligns well with the profile's focus areas in AI Agents & LLM Orchestration and Developer Productivity & Tooling. It operates as an automated news scouting and briefing pipeline powered by AI, demonstrating architectural relevance to daily digest automation systems.",
-    "stars_at_check": 12757,
+    "last_checked": "2026-12-27",
+    "latest_release_at_check": "2026-12-24T07:45:41Z",
+    "profile_checked_against": "2026-12-27",
+    "reason": "An AI-powered news radar that generates daily briefings is a close analogue to the profile's RepoRadar project: scheduled collection, LLM judging and summarizing, and digest delivery. It is relevant to the LLM orchestration and workflow automation focus areas and offers ideas on source aggregation, scoring and deduplication. It has resurfaced with substantial star growth (about 12.8k to 20k) and a very recent release.",
+    "stars_at_check": 20097,
     "verdict": "fit"
   },
   "Tracer-Cloud/opensre": {
@@ -836,6 +836,15 @@
     "stars_at_check": 17487,
     "verdict": "fit"
   },
+  "agegr/pi-web": {
+    "first_seen": "2026-12-27",
+    "last_checked": "2026-12-27",
+    "latest_release_at_check": "2026-12-24T11:29:45Z",
+    "profile_checked_against": "2026-12-27",
+    "reason": "A web interface for the pi coding agent, relevant to the coding agent and developer workflow focus areas. Its usefulness depends on using pi, while the profile's pipeline is built on Claude Code, and a UI layer is likely to offer limited orchestration innovation. It is worth a look for session management and agent UX ideas.",
+    "stars_at_check": 9406,
+    "verdict": "maybe"
+  },
   "akitaonrails/ai-memory": {
     "first_seen": "2026-10-18",
     "last_checked": "2026-10-18",
@@ -856,11 +865,11 @@
   },
   "alibaba/open-code-review": {
     "first_seen": "2026-09-15",
-    "last_checked": "2026-12-26",
-    "latest_release_at_check": "2026-12-25T14:12:49Z",
-    "profile_checked_against": "2026-12-26",
-    "reason": "A strong match for the profile's AI agent and developer productivity areas. The description outlines a hybrid design that pairs deterministic pipelines with an LLM agent, gives line-level comments, ships multi-language rulesets and supports OpenAI and Anthropic APIs, which is well beyond a basic wrapper. It could apply to reviewing RepoRadar's Python and JavaScript changes, though the description does not say how well those languages are covered. Stars rose from 54,039 to 61,409 since first seen on 2026-09-15, and the listed release is very recent.",
-    "stars_at_check": 61409,
+    "last_checked": "2026-12-27",
+    "latest_release_at_check": "2026-12-27T05:03:41Z",
+    "profile_checked_against": "2026-12-27",
+    "reason": "A hybrid code review tool that combines deterministic pipelines with an LLM agent for line-level comments, with Anthropic-compatible backends. This is real architecture rather than a thin wrapper, and it fits the coding agent and developer tooling focus areas. It could be added to CI, and its deterministic-plus-LLM design parallels a staged prepare, judge and finalize pipeline.",
+    "stars_at_check": 62036,
     "verdict": "fit"
   },
   "andrewyng/openworker": {
@@ -916,6 +925,15 @@
     "reason": "As a native UI framework without specific backend AI or developer workflow utility, this repository conflicts with the profile's preference against frontend-focused tools lacking architectural depth.",
     "stars_at_check": 13752,
     "verdict": "not-fit"
+  },
+  "anthropics/claude-code-action": {
+    "first_seen": "2026-12-27",
+    "last_checked": "2026-12-27",
+    "latest_release_at_check": "2025-08-26T17:01:10Z",
+    "profile_checked_against": "2026-12-27",
+    "reason": "The official GitHub Action for running Claude Code inside GitHub workflows maps directly onto the profile's stack of headless Claude Code on GitHub Actions. It is relevant to coding agents and developer productivity, and could support automated PR review, issue triage or scheduled agent runs, including structured outputs. It is a useful reference even though the description field is empty.",
+    "stars_at_check": 11119,
+    "verdict": "fit"
   },
   "anthropics/claude-quickstarts": {
     "first_seen": "2026-11-09",
@@ -1475,6 +1493,15 @@
     "stars_at_check": 1288,
     "verdict": "maybe"
   },
+  "future-agi/future-agi": {
+    "first_seen": "2026-12-27",
+    "last_checked": "2026-12-27",
+    "latest_release_at_check": "2026-12-25T14:15:46Z",
+    "profile_checked_against": "2026-12-27",
+    "reason": "A self-hostable Apache 2.0 platform for tracing, evals, simulations, datasets, gateway and guardrails for LLM and agent applications. It fits the agent orchestration focus and could help evaluate the quality of LLM judging and ideation steps. It is likely much heavier to run than a small cron-based pipeline needs, so the value is mainly in its evaluation and observability patterns.",
+    "stars_at_check": 6705,
+    "verdict": "fit"
+  },
   "garrytan/gbrain": {
     "first_seen": "2026-11-10",
     "last_checked": "2026-11-10",
@@ -1654,6 +1681,15 @@
     "reason": "This repository focuses on parametric human models and perception stacks, which has little relevance to the profile's interest in AI agents, developer tooling, or automated workflows.",
     "stars_at_check": 7395,
     "verdict": "not-fit"
+  },
+  "google/or-tools": {
+    "first_seen": "2026-12-27",
+    "last_checked": "2026-12-27",
+    "latest_release_at_check": "2026-01-12T15:38:30Z",
+    "profile_checked_against": "2026-12-27",
+    "reason": "A mature, well-tested optimization library with Python bindings, covering constraint programming, linear and integer programming, and routing. It could support portfolio optimization under the FinTech focus or performance-oriented Python work, but it is a general operations research toolkit with no direct tie to agents, career automation or the RepoRadar pipeline.",
+    "stars_at_check": 15554,
+    "verdict": "maybe"
   },
   "google/skills": {
     "first_seen": "2026-10-03",
@@ -2071,12 +2107,12 @@
   },
   "meta/astryx": {
     "first_seen": "2026-11-08",
-    "last_checked": "2026-11-08",
-    "latest_release_at_check": "2026-11-07T15:00:47Z",
-    "profile_checked_against": "2026-11-08",
-    "reason": "While this repository introduces a design system built to be agent-ready, it primarily focuses on frontend UI components rather than LLM orchestration backends or agent execution logic. It aligns loosely with developer UI tooling and agent interaction design, but lacks the deep backend architecture specified in the profile's core interests.",
-    "stars_at_check": 14837,
-    "verdict": "maybe"
+    "last_checked": "2026-12-27",
+    "latest_release_at_check": "2026-12-25T17:39:46Z",
+    "profile_checked_against": "2026-12-27",
+    "reason": "A customizable, agent-ready design system is primarily frontend UI infrastructure. The agent-ready angle is of passing interest, but it offers no backend utility or orchestration relevant to the focus areas, and the RepoRadar UI is static HTML and JavaScript with three.js and GSAP, so adoption would be unlikely to pay off.",
+    "stars_at_check": 37962,
+    "verdict": "not-fit"
   },
   "michael-denyer/pstack-claude": {
     "first_seen": "2026-10-05",
@@ -2375,6 +2411,15 @@
     "stars_at_check": 391075,
     "verdict": "fit"
   },
+  "opendatalab/MinerU": {
+    "first_seen": "2026-12-27",
+    "last_checked": "2026-12-27",
+    "latest_release_at_check": "2026-12-26T20:15:16Z",
+    "profile_checked_against": "2026-12-27",
+    "reason": "A substantial, actively released document parsing engine that turns PDFs and Office files into LLM-ready Markdown or JSON for agent workflows. It is useful as an ingestion layer for agent pipelines, resume and job description processing under Career-Ops, or financial statement extraction under FinTech. It is not a thin wrapper, though RepoRadar itself has no immediate need for heavy document parsing.",
+    "stars_at_check": 86620,
+    "verdict": "fit"
+  },
   "openhackai/OpenHack": {
     "first_seen": "2026-12-21",
     "last_checked": "2026-12-21",
@@ -2653,6 +2698,15 @@
     "reason": "This project is a reverse-engineering framework for tracking Bluetooth devices via Apple's Find My network. Although technically impressive, it is centered on hardware and network reverse-engineering rather than the profile's target areas of LLM orchestration, fintech, career automation, or developer utilities.",
     "stars_at_check": 15069,
     "verdict": "not-fit"
+  },
+  "sergebulaev/linkedin-skills": {
+    "first_seen": "2026-12-27",
+    "last_checked": "2026-12-27",
+    "latest_release_at_check": "2026-12-23T18:13:00Z",
+    "profile_checked_against": "2026-12-27",
+    "reason": "A set of Claude Code and Codex skills for writing LinkedIn posts and comments and planning a publishing cadence. It touches coding agent skills and, loosely, professional visibility for career purposes. It is content marketing rather than talent discovery, application tracking or interview preparation, and much of it is likely prompt material with limited engineering depth.",
+    "stars_at_check": 7483,
+    "verdict": "maybe"
   },
   "shadcn/improve": {
     "first_seen": "2026-11-12",
@@ -2960,15 +3014,6 @@
     "stars_at_check": 11148,
     "verdict": "fit"
   },
-  "vercel-labs/scriptc": {
-    "first_seen": "2026-09-27",
-    "last_checked": "2026-09-27",
-    "latest_release_at_check": "2026-09-26T15:38:27Z",
-    "profile_checked_against": "2026-09-27",
-    "reason": "A TypeScript-to-native compiler directly aligns with the profile's interest in developer productivity and tooling, presenting innovative compiler-level infrastructure designed to enhance developer workflows and execution performance.",
-    "stars_at_check": 5212,
-    "verdict": "fit"
-  },
   "vercel-labs/skills": {
     "first_seen": "2026-10-14",
     "last_checked": "2026-10-14",
@@ -3040,15 +3085,6 @@
     "reason": "This repository is a strong fit for the profile's LLM orchestration focus area, serving as a low-latency model router designed to cut costs and optimize model selection within agentic workflows.",
     "stars_at_check": 5937,
     "verdict": "fit"
-  },
-  "willfaust/Madeira": {
-    "first_seen": "2026-09-27",
-    "last_checked": "2026-09-27",
-    "latest_release_at_check": null,
-    "profile_checked_against": "2026-09-27",
-    "reason": "This project centers on emulation technology to run Windows games on iOS devices, offering no architectural relevance or utility to the profile's core focus areas of AI agents, developer tooling, workflow automation, or FinTech.",
-    "stars_at_check": 685,
-    "verdict": "not-fit"
   },
   "withmarbleapp/os-taxonomy": {
     "first_seen": "2026-10-20",

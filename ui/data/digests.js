@@ -584,9 +584,9 @@ window.REPORADAR_DIGESTS = {
         "id": "Panniantong/Agent-Reach",
         "owner": "Panniantong",
         "name": "Agent-Reach",
-        "stars": 81687,
+        "stars": 127751,
         "language": "Python",
-        "pushedAt": "2026-09-15",
+        "pushedAt": "2026-12-22",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -6330,9 +6330,9 @@ window.REPORADAR_DIGESTS = {
         "id": "Thysrael/Horizon",
         "owner": "Thysrael",
         "name": "Horizon",
-        "stars": 20097,
+        "stars": 21942,
         "language": "Unknown",
-        "pushedAt": "2026-12-24",
+        "pushedAt": "2026-12-28",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -12182,9 +12182,9 @@ window.REPORADAR_DIGESTS = {
         "id": "0x0funky/agent-sprite-forge",
         "owner": "0x0funky",
         "name": "agent-sprite-forge",
-        "stars": 7597,
+        "stars": 9802,
         "language": "Markdown",
-        "pushedAt": "2026-12-26",
+        "pushedAt": "2026-12-27",
         "confidence": "low",
         "verdict": "not-fit",
         "verdictLabel": "ARCHIVED / PASS",
@@ -12332,9 +12332,9 @@ window.REPORADAR_DIGESTS = {
         "id": "0x0funky/agent-sprite-forge",
         "owner": "0x0funky",
         "name": "agent-sprite-forge",
-        "stars": 7597,
+        "stars": 9802,
         "language": "Markdown",
-        "pushedAt": "2026-12-26",
+        "pushedAt": "2026-12-27",
         "confidence": "medium",
         "verdict": "maybe",
         "verdictLabel": "UNDER REVIEW",
@@ -12370,9 +12370,9 @@ window.REPORADAR_DIGESTS = {
         "id": "Thysrael/Horizon",
         "owner": "Thysrael",
         "name": "Horizon",
-        "stars": 20097,
+        "stars": 21942,
         "language": "Unknown",
-        "pushedAt": "2026-12-24",
+        "pushedAt": "2026-12-28",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -12524,9 +12524,9 @@ window.REPORADAR_DIGESTS = {
         "id": "agegr/pi-web",
         "owner": "agegr",
         "name": "pi-web",
-        "stars": 9406,
+        "stars": 9686,
         "language": "Unknown",
-        "pushedAt": "2026-12-24",
+        "pushedAt": "2026-12-27",
         "confidence": "medium",
         "verdict": "maybe",
         "verdictLabel": "UNDER REVIEW",
@@ -12581,26 +12581,227 @@ window.REPORADAR_DIGESTS = {
         "useCaseNote": ""
       }
     ]
+  },
+  "2026-12-28": {
+    "date": "2026-12-28",
+    "evaluatedCount": 8,
+    "skippedCount": 4,
+    "stats": {
+      "fit": 2,
+      "maybe": 3,
+      "notFit": 3,
+      "total": 8
+    },
+    "summary": {
+      "evaluated": 8,
+      "skipped": 4,
+      "fit": 2,
+      "maybe": 3,
+      "notFit": 3,
+      "total": 8
+    },
+    "repos": [
+      {
+        "id": "Thysrael/Horizon",
+        "owner": "Thysrael",
+        "name": "Horizon",
+        "stars": 21942,
+        "language": "Unknown",
+        "pushedAt": "2026-12-28",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "An AI-driven personal news radar is a close analogue to RepoRadar: both collect sources, use an LLM to separate signal from noise and deliver a digest. It is worth studying for source aggregation, ranking, deduplication and delivery ideas that relate to the profile's agent orchestration and workflow automation areas. It has resurfaced with a new release and has grown from 20,097 to 21,942 stars. The description alone does not establish its internal design or test coverage.",
+        "classification": "resurfaced",
+        "topics": [],
+        "url": "https://github.com/Thysrael/Horizon",
+        "useCases": [],
+        "useCaseNote": "The README excerpt is mostly badges and a tagline, with no usable command, file or API (only web and badge links) to anchor a concrete first step."
+      },
+      {
+        "id": "Panniantong/Agent-Reach",
+        "owner": "Panniantong",
+        "name": "Agent-Reach",
+        "stars": 127751,
+        "language": "Python",
+        "pushedAt": "2026-12-22",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "A single CLI that lets agents read and search GitHub, Reddit, Twitter, YouTube and other sites matches the profile's agent tooling and developer productivity interests. It could add community signals to RepoRadar's prepare stage or support talent discovery workflows. Before adoption, check how it accesses each platform, since the zero-API-fee claim may mean reliance on scraping or session cookies, with reliability and terms-of-service risks.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/Panniantong/Agent-Reach",
+        "useCases": [
+          {
+            "title": "Pull public LinkedIn job descriptions into applications",
+            "kind": "integrate",
+            "effort": "hour",
+            "focus": "Career-Ops & Workflow Automation",
+            "pitch": "Use the optional LinkedIn channel to let an agent read public job postings without a login, feeding full descriptions into application tracking and interview prep. Test reliability and check terms of service before depending on it.",
+            "firstStep": "In a disposable environment, have a coding agent follow `install.md` with only the LinkedIn channel added, read one public job posting, then inspect what was written to `~/.agent-reach/`."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "openai/whisper",
+        "owner": "openai",
+        "name": "whisper",
+        "stars": 116575,
+        "language": "Python",
+        "pushedAt": "2025-06-26",
+        "confidence": "medium",
+        "verdict": "maybe",
+        "verdictLabel": "UNDER REVIEW",
+        "reason": "Whisper is a mature, well-documented speech recognition model with a Python package and CLI. It could support transcription in interview preparation tools, one of the profile's career-ops interests. It is not an agent, orchestration or FinTech project, its latest listed release dates to June 2025, and it is more a widely known building block than a new discovery.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/openai/whisper",
+        "useCases": [
+          {
+            "title": "Transcribe mock interview recordings into reviewable text",
+            "kind": "build",
+            "effort": "weekend",
+            "focus": "Career-Ops & Workflow Automation",
+            "pitch": "A small script turns recorded practice answers into text that an interview preparation system can store, search and critique. Spoken rehearsal then becomes reviewable alongside written preparation.",
+            "firstStep": "Record one practice answer and run `whisper audio.flac audio.mp3 audio.wav --model turbo` with the filenames replaced by that recording, then check the transcript's accuracy."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "agegr/pi-web",
+        "owner": "agegr",
+        "name": "pi-web",
+        "stars": 9686,
+        "language": "Unknown",
+        "pushedAt": "2026-12-27",
+        "confidence": "medium",
+        "verdict": "maybe",
+        "verdictLabel": "UNDER REVIEW",
+        "reason": "A web UI for the pi coding agent touches the profile's coding agent and agent runner interests and has an active release, with stars up from 9,406 to 9,686. It appears to be mainly an interface layer tied to one agent. Its value depends on whether it has real backend depth, such as session management or remote execution, which the description does not show.",
+        "classification": "resurfaced",
+        "topics": [],
+        "url": "https://github.com/agegr/pi-web",
+        "useCases": [
+          {
+            "title": "Prototype a human-approval card for application pipelines",
+            "kind": "build",
+            "effort": "weekend",
+            "focus": "Career-Ops & Workflow Automation",
+            "pitch": "A pi extension could show each drafted application or candidate match as a browser card for review before the agent proceeds. This tests a human-in-the-loop step for career workflows without building a separate frontend.",
+            "firstStep": "Run `pi install npm:@agegr/pi-ask-user`, start a new session, then try `/ask-user-demo` to see how multiple-choice questions work as an approval gate."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "lusor-ai/lusor",
+        "owner": "lusor-ai",
+        "name": "lusor",
+        "stars": 2117,
+        "language": "Unknown",
+        "pushedAt": "2026-12-28",
+        "confidence": "medium",
+        "verdict": "maybe",
+        "verdictLabel": "UNDER REVIEW",
+        "reason": "Cloud deployment of real iPhones and Android devices for agents is infrastructure relevant to the profile's autonomous agent and agent runner interests, and could also serve automated mobile testing. RepoRadar's stack has no mobile component, and the description does not say how much of the platform is open source or self-hostable, or whether it depends on a paid hosted service.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/lusor-ai/lusor",
+        "useCases": [
+          {
+            "title": "Smoke-test the Pages UI on Android Chrome",
+            "kind": "integrate",
+            "effort": "weekend",
+            "focus": "RepoRadar",
+            "pitch": "Point a small Playwright check at Chrome on a local Android phone to see whether the three.js and GSAP UI loads and responds on mobile. This would extend the existing Playwright checks to real-device behavior without a Lusor account.",
+            "firstStep": "Connect an Android phone with `adb connect` and confirm it appears in `npx lusor-ai devices`, then attach one Playwright page-load test to its Chrome over CDP."
+          },
+          {
+            "title": "Study generational snapshot refs for agent actions",
+            "kind": "learn",
+            "effort": "hour",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Examine how screen elements are addressed by ref and sequence number, and how known flows run as scripts with an agent as fallback. The pattern is relevant to designing agents that act on changing interfaces.",
+            "firstStep": "With an Android Emulator running, run `npx lusor-ai scrape app://settings --formats markdown`, then follow the README's `interact` quickstart and note how each tap names a ref and seq."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "0x0funky/agent-sprite-forge",
+        "owner": "0x0funky",
+        "name": "agent-sprite-forge",
+        "stars": 9802,
+        "language": "Markdown",
+        "pushedAt": "2026-12-27",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "These agent skills generate 2D game art, maps and browser games. They use coding agents, but the domain is creative game production, which does not serve the profile's career-ops, FinTech or developer productivity areas. The rise from 7,597 to 9,802 stars shows momentum, not added relevance. At most it is a side reference for how agent skills can be packaged.",
+        "classification": "resurfaced",
+        "topics": [],
+        "url": "https://github.com/0x0funky/agent-sprite-forge",
+        "useCases": [],
+        "useCaseNote": ""
+      },
+      {
+        "id": "HeyPuter/everything",
+        "owner": "HeyPuter",
+        "name": "everything",
+        "stars": 15611,
+        "language": "Unknown",
+        "pushedAt": "2026-12-28",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "The description, a plan to rebuild and open-source the world's software from scratch, is very broad and names no concrete capability tied to any of the profile's focus areas. No release is listed, and nothing supplied shows its architecture, tests or documentation. It could be revisited if specific components relevant to agents, automation or developer tooling emerge.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/HeyPuter/everything",
+        "useCases": [],
+        "useCaseNote": ""
+      },
+      {
+        "id": "NVIDIA/warp",
+        "owner": "NVIDIA",
+        "name": "warp",
+        "stars": 8381,
+        "language": "Python",
+        "pushedAt": "2026-12-12",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "Warp is a high-performance Python framework for GPU-accelerated simulation, robotics and machine learning. It is a substantial engineering project, but its domain is numerical and physics computing. It does not address the profile's agent orchestration, career-ops, FinTech or developer workflow areas, and the profile's interest in high-performance Python sits within developer tooling rather than GPU simulation.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/NVIDIA/warp",
+        "useCases": [],
+        "useCaseNote": ""
+      }
+    ]
   }
 };
 
 // Non-enumerable metadata helpers for ergonomic access without polluting Object.keys()
 Object.defineProperty(window.REPORADAR_DIGESTS, 'dates', {
-  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27"],
+  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28"],
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestDate', {
-  value: "2026-12-27",
+  value: "2026-12-28",
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestActiveDate', {
-  value: "2026-12-27",
+  value: "2026-12-28",
   enumerable: false,
   configurable: true,
   writable: true

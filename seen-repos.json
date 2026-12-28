@@ -1,12 +1,12 @@
 {
   "0x0funky/agent-sprite-forge": {
     "first_seen": "2026-12-25",
-    "last_checked": "2026-12-26",
-    "latest_release_at_check": "2026-12-26T01:13:00Z",
-    "profile_checked_against": "2026-12-26",
-    "reason": "It consists of agent skills, which touches the profile's coding agent interest and may offer ideas on how to package multi-step generation workflows. The domain is 2D game art and browser games, which falls outside career automation, FinTech and developer productivity. The description does not establish the depth of its tests or architecture. Growth from 7,212 to 7,597 stars in about a day shows momentum but does not change its limited relevance.",
-    "stars_at_check": 7597,
-    "verdict": "maybe"
+    "last_checked": "2026-12-28",
+    "latest_release_at_check": "2026-12-27T16:57:22Z",
+    "profile_checked_against": "2026-12-28",
+    "reason": "These agent skills generate 2D game art, maps and browser games. They use coding agents, but the domain is creative game production, which does not serve the profile's career-ops, FinTech or developer productivity areas. The rise from 7,597 to 9,802 stars shows momentum, not added relevance. At most it is a side reference for how agent skills can be packaged.",
+    "stars_at_check": 9802,
+    "verdict": "not-fit"
   },
   "0x4m4/hexstrike-ai": {
     "first_seen": "2026-12-20",
@@ -278,6 +278,15 @@
     "stars_at_check": 40855,
     "verdict": "fit"
   },
+  "HeyPuter/everything": {
+    "first_seen": "2026-12-28",
+    "last_checked": "2026-12-28",
+    "latest_release_at_check": null,
+    "profile_checked_against": "2026-12-28",
+    "reason": "The description, a plan to rebuild and open-source the world's software from scratch, is very broad and names no concrete capability tied to any of the profile's focus areas. No release is listed, and nothing supplied shows its architecture, tests or documentation. It could be revisited if specific components relevant to agents, automation or developer tooling emerge.",
+    "stars_at_check": 15611,
+    "verdict": "not-fit"
+  },
   "HiveForensics-AI/knolo-core": {
     "first_seen": "2026-12-20",
     "last_checked": "2026-12-22",
@@ -530,6 +539,15 @@
     "stars_at_check": 3887,
     "verdict": "not-fit"
   },
+  "NVIDIA/warp": {
+    "first_seen": "2026-12-28",
+    "last_checked": "2026-12-28",
+    "latest_release_at_check": "2026-12-12T02:06:08Z",
+    "profile_checked_against": "2026-12-28",
+    "reason": "Warp is a high-performance Python framework for GPU-accelerated simulation, robotics and machine learning. It is a substantial engineering project, but its domain is numerical and physics computing. It does not address the profile's agent orchestration, career-ops, FinTech or developer workflow areas, and the profile's interest in high-performance Python sits within developer tooling rather than GPU simulation.",
+    "stars_at_check": 8381,
+    "verdict": "not-fit"
+  },
   "NationalSecurityAgency/ghidra": {
     "first_seen": "2026-08-29",
     "last_checked": "2026-10-15",
@@ -600,6 +618,15 @@
     "profile_checked_against": "2026-11-01",
     "reason": "This repository aligns directly with the profile's primary focus on AI Agents & LLM Orchestration. It provides a local-first desktop runner that orchestrates multi-agent workflows and integrates specialist agents alongside coding agents such as Hermes, Claude Code, and Codex for task automation.",
     "stars_at_check": 7003,
+    "verdict": "fit"
+  },
+  "Panniantong/Agent-Reach": {
+    "first_seen": "2026-12-28",
+    "last_checked": "2026-12-28",
+    "latest_release_at_check": "2026-12-22T08:48:39Z",
+    "profile_checked_against": "2026-12-28",
+    "reason": "A single CLI that lets agents read and search GitHub, Reddit, Twitter, YouTube and other sites matches the profile's agent tooling and developer productivity interests. It could add community signals to RepoRadar's prepare stage or support talent discovery workflows. Before adoption, check how it accesses each platform, since the zero-API-fee claim may mean reliance on scraping or session cookies, with reliability and terms-of-service risks.",
+    "stars_at_check": 127751,
     "verdict": "fit"
   },
   "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
@@ -721,11 +748,11 @@
   },
   "Thysrael/Horizon": {
     "first_seen": "2026-11-05",
-    "last_checked": "2026-12-27",
-    "latest_release_at_check": "2026-12-24T07:45:41Z",
-    "profile_checked_against": "2026-12-27",
-    "reason": "An AI-powered news radar that generates daily briefings is a close analogue to the profile's RepoRadar project: scheduled collection, LLM judging and summarizing, and digest delivery. It is relevant to the LLM orchestration and workflow automation focus areas and offers ideas on source aggregation, scoring and deduplication. It has resurfaced with substantial star growth (about 12.8k to 20k) and a very recent release.",
-    "stars_at_check": 20097,
+    "last_checked": "2026-12-28",
+    "latest_release_at_check": "2026-12-28T03:11:24Z",
+    "profile_checked_against": "2026-12-28",
+    "reason": "An AI-driven personal news radar is a close analogue to RepoRadar: both collect sources, use an LLM to separate signal from noise and deliver a digest. It is worth studying for source aggregation, ranking, deduplication and delivery ideas that relate to the profile's agent orchestration and workflow automation areas. It has resurfaced with a new release and has grown from 20,097 to 21,942 stars. The description alone does not establish its internal design or test coverage.",
+    "stars_at_check": 21942,
     "verdict": "fit"
   },
   "Tracer-Cloud/opensre": {
@@ -838,11 +865,11 @@
   },
   "agegr/pi-web": {
     "first_seen": "2026-12-27",
-    "last_checked": "2026-12-27",
-    "latest_release_at_check": "2026-12-24T11:29:45Z",
-    "profile_checked_against": "2026-12-27",
-    "reason": "A web interface for the pi coding agent, relevant to the coding agent and developer workflow focus areas. Its usefulness depends on using pi, while the profile's pipeline is built on Claude Code, and a UI layer is likely to offer limited orchestration innovation. It is worth a look for session management and agent UX ideas.",
-    "stars_at_check": 9406,
+    "last_checked": "2026-12-28",
+    "latest_release_at_check": "2026-12-27T16:00:36Z",
+    "profile_checked_against": "2026-12-28",
+    "reason": "A web UI for the pi coding agent touches the profile's coding agent and agent runner interests and has an active release, with stars up from 9,406 to 9,686. It appears to be mainly an interface layer tied to one agent. Its value depends on whether it has real backend depth, such as session management or remote execution, which the description does not show.",
+    "stars_at_check": 9686,
     "verdict": "maybe"
   },
   "akitaonrails/ai-memory": {
@@ -2006,6 +2033,15 @@
     "stars_at_check": 43517,
     "verdict": "fit"
   },
+  "lusor-ai/lusor": {
+    "first_seen": "2026-12-28",
+    "last_checked": "2026-12-28",
+    "latest_release_at_check": "2026-12-28T06:57:27Z",
+    "profile_checked_against": "2026-12-28",
+    "reason": "Cloud deployment of real iPhones and Android devices for agents is infrastructure relevant to the profile's autonomous agent and agent runner interests, and could also serve automated mobile testing. RepoRadar's stack has no mobile component, and the description does not say how much of the platform is open source or self-hostable, or whether it depends on a paid hosted service.",
+    "stars_at_check": 2117,
+    "verdict": "maybe"
+  },
   "lyogavin/airllm": {
     "first_seen": "2026-10-12",
     "last_checked": "2026-10-12",
@@ -2401,6 +2437,15 @@
     "reason": "This repository provides a skills catalog specifically designed for coding assistants like Codex, aligning directly with the profile's core interest in AI agents, coding agents, and LLM orchestration.",
     "stars_at_check": 29739,
     "verdict": "fit"
+  },
+  "openai/whisper": {
+    "first_seen": "2026-12-28",
+    "last_checked": "2026-12-28",
+    "latest_release_at_check": "2025-06-26T01:06:09Z",
+    "profile_checked_against": "2026-12-28",
+    "reason": "Whisper is a mature, well-documented speech recognition model with a Python package and CLI. It could support transcription in interview preparation tools, one of the profile's career-ops interests. It is not an agent, orchestration or FinTech project, its latest listed release dates to June 2025, and it is more a widely known building block than a new discovery.",
+    "stars_at_check": 116575,
+    "verdict": "maybe"
   },
   "openclaw/openclaw": {
     "first_seen": "2026-10-01",

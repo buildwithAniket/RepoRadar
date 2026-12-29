@@ -1630,9 +1630,9 @@ window.REPORADAR_DIGESTS = {
         "id": "mvschwarz/openrig",
         "owner": "mvschwarz",
         "name": "openrig",
-        "stars": 2273,
+        "stars": 620,
         "language": "Unknown",
-        "pushedAt": "2026-09-29",
+        "pushedAt": "2026-09-27",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -1741,7 +1741,7 @@ window.REPORADAR_DIGESTS = {
         "name": "OpenShell",
         "stars": 10369,
         "language": "Unknown",
-        "pushedAt": "2026-09-28",
+        "pushedAt": "2026-09-29",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -1775,7 +1775,7 @@ window.REPORADAR_DIGESTS = {
         "name": "PageIndex",
         "stars": 37137,
         "language": "Unknown",
-        "pushedAt": "2026-09-28",
+        "pushedAt": "2026-09-29",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -1809,7 +1809,7 @@ window.REPORADAR_DIGESTS = {
         "name": "hey",
         "stars": 20431,
         "language": "Unknown",
-        "pushedAt": "2026-01-10",
+        "pushedAt": "2026-09-29",
         "confidence": "medium",
         "verdict": "maybe",
         "verdictLabel": "UNDER REVIEW",
@@ -1826,7 +1826,7 @@ window.REPORADAR_DIGESTS = {
         "name": "openship",
         "stars": 13722,
         "language": "Unknown",
-        "pushedAt": "2026-09-27",
+        "pushedAt": "2026-09-29",
         "confidence": "low",
         "verdict": "not-fit",
         "verdictLabel": "ARCHIVED / PASS",
@@ -1860,7 +1860,7 @@ window.REPORADAR_DIGESTS = {
         "name": "coursebook",
         "stars": 2997,
         "language": "Unknown",
-        "pushedAt": "2019-08-18",
+        "pushedAt": "2026-09-29",
         "confidence": "low",
         "verdict": "not-fit",
         "verdictLabel": "ARCHIVED / PASS",
@@ -12182,9 +12182,9 @@ window.REPORADAR_DIGESTS = {
         "id": "0x0funky/agent-sprite-forge",
         "owner": "0x0funky",
         "name": "agent-sprite-forge",
-        "stars": 9802,
+        "stars": 11784,
         "language": "Markdown",
-        "pushedAt": "2026-12-27",
+        "pushedAt": "2026-12-28",
         "confidence": "low",
         "verdict": "not-fit",
         "verdictLabel": "ARCHIVED / PASS",
@@ -12332,9 +12332,9 @@ window.REPORADAR_DIGESTS = {
         "id": "0x0funky/agent-sprite-forge",
         "owner": "0x0funky",
         "name": "agent-sprite-forge",
-        "stars": 9802,
+        "stars": 11784,
         "language": "Markdown",
-        "pushedAt": "2026-12-27",
+        "pushedAt": "2026-12-28",
         "confidence": "medium",
         "verdict": "maybe",
         "verdictLabel": "UNDER REVIEW",
@@ -12700,9 +12700,9 @@ window.REPORADAR_DIGESTS = {
         "id": "lusor-ai/lusor",
         "owner": "lusor-ai",
         "name": "lusor",
-        "stars": 2117,
+        "stars": 2948,
         "language": "Unknown",
-        "pushedAt": "2026-12-28",
+        "pushedAt": "2026-12-29",
         "confidence": "medium",
         "verdict": "maybe",
         "verdictLabel": "UNDER REVIEW",
@@ -12734,9 +12734,9 @@ window.REPORADAR_DIGESTS = {
         "id": "0x0funky/agent-sprite-forge",
         "owner": "0x0funky",
         "name": "agent-sprite-forge",
-        "stars": 9802,
+        "stars": 11784,
         "language": "Markdown",
-        "pushedAt": "2026-12-27",
+        "pushedAt": "2026-12-28",
         "confidence": "low",
         "verdict": "not-fit",
         "verdictLabel": "ARCHIVED / PASS",
@@ -12782,26 +12782,150 @@ window.REPORADAR_DIGESTS = {
         "useCaseNote": ""
       }
     ]
+  },
+  "2026-12-29": {
+    "date": "2026-12-29",
+    "evaluatedCount": 4,
+    "skippedCount": 7,
+    "stats": {
+      "fit": 0,
+      "maybe": 4,
+      "notFit": 0,
+      "total": 4
+    },
+    "summary": {
+      "evaluated": 4,
+      "skipped": 7,
+      "fit": 0,
+      "maybe": 4,
+      "notFit": 0,
+      "total": 4
+    },
+    "repos": [
+      {
+        "id": "0x0funky/agent-sprite-forge",
+        "owner": "0x0funky",
+        "name": "agent-sprite-forge",
+        "stars": 11784,
+        "language": "Markdown",
+        "pushedAt": "2026-12-28",
+        "confidence": "medium",
+        "verdict": "maybe",
+        "verdictLabel": "UNDER REVIEW",
+        "reason": "A set of agent skills that turns requests into 2D game art, maps and browser-playable games. It touches the profile's AI agents and coding-agent interests as an example of packaging multi-step generation into reusable skills, and it is popular and still growing (about 9.8k to 11.8k stars since first seen). Game asset creation is outside the Career-Ops, FinTech and developer tooling areas, so its value is mainly as a reference for skill design. The description alone does not show how deep the custom logic or testing goes.",
+        "classification": "resurfaced",
+        "topics": [],
+        "url": "https://github.com/0x0funky/agent-sprite-forge",
+        "useCases": [
+          {
+            "title": "Study its director-and-painter agent skill design",
+            "kind": "learn",
+            "effort": "hour",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "The skills let one coding agent direct and check while another CLI does the work it cannot. Reading how they hand off and verify results could inform delegation patterns for multi-agent setups well beyond game art.",
+            "firstStep": "Run `claude plugin marketplace add 0x0funky/agent-sprite-forge --sparse .claude-plugin skills`, then read the `video2dsprite` skill and note how it splits directing, generating and checking."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "thisnick/agent-wechat",
+        "owner": "thisnick",
+        "name": "agent-wechat",
+        "stars": 4553,
+        "language": "Unknown",
+        "pushedAt": "2026-12-26",
+        "confidence": "medium",
+        "verdict": "maybe",
+        "verdictLabel": "UNDER REVIEW",
+        "reason": "An open source WeChat client with desktop, CLI and API surfaces aimed at AI agents such as OpenClaw. It relates to the profile's agent orchestration and CLI tooling interests by giving agents a messaging channel. WeChat is not part of the RepoRadar stack or the Career-Ops and FinTech workflows, and automating a third-party messaging client may carry terms-of-service and account-ban risk. The supplied metadata does not show test or documentation quality.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/thisnick/agent-wechat",
+        "useCases": [
+          {
+            "title": "Study allowlist gating for agent messaging channels",
+            "kind": "learn",
+            "effort": "hour",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "The OpenClaw plugin pairs structured agent tools with DM/group allowlists and `@mention` gating. It is a concrete reference for limiting who can trigger an agent and where it responds on a live messaging channel.",
+            "firstStep": "In a disposable environment with no WeChat account signed in, run `openclaw plugins install @agent-wechat/agent-wechat`, then read the installed plugin's handling of allowlists and `@mention` gating."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "lusor-ai/lusor",
+        "owner": "lusor-ai",
+        "name": "lusor",
+        "stars": 2948,
+        "language": "Python",
+        "pushedAt": "2026-12-29",
+        "confidence": "medium",
+        "verdict": "maybe",
+        "verdictLabel": "UNDER REVIEW",
+        "reason": "Infrastructure for deploying real iPhones and Android devices in the cloud for agents, which fits the profile's interest in cloud agent runners and could support automated mobile testing. Traction is rising quickly (about 2.1k to 2.9k stars in roughly a day). It has no direct tie to Career-Ops, FinTech or the Python and GitHub Actions stack, and the metadata does not show how much is open and self-hostable versus a front for a hosted service.",
+        "classification": "resurfaced",
+        "topics": [],
+        "url": "https://github.com/lusor-ai/lusor",
+        "useCases": [
+          {
+            "title": "Test the RepoRadar UI on Android Chrome",
+            "kind": "integrate",
+            "effort": "weekend",
+            "focus": "RepoRadar",
+            "pitch": "Point the existing Playwright checks at Chrome on an Android device or emulator, so the three.js and GSAP UI is exercised on mobile. The README says local Android control needs no Lusor account.",
+            "firstStep": "Start an Android Emulator and run `npx lusor-ai devices` to confirm it is detected, before wiring one Playwright smoke test to its Chrome."
+          },
+          {
+            "title": "Study snapshot refs for reliable agent actions",
+            "kind": "learn",
+            "effort": "hour",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Examine how one engine serves coding agents, an SDK and a CLI, and how sequence-numbered element refs tie each action to a screen snapshot. This is a design to weigh for agent runners that act on changing interfaces.",
+            "firstStep": "On an Android Emulator, run `npx lusor-ai scrape app://settings --formats markdown`, then trace `InteractEngine` in the repository to see how screens are read and refs assigned."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "yushui2022/Moltskin-Browser",
+        "owner": "yushui2022",
+        "name": "Moltskin-Browser",
+        "stars": 1949,
+        "language": "Unknown",
+        "pushedAt": "2026-12-27",
+        "confidence": "medium",
+        "verdict": "maybe",
+        "verdictLabel": "UNDER REVIEW",
+        "reason": "A patched-Chromium browser with isolated profiles, proxies and a local runtime for agents including Claude and Codex over MCP. It is relevant to the profile's agent tooling focus and goes beyond a thin wrapper, given the browser-level patching. Its central anti-detect fingerprinting purpose invites use for evading platform bot controls, which creates terms-of-service and compliance risk for Career-Ops or FinTech workflows. Running a third-party patched browser binary also warrants a security review, and testing maturity is not evident from the metadata.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/yushui2022/Moltskin-Browser",
+        "useCases": [],
+        "useCaseNote": "No suggestion passed quality checks"
+      }
+    ]
   }
 };
 
 // Non-enumerable metadata helpers for ergonomic access without polluting Object.keys()
 Object.defineProperty(window.REPORADAR_DIGESTS, 'dates', {
-  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28"],
+  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"],
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestDate', {
-  value: "2026-12-28",
+  value: "2026-12-29",
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestActiveDate', {
-  value: "2026-12-28",
+  value: "2026-12-29",
   enumerable: false,
   configurable: true,
   writable: true

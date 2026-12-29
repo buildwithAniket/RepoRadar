@@ -1,12 +1,12 @@
 {
   "0x0funky/agent-sprite-forge": {
     "first_seen": "2026-12-25",
-    "last_checked": "2026-12-28",
-    "latest_release_at_check": "2026-12-27T16:57:22Z",
-    "profile_checked_against": "2026-12-28",
-    "reason": "These agent skills generate 2D game art, maps and browser games. They use coding agents, but the domain is creative game production, which does not serve the profile's career-ops, FinTech or developer productivity areas. The rise from 7,597 to 9,802 stars shows momentum, not added relevance. At most it is a side reference for how agent skills can be packaged.",
-    "stars_at_check": 9802,
-    "verdict": "not-fit"
+    "last_checked": "2026-12-29",
+    "latest_release_at_check": "2026-12-28T13:38:08Z",
+    "profile_checked_against": "2026-12-29",
+    "reason": "A set of agent skills that turns requests into 2D game art, maps and browser-playable games. It touches the profile's AI agents and coding-agent interests as an example of packaging multi-step generation into reusable skills, and it is popular and still growing (about 9.8k to 11.8k stars since first seen). Game asset creation is outside the Career-Ops, FinTech and developer tooling areas, so its value is mainly as a reference for skill design. The description alone does not show how deep the custom logic or testing goes.",
+    "stars_at_check": 11784,
+    "verdict": "maybe"
   },
   "0x4m4/hexstrike-ai": {
     "first_seen": "2026-12-20",
@@ -485,15 +485,6 @@
     "stars_at_check": 9691,
     "verdict": "fit"
   },
-  "NVIDIA/OpenShell": {
-    "first_seen": "2026-09-29",
-    "last_checked": "2026-09-29",
-    "latest_release_at_check": "2026-09-28T03:58:00Z",
-    "profile_checked_against": "2026-09-29",
-    "reason": "This repository aligns directly with the profile's interest in AI agents and LLM orchestration by providing a safe, private runtime environment specifically designed for autonomous AI agents.",
-    "stars_at_check": 10369,
-    "verdict": "fit"
-  },
   "NVIDIA/SkillEvaluator": {
     "first_seen": "2026-11-16",
     "last_checked": "2026-11-16",
@@ -782,15 +773,6 @@
     "stars_at_check": 16895,
     "verdict": "not-fit"
   },
-  "VectifyAI/PageIndex": {
-    "first_seen": "2026-09-29",
-    "last_checked": "2026-09-29",
-    "latest_release_at_check": "2026-09-28T14:03:36Z",
-    "profile_checked_against": "2026-09-29",
-    "reason": "This repository fits the profile's interest in advanced LLM infrastructure and structured retrieval/generation frameworks by introducing a vectorless, reasoning-based RAG document index.",
-    "stars_at_check": 37137,
-    "verdict": "fit"
-  },
   "VoltAgent/awesome-design-md": {
     "first_seen": "2026-12-06",
     "last_checked": "2026-12-06",
@@ -1052,15 +1034,6 @@
     "stars_at_check": 92362,
     "verdict": "fit"
   },
-  "averygan/reclip": {
-    "first_seen": "2026-09-29",
-    "last_checked": "2026-09-29",
-    "latest_release_at_check": null,
-    "profile_checked_against": "2026-09-29",
-    "reason": "A self-hosted media downloader utility does not intersect with any of the core focus areas or exclusion filters specified in the profile.",
-    "stars_at_check": 9959,
-    "verdict": "not-fit"
-  },
   "aws/agent-toolkit-for-aws": {
     "first_seen": "2026-10-25",
     "last_checked": "2026-10-25",
@@ -1267,15 +1240,6 @@
     "reason": "Directly targets AI agents and coding agents like Claude Code, which is an explicit priority within the profile's AI Agents & LLM Orchestration focus area. Providing structured capabilities and growth engineering workflows for agent runtimes makes it highly relevant to agentic workflow automation.",
     "stars_at_check": 52507,
     "verdict": "fit"
-  },
-  "cs341-illinois/coursebook": {
-    "first_seen": "2026-09-29",
-    "last_checked": "2026-09-29",
-    "latest_release_at_check": "2019-08-18T03:33:08Z",
-    "profile_checked_against": "2026-09-29",
-    "reason": "An academic systems programming textbook lacks the active tooling, software architecture, or workflow automation capabilities targeted by the profile.",
-    "stars_at_check": 2997,
-    "verdict": "not-fit"
   },
   "cursor/plugins": {
     "first_seen": "2026-08-29",
@@ -2035,11 +1999,11 @@
   },
   "lusor-ai/lusor": {
     "first_seen": "2026-12-28",
-    "last_checked": "2026-12-28",
-    "latest_release_at_check": "2026-12-28T06:57:27Z",
-    "profile_checked_against": "2026-12-28",
-    "reason": "Cloud deployment of real iPhones and Android devices for agents is infrastructure relevant to the profile's autonomous agent and agent runner interests, and could also serve automated mobile testing. RepoRadar's stack has no mobile component, and the description does not say how much of the platform is open source or self-hostable, or whether it depends on a paid hosted service.",
-    "stars_at_check": 2117,
+    "last_checked": "2026-12-29",
+    "latest_release_at_check": "2026-12-29T08:45:52Z",
+    "profile_checked_against": "2026-12-29",
+    "reason": "Infrastructure for deploying real iPhones and Android devices in the cloud for agents, which fits the profile's interest in cloud agent runners and could support automated mobile testing. Traction is rising quickly (about 2.1k to 2.9k stars in roughly a day). It has no direct tie to Career-Ops, FinTech or the Python and GitHub Actions stack, and the metadata does not show how much is open and self-hostable versus a front for a hosted service.",
+    "stars_at_check": 2948,
     "verdict": "maybe"
   },
   "lyogavin/airllm": {
@@ -2303,15 +2267,6 @@
     "stars_at_check": 68470,
     "verdict": "fit"
   },
-  "mvschwarz/openrig": {
-    "first_seen": "2026-09-27",
-    "last_checked": "2026-09-29",
-    "latest_release_at_check": "2026-09-29T13:08:57Z",
-    "profile_checked_against": "2026-09-29",
-    "reason": "This project is a strong fit for the profile's core focus on AI agents and coding agents, as it implements a multi-agent harness to orchestrate systems like Claude Code and Codex together.",
-    "stars_at_check": 2273,
-    "verdict": "fit"
-  },
   "n8n-io/n8n": {
     "first_seen": "2026-12-24",
     "last_checked": "2026-12-24",
@@ -2382,15 +2337,6 @@
     "profile_checked_against": "2026-10-15",
     "reason": "While useful for development environments, this repository is a standard version manager shell script that lacks direct connection to the profile's core focus areas, such as AI orchestration, advanced developer productivity systems, or workflow automation.",
     "stars_at_check": 95501,
-    "verdict": "not-fit"
-  },
-  "oblien/openship": {
-    "first_seen": "2026-09-29",
-    "last_checked": "2026-09-29",
-    "latest_release_at_check": "2026-09-27T03:14:19Z",
-    "profile_checked_against": "2026-09-29",
-    "reason": "This self-hosted deployment platform falls outside the profile's specific focus areas, lacking direct ties to AI orchestration, developer workflow automation utilities, or financial systems.",
-    "stars_at_check": 13722,
     "verdict": "not-fit"
   },
   "open-webui/open-webui": {
@@ -2645,15 +2591,6 @@
     "stars_at_check": 59064,
     "verdict": "not-fit"
   },
-  "rakyll/hey": {
-    "first_seen": "2026-09-29",
-    "last_checked": "2026-09-29",
-    "latest_release_at_check": "2026-01-10T20:49:42Z",
-    "profile_checked_against": "2026-09-29",
-    "reason": "As a lightweight CLI HTTP load generator, it aligns loosely with the developer productivity and high-performance system tooling categories, though it lacks direct AI or automation depth.",
-    "stars_at_check": 20431,
-    "verdict": "maybe"
-  },
   "rancher/rancher": {
     "first_seen": "2026-12-08",
     "last_checked": "2026-12-08",
@@ -2870,15 +2807,6 @@
     "stars_at_check": 31495,
     "verdict": "not-fit"
   },
-  "t8y2/dbx": {
-    "first_seen": "2026-09-29",
-    "last_checked": "2026-09-29",
-    "latest_release_at_check": "2026-09-29T16:29:52Z",
-    "profile_checked_against": "2026-09-29",
-    "reason": "While primarily a database utility, the inclusion of built-in AI and an MCP Server connects well with the developer productivity and modern LLM tooling interests outlined in the profile.",
-    "stars_at_check": 21837,
-    "verdict": "maybe"
-  },
   "tailscale/tailcat": {
     "first_seen": "2026-08-29",
     "last_checked": "2026-11-14",
@@ -2931,6 +2859,15 @@
     "profile_checked_against": "2026-12-26",
     "reason": "Generative UI is adjacent to the profile's LLM orchestration and structured generation interests, and growth from 17,591 to 26,286 stars since 2026-12-05 is notable. The focus is on model-driven front-end rendering, while RepoRadar uses a static HTML/JS interface and the profile gives little weight to frontend-only work. The short description does not show how much backend or API depth it has, so it is worth watching rather than prioritizing.",
     "stars_at_check": 26286,
+    "verdict": "maybe"
+  },
+  "thisnick/agent-wechat": {
+    "first_seen": "2026-12-29",
+    "last_checked": "2026-12-29",
+    "latest_release_at_check": "2026-12-26T23:40:51Z",
+    "profile_checked_against": "2026-12-29",
+    "reason": "An open source WeChat client with desktop, CLI and API surfaces aimed at AI agents such as OpenClaw. It relates to the profile's agent orchestration and CLI tooling interests by giving agents a messaging channel. WeChat is not part of the RepoRadar stack or the Career-Ops and FinTech workflows, and automating a third-party messaging client may carry terms-of-service and account-ban risk. The supplied metadata does not show test or documentation quality.",
+    "stars_at_check": 4553,
     "verdict": "maybe"
   },
   "tile-ai/tilelang": {
@@ -3174,6 +3111,15 @@
     "profile_checked_against": "2026-10-14",
     "reason": "This repository provides a cross-platform Xcode replacement aimed at developer productivity and multi-platform build systems. Although it falls outside the AI agent and FinTech domains, it intersects with developer productivity and high-performance tooling interests by streamlining cross-platform compilation workflows.",
     "stars_at_check": 9788,
+    "verdict": "maybe"
+  },
+  "yushui2022/Moltskin-Browser": {
+    "first_seen": "2026-12-29",
+    "last_checked": "2026-12-29",
+    "latest_release_at_check": "2026-12-27T14:56:32Z",
+    "profile_checked_against": "2026-12-29",
+    "reason": "A patched-Chromium browser with isolated profiles, proxies and a local runtime for agents including Claude and Codex over MCP. It is relevant to the profile's agent tooling focus and goes beyond a thin wrapper, given the browser-level patching. Its central anti-detect fingerprinting purpose invites use for evading platform bot controls, which creates terms-of-service and compliance risk for Career-Ops or FinTech workflows. Running a third-party patched browser binary also warrants a security review, and testing maturity is not evident from the metadata.",
+    "stars_at_check": 1949,
     "verdict": "maybe"
   },
   "zed-industries/gpui": {

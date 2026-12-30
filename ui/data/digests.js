@@ -240,9 +240,9 @@ window.REPORADAR_DIGESTS = {
         "id": "NousResearch/hermes-agent",
         "owner": "NousResearch",
         "name": "hermes-agent",
-        "stars": 270024,
+        "stars": 277789,
         "language": "Python",
-        "pushedAt": "2026-12-08",
+        "pushedAt": "2026-12-28",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -1435,9 +1435,9 @@ window.REPORADAR_DIGESTS = {
         "id": "pbakaus/impeccable",
         "owner": "pbakaus",
         "name": "impeccable",
-        "stars": 73634,
+        "stars": 133384,
         "language": "Unknown",
-        "pushedAt": "2026-10-01",
+        "pushedAt": "2026-12-29",
         "confidence": "medium",
         "verdict": "maybe",
         "verdictLabel": "UNDER REVIEW",
@@ -1524,9 +1524,9 @@ window.REPORADAR_DIGESTS = {
         "id": "pbakaus/impeccable",
         "owner": "pbakaus",
         "name": "impeccable",
-        "stars": 73634,
+        "stars": 133384,
         "language": "Unknown",
-        "pushedAt": "2026-10-01",
+        "pushedAt": "2026-12-29",
         "confidence": "medium",
         "verdict": "maybe",
         "verdictLabel": "UNDER REVIEW",
@@ -2001,9 +2001,9 @@ window.REPORADAR_DIGESTS = {
         "id": "pbakaus/impeccable",
         "owner": "pbakaus",
         "name": "impeccable",
-        "stars": 73634,
+        "stars": 133384,
         "language": "Unknown",
-        "pushedAt": "2026-10-01",
+        "pushedAt": "2026-12-29",
         "confidence": "medium",
         "verdict": "maybe",
         "verdictLabel": "UNDER REVIEW",
@@ -9946,9 +9946,9 @@ window.REPORADAR_DIGESTS = {
         "id": "NousResearch/hermes-agent",
         "owner": "NousResearch",
         "name": "hermes-agent",
-        "stars": 270024,
+        "stars": 277789,
         "language": "Python",
-        "pushedAt": "2026-12-08",
+        "pushedAt": "2026-12-28",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -12182,9 +12182,9 @@ window.REPORADAR_DIGESTS = {
         "id": "0x0funky/agent-sprite-forge",
         "owner": "0x0funky",
         "name": "agent-sprite-forge",
-        "stars": 11784,
+        "stars": 14031,
         "language": "Markdown",
-        "pushedAt": "2026-12-28",
+        "pushedAt": "2026-12-29",
         "confidence": "low",
         "verdict": "not-fit",
         "verdictLabel": "ARCHIVED / PASS",
@@ -12332,9 +12332,9 @@ window.REPORADAR_DIGESTS = {
         "id": "0x0funky/agent-sprite-forge",
         "owner": "0x0funky",
         "name": "agent-sprite-forge",
-        "stars": 11784,
+        "stars": 14031,
         "language": "Markdown",
-        "pushedAt": "2026-12-28",
+        "pushedAt": "2026-12-29",
         "confidence": "medium",
         "verdict": "maybe",
         "verdictLabel": "UNDER REVIEW",
@@ -12734,9 +12734,9 @@ window.REPORADAR_DIGESTS = {
         "id": "0x0funky/agent-sprite-forge",
         "owner": "0x0funky",
         "name": "agent-sprite-forge",
-        "stars": 11784,
+        "stars": 14031,
         "language": "Markdown",
-        "pushedAt": "2026-12-28",
+        "pushedAt": "2026-12-29",
         "confidence": "low",
         "verdict": "not-fit",
         "verdictLabel": "ARCHIVED / PASS",
@@ -12806,9 +12806,9 @@ window.REPORADAR_DIGESTS = {
         "id": "0x0funky/agent-sprite-forge",
         "owner": "0x0funky",
         "name": "agent-sprite-forge",
-        "stars": 11784,
+        "stars": 14031,
         "language": "Markdown",
-        "pushedAt": "2026-12-28",
+        "pushedAt": "2026-12-29",
         "confidence": "medium",
         "verdict": "maybe",
         "verdictLabel": "UNDER REVIEW",
@@ -12906,26 +12906,166 @@ window.REPORADAR_DIGESTS = {
         "useCaseNote": "No suggestion passed quality checks"
       }
     ]
+  },
+  "2026-12-30": {
+    "date": "2026-12-30",
+    "evaluatedCount": 5,
+    "skippedCount": 6,
+    "stats": {
+      "fit": 1,
+      "maybe": 2,
+      "notFit": 2,
+      "total": 5
+    },
+    "summary": {
+      "evaluated": 5,
+      "skipped": 6,
+      "fit": 1,
+      "maybe": 2,
+      "notFit": 2,
+      "total": 5
+    },
+    "repos": [
+      {
+        "id": "NousResearch/hermes-agent",
+        "owner": "NousResearch",
+        "name": "hermes-agent",
+        "stars": 277789,
+        "language": "Python",
+        "pushedAt": "2026-12-28",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "Hermes is named explicitly in the profile's AI agents and LLM orchestration focus. It is a large, actively released autonomous agent project, making it directly relevant for studying agent runners, memory or learning behavior and orchestration patterns that could inform automation around RepoRadar or career-ops workflows.",
+        "classification": "resurfaced",
+        "topics": [],
+        "url": "https://github.com/NousResearch/hermes-agent",
+        "useCases": [
+          {
+            "title": "Schedule an unattended weekly application pipeline audit",
+            "kind": "automate",
+            "effort": "hour",
+            "focus": "Career-Ops & Workflow Automation",
+            "pitch": "A natural-language cron job could review an application tracker file each week and send stale or pending follow-ups to a chat platform. This tests unattended career-ops automation without writing a separate scheduler or delivery layer.",
+            "firstStep": "After installing, run `hermes` and ask it in plain language to schedule a weekly audit of a small sample application tracker."
+          },
+          {
+            "title": "Prototype RepoRadar preparation as an RPC script",
+            "kind": "build",
+            "effort": "weekend",
+            "focus": "RepoRadar",
+            "pitch": "A side experiment could move the multi-step gathering of repository context into one Python script that calls Hermes tools via RPC. Comparing it with the current prepare stage would show whether this pattern saves model context before judging.",
+            "firstStep": "Run `hermes model` to choose a provider, then start `hermes` and ask for an RPC script that gathers one repository's description and README."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "infiniflow/ragflow",
+        "owner": "infiniflow",
+        "name": "ragflow",
+        "stars": 96928,
+        "language": "Python",
+        "pushedAt": "2026-12-07",
+        "confidence": "medium",
+        "verdict": "maybe",
+        "verdictLabel": "UNDER REVIEW",
+        "reason": "A mature, widely adopted RAG and agent context engine, relevant to the profile's AI agents and LLM orchestration focus as context infrastructure with real backend depth. RepoRadar is a lightweight Python pipeline on GitHub Actions calling headless Claude Code, so a heavy retrieval platform has little direct use there. It is worth knowing for architecture ideas or future document-heavy FinTech or career-ops work.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/infiniflow/ragflow",
+        "useCases": [],
+        "useCaseNote": "The README excerpt cuts off before any setup steps and names no usable command, file or API to anchor a concrete first step."
+      },
+      {
+        "id": "pbakaus/impeccable",
+        "owner": "pbakaus",
+        "name": "impeccable",
+        "stars": 133384,
+        "language": "JavaScript",
+        "pushedAt": "2026-12-29",
+        "confidence": "medium",
+        "verdict": "maybe",
+        "verdictLabel": "UNDER REVIEW",
+        "reason": "A design vocabulary with critique and audit commands for coding agents, relevant to the profile's coding-agent and developer workflow interests, and potentially useful for polishing the static RepoRadar UI that uses three.js and GSAP. Its value is mainly frontend design quality rather than orchestration or backend depth, so it is a useful adjunct rather than a core match.",
+        "classification": "profile-changed",
+        "topics": [],
+        "url": "https://github.com/pbakaus/impeccable",
+        "useCases": [
+          {
+            "title": "Gate RepoRadar UI changes with slop detection",
+            "kind": "automate",
+            "effort": "hour",
+            "focus": "RepoRadar",
+            "pitch": "Add the LLM-free detector to RepoRadar's GitHub Actions checks, so design and quality regressions in the static Pages UI surface on pull requests. No API key or agent run is needed.",
+            "firstStep": "Run `npx impeccable detect --json .` from the RepoRadar root and review the findings in the static UI files before adding a CI step."
+          },
+          {
+            "title": "Study edit-time hooks for coding agent checks",
+            "kind": "learn",
+            "effort": "hour",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "The design hook returns deterministic findings to the agent before it declares work done. It is a concrete pattern for adding non-LLM verification loops to Claude Code, Codex or Hermes workflows.",
+            "firstStep": "Run `npx impeccable install` in a scratch project, accept the hook, and inspect what it wires into the agent's manifest."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "0x0funky/agent-sprite-forge",
+        "owner": "0x0funky",
+        "name": "agent-sprite-forge",
+        "stars": 14031,
+        "language": "Markdown",
+        "pushedAt": "2026-12-29",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "These agent skills generate 2D game art and browser games. They touch the profile's coding-agent interest only as an add-on skill pack, and game asset creation falls outside all four focus areas: orchestration architecture, career-ops, FinTech and developer productivity. The description gives no sign of testing or workflow tooling that would carry over to RepoRadar.",
+        "classification": "resurfaced",
+        "topics": [],
+        "url": "https://github.com/0x0funky/agent-sprite-forge",
+        "useCases": [],
+        "useCaseNote": ""
+      },
+      {
+        "id": "shinyobjectz/raea",
+        "owner": "shinyobjectz",
+        "name": "raea",
+        "stars": 8499,
+        "language": "TypeScript",
+        "pushedAt": "2026-12-30",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "A TypeScript engine for AI-directed video, motion graphics, 3D and game rendering on a local GPU. Its use of Three.js overlaps superficially with the RepoRadar UI, but the core purpose is creative media generation, not agent orchestration, career automation, FinTech or developer productivity.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/shinyobjectz/raea",
+        "useCases": [],
+        "useCaseNote": ""
+      }
+    ]
   }
 };
 
 // Non-enumerable metadata helpers for ergonomic access without polluting Object.keys()
 Object.defineProperty(window.REPORADAR_DIGESTS, 'dates', {
-  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"],
+  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29", "2026-12-30"],
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestDate', {
-  value: "2026-12-29",
+  value: "2026-12-30",
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestActiveDate', {
-  value: "2026-12-29",
+  value: "2026-12-30",
   enumerable: false,
   configurable: true,
   writable: true

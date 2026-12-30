@@ -1,12 +1,12 @@
 {
   "0x0funky/agent-sprite-forge": {
     "first_seen": "2026-12-25",
-    "last_checked": "2026-12-29",
-    "latest_release_at_check": "2026-12-28T13:38:08Z",
-    "profile_checked_against": "2026-12-29",
-    "reason": "A set of agent skills that turns requests into 2D game art, maps and browser-playable games. It touches the profile's AI agents and coding-agent interests as an example of packaging multi-step generation into reusable skills, and it is popular and still growing (about 9.8k to 11.8k stars since first seen). Game asset creation is outside the Career-Ops, FinTech and developer tooling areas, so its value is mainly as a reference for skill design. The description alone does not show how deep the custom logic or testing goes.",
-    "stars_at_check": 11784,
-    "verdict": "maybe"
+    "last_checked": "2026-12-30",
+    "latest_release_at_check": "2026-12-29T21:19:55Z",
+    "profile_checked_against": "2026-12-30",
+    "reason": "These agent skills generate 2D game art and browser games. They touch the profile's coding-agent interest only as an add-on skill pack, and game asset creation falls outside all four focus areas: orchestration architecture, career-ops, FinTech and developer productivity. The description gives no sign of testing or workflow tooling that would carry over to RepoRadar.",
+    "stars_at_check": 14031,
+    "verdict": "not-fit"
   },
   "0x4m4/hexstrike-ai": {
     "first_seen": "2026-12-20",
@@ -568,11 +568,11 @@
   },
   "NousResearch/hermes-agent": {
     "first_seen": "2026-12-10",
-    "last_checked": "2026-12-10",
-    "latest_release_at_check": "2026-12-08T12:23:18Z",
-    "profile_checked_against": "2026-12-10",
-    "reason": "This repository directly intersects with the profile's top focus area of AI Agents & LLM Orchestration. As an autonomous, self-improving agent framework directly cited in the profile's focus areas, it provides relevant implementation patterns for agent runners and local deployment.",
-    "stars_at_check": 270024,
+    "last_checked": "2026-12-30",
+    "latest_release_at_check": "2026-12-28T02:40:07Z",
+    "profile_checked_against": "2026-12-30",
+    "reason": "Hermes is named explicitly in the profile's AI agents and LLM orchestration focus. It is a large, actively released autonomous agent project, making it directly relevant for studying agent runners, memory or learning behavior and orchestration patterns that could inform automation around RepoRadar or career-ops workflows.",
+    "stars_at_check": 277789,
     "verdict": "fit"
   },
   "Nutlope/hallmark": {
@@ -1826,6 +1826,15 @@
     "stars_at_check": 122484,
     "verdict": "not-fit"
   },
+  "infiniflow/ragflow": {
+    "first_seen": "2026-12-30",
+    "last_checked": "2026-12-30",
+    "latest_release_at_check": "2026-12-07T11:54:31Z",
+    "profile_checked_against": "2026-12-30",
+    "reason": "A mature, widely adopted RAG and agent context engine, relevant to the profile's AI agents and LLM orchestration focus as context infrastructure with real backend depth. RepoRadar is a lightweight Python pipeline on GitHub Actions calling headless Claude Code, so a heavy retrieval platform has little direct use there. It is worth knowing for architecture ideas or future document-heavy FinTech or career-ops work.",
+    "stars_at_check": 96928,
+    "verdict": "maybe"
+  },
   "jackwener/OpenCLI": {
     "first_seen": "2026-12-08",
     "last_checked": "2026-12-08",
@@ -2467,11 +2476,11 @@
   },
   "pbakaus/impeccable": {
     "first_seen": "2026-09-25",
-    "last_checked": "2026-10-01",
-    "latest_release_at_check": "2026-10-01T20:34:21Z",
-    "profile_checked_against": "2026-10-01",
-    "reason": "Focused on improving AI agent outputs for design systems, this project connects loosely to coding agent guidance and developer workflow enhancement, though it leans more toward design guidelines than core LLM orchestration or backend tooling.",
-    "stars_at_check": 73634,
+    "last_checked": "2026-12-30",
+    "latest_release_at_check": "2026-12-29T14:05:36Z",
+    "profile_checked_against": "2026-12-30",
+    "reason": "A design vocabulary with critique and audit commands for coding agents, relevant to the profile's coding-agent and developer workflow interests, and potentially useful for polishing the static RepoRadar UI that uses three.js and GSAP. Its value is mainly frontend design quality rather than orchestration or backend depth, so it is a useful adjunct rather than a core match.",
+    "stars_at_check": 133384,
     "verdict": "maybe"
   },
   "php/php-src": {
@@ -2716,6 +2725,15 @@
     "reason": "Sherlock is a widely used Python CLI tool for searching usernames across social media networks. While it demonstrates clean Python CLI engineering and can assist in OSINT or candidate talent discovery within the career-ops domain, it operates primarily as a cybersecurity reconnaissance utility rather than a dedicated career workflow automation or LLM orchestration system.",
     "stars_at_check": 101289,
     "verdict": "maybe"
+  },
+  "shinyobjectz/raea": {
+    "first_seen": "2026-12-30",
+    "last_checked": "2026-12-30",
+    "latest_release_at_check": "2026-12-30T04:04:24Z",
+    "profile_checked_against": "2026-12-30",
+    "reason": "A TypeScript engine for AI-directed video, motion graphics, 3D and game rendering on a local GPU. Its use of Three.js overlaps superficially with the RepoRadar UI, but the core purpose is creative media generation, not agent orchestration, career automation, FinTech or developer productivity.",
+    "stars_at_check": 8499,
+    "verdict": "not-fit"
   },
   "shiyu-coder/Kronos": {
     "first_seen": "2026-10-20",

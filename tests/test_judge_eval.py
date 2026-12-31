@@ -15,6 +15,9 @@ sys.path.insert(0, str(EVAL))
 
 import run_eval
 
+import claude_cli
+import judge
+
 
 def rows(repo, expected, *verdicts):
     return [{"repo": repo, "expected": expected, "run": i, "verdict": v} for i, v in enumerate(verdicts, 1)]
@@ -111,3 +114,23 @@ def test_answer_keys_are_valid_and_do_not_overlap():
     assert Counter(i["verdict"] for i in keys["dev"]) == {"fit": 8, "maybe": 5, "not-fit": 13}
     if "heldout" in keys:
         assert not {i["repo"] for i in keys["dev"]} & {i["repo"] for i in keys["heldout"]}
+
+
+def test_shipped_judge_is_the_one_that_was_evaluated():
+    """Fails when the prompt, answer format, README budget or model changes without a new eval."""
+    accepted = json.loads((EVAL / "accepted.json").read_text())
+    model = str(claude_cli.load_config()["model"])
+    assert (
+        run_eval.fingerprint(judge, model) == accepted["fingerprint"]
+    ), "The judge changed. Run evals/judge/run_eval.py `run`, `compare` with the accepted result, then `accept`."
+
+
+def test_accepted_scores_match_the_recorded_verdicts_and_current_labels():
+    accepted = json.loads((EVAL / "accepted.json").read_text())
+    rows = json.loads((EVAL / "results" / accepted["result"]).read_text())["rows"]
+    labels = {i["repo"]: i["verdict"] for i in run_eval.load_key(EVAL / "dev.yaml")}
+    assert {r["repo"] for r in rows} == set(labels)
+    summary = run_eval.summarize([{**r, "expected": labels[r["repo"]]} for r in rows])
+    for field in ("accuracy", "stable_repos", "opposite_errors", "failed"):
+        assert summary[field] == accepted[field], field
+    assert summary["opposite_errors"] == 0 and summary["failed"] == 0

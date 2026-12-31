@@ -3,6 +3,7 @@
     python evals/judge/run_eval.py fetch                     # cache inputs once
     python evals/judge/run_eval.py run --name baseline       # judge every repo 5 times
     python evals/judge/run_eval.py compare A.json B.json     # paired comparison
+    python evals/judge/run_eval.py accept A.json             # hold CI to this dev result
 
 ``run`` executes the real judge code from ``--src`` with GitHub replaced by the
 cache, so every version sees identical inputs. Point ``--src`` at another
@@ -233,6 +234,40 @@ def cmd_run(args) -> None:
     print(render(result))
 
 
+def fingerprint(judge, model: str) -> str:
+    """Hash of what the judge asks Claude, so refactors and profile edits do not change it."""
+    entry = {
+        "repo": "owner/name",
+        "stars": 1,
+        "description": "D",
+        "latest_release": None,
+        "reason": "new",
+        "prior": None,
+    }
+    asked = [
+        judge.build_prompt(entry, "README", "PROFILE"),
+        judge._response_schema(["FOCUS"]),
+        judge._README_CHARS,
+        model,
+    ]
+    return _sha(json.dumps(asked))
+
+
+def cmd_accept(args) -> None:
+    """Record a development-set result as the one the shipped judge is held to."""
+    result = json.loads(args.result.read_text())
+    judge, claude_cli = load_judge(ROOT / "src")
+    if result["meta"]["set"] != "dev" or result["meta"]["sha256"]["judge"] != _sha(Path(judge.__file__).read_text()):
+        sys.exit("not a dev result of the current src/judge.py; run the eval again")
+    accepted = {
+        "result": args.result.name,
+        "fingerprint": fingerprint(judge, str(claude_cli.load_config()["model"])),
+        **{k: result["summary"][k] for k in ("accuracy", "stable_repos", "opposite_errors", "failed")},
+    }
+    (HERE / "accepted.json").write_text(json.dumps(accepted, indent=1) + "\n")
+    print(json.dumps(accepted, indent=1))
+
+
 def _sha(text: str) -> str:
     return hashlib.sha256(text.encode()).hexdigest()[:16]
 
@@ -363,7 +398,7 @@ def cmd_compare(args) -> None:
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
-    fetch, run, comp = (sub.add_parser(n) for n in ("fetch", "run", "compare"))
+    fetch, run, comp, accept = (sub.add_parser(n) for n in ("fetch", "run", "compare", "accept"))
     for p in (fetch, run):
         p.add_argument("--key", type=Path, default=HERE / "dev.yaml")
         p.add_argument("--cache", type=Path, default=HERE / "cache")
@@ -379,8 +414,9 @@ def main() -> None:
     run.add_argument("--out", type=Path, default=HERE / "results")
     comp.add_argument("a", type=Path)
     comp.add_argument("b", type=Path)
+    accept.add_argument("result", type=Path)
     args = ap.parse_args()
-    {"fetch": cmd_fetch, "run": cmd_run, "compare": cmd_compare}[args.cmd](args)
+    {"fetch": cmd_fetch, "run": cmd_run, "compare": cmd_compare, "accept": cmd_accept}[args.cmd](args)
 
 
 if __name__ == "__main__":

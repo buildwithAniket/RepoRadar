@@ -28,3 +28,23 @@ Baseline and both finalists each judge the 14 held-out repos 10 times. One repo 
 2. It must not add fit/not-fit swaps.
 3. If both qualify, the higher accuracy wins. Within 7.1 points of each other, the one with more stable repos wins; if still tied, the one with the smaller drop from development to held-out accuracy.
 4. If neither qualifies, the baseline stays. No candidate is edited after this point on the basis of held-out results.
+
+## Held-out result: the baseline stays
+
+14 repos × 10 runs each.
+
+| | Baseline | H1 round 3 | H3 round 2 |
+|---|---|---|---|
+| Development accuracy | 79.2%, 80.0% | 98.5% | 92.3%, 94.6% |
+| **Held-out accuracy** | **69.3%** | **71.4%** | **74.3%** |
+| Difference from baseline (95% interval) | | +2.1 (0.0 to +6.4) | +5.0 (-16.4 to +25.0) |
+| Accuracy on fit / maybe / not-fit | 100 / 40 / 67.5 | 100 / 40 / 75 | 98 / 50 / 75 |
+| Same verdict every run | 13 of 14 | 13 of 14 | 11 of 14 |
+| Fit/not-fit swaps | 0 of 140 | 2 of 140 | 0 of 140 |
+| Output tokens | 51,203 | 53,578 | 57,964 |
+
+Neither finalist gained more than 7.1 points or 2 stable repos, so neither qualifies. H1 also added fit/not-fit swaps (`bitcoin`), and H3 lost 2 stable repos.
+
+H1's gain was mostly fitted to the development repos: it fixed all six development misses but none of the four held-out repos the baseline always gets wrong. H3 fixed one of those four (`Kronos`) every time and two sometimes, but turned `llm-course` from always right to always wrong.
+
+The held-out set has now been used. Results on it can no longer count as unseen for ideas inspired by this table; a new round needs new held-out repos.

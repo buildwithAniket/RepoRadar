@@ -1,0 +1,43 @@
+# Judge answer key, held-out set. Labels confirmed by the profile owner on 2026-12-31.
+- repo: MadsLorentzen/ai-job-search
+  verdict: fit
+  why: Evaluates jobs, tailors CVs and preps interviews using Claude Code
+- repo: ghostfolio/ghostfolio
+  verdict: fit
+  why: Wealth management and portfolio tracking
+- repo: moov-io/watchman
+  verdict: fit
+  why: Sanctions screening, so compliance tooling
+- repo: astral-sh/uv
+  verdict: fit
+  why: Fast command-line Python package manager
+- repo: pytest-dev/pytest-xdist
+  verdict: fit
+  why: Adds test execution modes to pytest; automated testing
+- repo: bregman-arie/devops-exercises
+  verdict: maybe
+  why: Interview prep, but a static question list
+- repo: beancount/beancount
+  verdict: maybe
+  why: Bookkeeping from text files, not wealth management
+- repo: shiyu-coder/Kronos
+  verdict: maybe
+  why: Financial market model, but a research model, not a wealth tool
+- repo: infiniflow/ragflow
+  verdict: maybe
+  why: Has agent features, but is mainly a document-retrieval engine
+- repo: mlabonne/llm-course
+  verdict: maybe
+  why: LLM engineering, but a course, not a tool
+- repo: homeassistant-ai/ha-mcp
+  verdict: not-fit
+  why: Smart-home control; the AI connection is packaging
+- repo: bitcoin/bitcoin
+  verdict: not-fit
+  why: Runs the Bitcoin network; not a wealth or payments tool
+- repo: immich-app/immich
+  verdict: not-fit
+  why: Photo and video library
+- repo: PathOfBuildingCommunity/PathOfBuilding-PoE2
+  verdict: not-fit
+  why: Game build planner

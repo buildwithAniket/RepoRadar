@@ -1,0 +1,8 @@
+{
+ "result": "baseline-dev.json",
+ "fingerprint": "2040cb35954ade3b",
+ "accuracy": 0.7923,
+ "stable_repos": 23,
+ "opposite_errors": 0,
+ "failed": 0
+}

@@ -17,8 +17,18 @@ python evals/judge/run_eval.py compare results/baseline-dev.json results/candida
 
 40 repositories, labelled on 2026-12-31: `dev.yaml` has 26 and the held-out set has 14. The first 20 are all in `dev.yaml` because earlier versions of the judge were tuned or tested on them. The other 20 were split at random within each label (seed 20261231).
 
-The held-out set is only for the final comparison. Never use its results to design a change. While experiments run it stays out of the repository; its SHA-256 is fixed here in advance:
+The held-out set is only for final comparisons; never use its results to design a change. It was kept out of the repository until the experiments in [EXPERIMENTS.md](EXPERIMENTS.md) finished, and `heldout.yaml` still matches the SHA-256 committed here beforehand:
 
 ```
 0df541c02cdb59a8f8a34bac4a57ead7202717294b14c79f43defed16c238729
+```
+
+Its results are now known, so the next round of experiments needs new held-out repos.
+
+## CI
+
+CI never calls Claude. `tests/test_judge_eval.py` fails when the prompt, answer format, README budget or model no longer matches `accepted.json`, which means the judge changed without a new eval. To accept a change, run the eval, compare it with the accepted result, then:
+
+```bash
+python evals/judge/run_eval.py accept evals/judge/results/<name>-dev.json
 ```

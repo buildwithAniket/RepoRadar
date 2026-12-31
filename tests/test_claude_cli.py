@@ -9,6 +9,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 import pytest
+import yaml
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 for p in (REPO_ROOT, REPO_ROOT / "src"):
@@ -18,7 +19,7 @@ for p in (REPO_ROOT, REPO_ROOT / "src"):
 import claude_cli  # noqa: E402
 import judge  # noqa: E402
 
-VERDICT = {"repo": "a/b", "verdict": "fit", "judgment": "ok"}
+ANSWER = {"purpose": "p", "focus": "Agents", "verdict": "fit", "judgment": "ok"}
 
 
 def done(output=None, *, code=0, is_error=False, result="", stdout=None, stderr=""):
@@ -78,28 +79,74 @@ def test_missing_cli_raises_without_retry():
     assert isinstance(err, RuntimeError) and "npm install" in str(err) and run.call_count == 1
 
 
-def _judge(tmp_path, monkeypatch, *outcomes):
+def _judge(tmp_path, monkeypatch, answers):
+    """Run the judge on the repos in *answers*, a ``{repo: CompletedProcess}`` map."""
     monkeypatch.setattr(judge, "load_env_file", lambda: None)
+    monkeypatch.setattr(judge, "get_readme_excerpt", lambda repo, max_chars: f"README of {repo}")
+    profile = tmp_path / "profile.md"
+    profile.write_text("1. **Agents:** agent runners")
     needs = tmp_path / "needs.json"
-    needs.write_text(json.dumps({"repos": [{"repo": "a/b", "prior": {"verdict": "not-fit", "reason": "OLD"}}]}))
+    prior = {"verdict": "not-fit", "reason": "OLD", "stars_at_check": 7}
+    needs.write_text(json.dumps({"repos": [{"repo": r, "prior": prior} for r in answers]}))
     out = tmp_path / "verdicts.json"
-    with patch.object(claude_cli.subprocess, "run", side_effect=list(outcomes)) as run:
+    prompts = []
+
+    def run(cmd, *, input, **kwargs):
+        prompts.append(input)
+        return next(answer for repo, answer in answers.items() if f'"{repo}"' in input)
+
+    error = None
+    with patch.object(claude_cli.subprocess, "run", side_effect=run):
         try:
-            judge.judge_repositories(
-                needs_evaluation_path=str(needs), profile_path=str(tmp_path / "none.md"), output_path=str(out)
-            )
-        except RuntimeError:
-            pass
-    return out, run
+            judge.judge_repositories(needs_evaluation_path=str(needs), profile_path=str(profile), output_path=str(out))
+        except RuntimeError as e:
+            error = e
+    return out, prompts, error
 
 
-def test_judge_writes_verdicts_and_hides_prior_judgment(tmp_path, monkeypatch):
-    out, run = _judge(tmp_path, monkeypatch, done({"verdicts": [VERDICT]}))
-    assert json.loads(out.read_text()) == [VERDICT]
-    assert "OLD" not in run.call_args.kwargs["input"]
+def test_judge_asks_about_one_repo_per_call_and_keeps_order(tmp_path, monkeypatch):
+    answers = {r: done({**ANSWER, "judgment": f"about {r}"}) for r in ("a/one", "a/two", "a/three")}
+    out, prompts, error = _judge(tmp_path, monkeypatch, answers)
+    assert error is None and len(prompts) == 3
+    assert all(sum(f'"{r}"' in p for r in answers) == 1 for p in prompts)
+    assert all(sum(f"README of {r}" in p for r in answers) == 1 for p in prompts)
+    assert json.loads(out.read_text()) == [
+        {"repo": r, "verdict": "fit", "judgment": f"about {r}"} for r in ("a/one", "a/two", "a/three")
+    ]
 
 
-@pytest.mark.parametrize("bad", [[], [VERDICT, VERDICT], [{**VERDICT, "repo": "other/repo"}], [{}], "x"])
-def test_judge_never_writes_incomplete_verdicts(tmp_path, monkeypatch, bad):
-    out, run = _judge(tmp_path, monkeypatch, done({"verdicts": bad}), done({"verdicts": bad}))
-    assert run.call_count == 2 and not out.exists()
+def test_judge_hides_prior_judgment(tmp_path, monkeypatch):
+    _, prompts, _ = _judge(tmp_path, monkeypatch, {"a/b": done(ANSWER)})
+    assert "OLD" not in prompts[0] and '"stars_at_check": 7' in prompts[0]
+
+
+def test_judge_leaves_out_a_repo_whose_call_fails(tmp_path, monkeypatch):
+    answers = {"a/bad": done(is_error=True, result="overloaded"), "a/good": done(ANSWER)}
+    out, prompts, error = _judge(tmp_path, monkeypatch, answers)
+    assert error is None and len(prompts) == 3  # the bad repo is retried once
+    assert [v["repo"] for v in json.loads(out.read_text())] == ["a/good"]
+
+
+@pytest.mark.parametrize(
+    "bad",
+    [
+        {},
+        {**ANSWER, "verdict": "great"},
+        {**ANSWER, "judgment": " "},
+        {**ANSWER, "judgment": 1},
+        {**ANSWER, "focus": "none"},
+    ],
+)
+def test_judge_fails_and_writes_nothing_when_no_repo_is_judged(tmp_path, monkeypatch, bad):
+    out, prompts, error = _judge(tmp_path, monkeypatch, {"a/b": done(bad)})
+    assert isinstance(error, RuntimeError) and len(prompts) == 2 and not out.exists()
+
+
+def test_judge_schema_offers_only_profile_labels_as_focus():
+    assert judge._response_schema(["Agents", "Agents"])["properties"]["focus"]["enum"] == ["Agents", "none"]
+
+
+def test_answer_key_is_well_formed():
+    key = yaml.safe_load((REPO_ROOT / "tests" / "judge_answer_key.yaml").read_text())
+    assert {item["verdict"] for item in key} == {"fit", "maybe", "not-fit"}
+    assert len({item["repo"] for item in key}) == len(key)

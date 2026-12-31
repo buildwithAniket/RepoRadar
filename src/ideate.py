@@ -204,7 +204,12 @@ def ideate_repositories(
     _write(output_path, results)
     for i, (entry, verdict) in enumerate(eligible):
         repo = entry["repo"]
-        readme = readme_fetcher(repo)
+        try:
+            readme = readme_fetcher(repo)
+        except RuntimeError as e:
+            log.warning("%s", e)
+            results[i]["skipped_reason"] = "README download failed"
+            continue
         if not readme:
             results[i]["skipped_reason"] = "README not found"
             continue

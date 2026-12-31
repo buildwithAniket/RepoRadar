@@ -1,11 +1,11 @@
 {
- "result": "shipped-dev.json",
- "fingerprint": "9fc5042b0251cf3e",
+ "result": "focus-dev.json",
+ "fingerprint": "8c51f888f37a968b",
  "resolved_models": [
   "claude-sonnet-5-6"
  ],
- "accuracy": 0.8,
- "stable_repos": 23,
+ "accuracy": 0.7769,
+ "stable_repos": 25,
  "opposite_errors": 0,
  "failed": 0
 }

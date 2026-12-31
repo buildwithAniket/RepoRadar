@@ -45,7 +45,7 @@ Each surviving candidate is evaluated **in its own request**, so repositories ca
 - **Order of reasoning:** Claude states what the repository does for its users, ignoring packaging such as "agent skill"; picks the profile focus area that serves, if any; then gives a verdict of `fit`, `maybe` or `not-fit`. Every `maybe` must name a specific doubt.
 - The answer format is enforced with a JSON Schema, and a `fit` or `maybe` that names no focus area is rejected. Up to four requests run at a time.
 - Runs headless Claude Code (`claude -p`, [`src/claude_cli.py`](src/claude_cli.py)) on a Claude subscription, with all tools disabled because repository text is untrusted. Model, attempts and timeout live in [`config.yaml`](config.yaml) (`claude`).
-- **Never fabricates a verdict:** a repository whose request fails twice is named in the report as not judged, and is judged the next time it trends. If none can be judged, the run fails with a `RuntimeError`.
+- **Never fabricates a verdict:** a repository whose README download or request fails twice, or that is not reached within 12 minutes, is named in the report as not judged, and is judged the next time it trends. If none can be judged, the run fails with a `RuntimeError`.
 
 ### Stage 3 — Use-case suggestions
 `ideate` asks Claude for up to two concrete use cases for each `fit` or `maybe` repository, one call per repository ([`src/ideate.py`](src/ideate.py)). Code then checks every suggestion: its evidence must be an exact README quote, its first step must name a command, file or API from the README, and its focus must be one of the profile's labels. Anything that fails is dropped. This step is best-effort, so a failure never blocks the digest.

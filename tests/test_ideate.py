@@ -225,6 +225,16 @@ def test_readme_missing(files):
     assert c.call_count == 0
 
 
+def test_readme_download_failure_skips_only_that_repo(files):
+    def fetch(repo):
+        if repo == "a/fit":
+            raise RuntimeError("down")
+        return README
+
+    out, c = run(files, fetcher=fetch, llm={"return_value": {"use_cases": [], "skipped_reason": "meh"}})
+    assert [r["skipped_reason"] for r in out] == ["README download failed", "meh"]
+
+
 def test_llm_failure(files):
     out, _ = run(files, llm={"side_effect": RuntimeError("down")})
     assert out[0]["skipped_reason"] == "LLM call failed" and out[0]["use_cases"] == []

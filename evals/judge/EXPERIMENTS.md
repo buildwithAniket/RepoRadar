@@ -60,4 +60,19 @@ A separate agent recomputed every summary from the raw rows, checked the git tim
 
 After the review, `src/judge.py` gained one change: README text can no longer open or close its own prompt block. None of the 40 cached READMEs contains those markers, so their prompts are unchanged. The shipped judge was evaluated again (`results/shipped-dev.md`): 80.0%, 23 of 26 stable.
 
+## Two caveats on the method
+
+- **The session that designed the experiments was not blind to the held-out set.** It had proposed those repos and labels, so it had seen them before writing the hypotheses and the agents' briefs. The hypotheses cite only development misses, and the reviewer found no held-out names in the agents' transcripts. A stricter setup would hide the set from the designer too.
+- **H3 went beyond the allowed changes.** Only the prompt, rubric and input preparation were meant to change; H3 also changed the answer format and derived the verdict in code. It did not win, so none of that shipped.
+
+## Fixes after the experiments
+
+These fix faults, not accuracy, and no held-out result was used to design them:
+
+- A README download that fails (after one retry) leaves the repo unjudged. It used to be judged as having no README.
+- Judging stops after 12 minutes and saves the verdicts it has, inside the 15-minute CI limit.
+- The judge's focus choices are only the profile's focus areas. `RepoRadar`, a project, is no longer one of them.
+
+Only the last changes what the judge is asked. Two development runs of 26 repos × 5 gave 78.5% (`results/focus-r1-dev.json`, same code before a docstring edit) and 77.7% (`results/focus-dev.md`, accepted), both 25 of 26 stable with no fit/not-fit swaps. That is 1.5 and 2.3 points below the 80.0% before it; both 95% intervals reach zero. The held-out set was not run again.
+
 The finalists' code is in `experiments/h1-finalist.patch` and `experiments/h3-finalist.patch`.

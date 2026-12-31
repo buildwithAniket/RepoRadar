@@ -129,7 +129,7 @@ def cmd_fetch(args) -> None:
 def offline_get(inputs: dict[str, dict], blocked: list[str]):
     """A ``requests.get`` that serves cached READMEs and refuses everything else.
 
-    Refused URLs also go in *blocked*, because github_api turns errors into an empty README.
+    Refused URLs also go in *blocked*, because the judge turns errors into a failed repo.
     """
 
     def get(url: str, **kwargs):

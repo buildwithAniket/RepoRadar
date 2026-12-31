@@ -11,6 +11,8 @@ step fails when no repo could be judged.
 from __future__ import annotations
 
 import json
+import re
+import time
 from collections.abc import Callable
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -38,14 +40,23 @@ class Verdict(TypedDict):
 _VERDICTS = ("fit", "maybe", "not-fit")
 _MAX_PARALLEL_CALLS = 4
 _README_CHARS = 4000
+# Must end well before the Judge step's timeout in daily-radar.yml: verdicts are
+# written once, at the end, so a killed step would lose them all.
+_TIME_BUDGET_SECONDS = 12 * 60
 _NO_FOCUS = "none"
 
 
-def _response_schema(profile_labels: list[str]) -> dict:
+def _focus_areas(profile_text: str) -> list[str]:
+    """Labels under the profile's "Focus Areas" heading, or every label without one."""
+    section = re.search(r"^#+ .*focus areas.*\n((?:(?!#).*\n?)*)", profile_text, re.IGNORECASE | re.MULTILINE)
+    return extract_profile_labels(section[1] if section else profile_text)
+
+
+def _response_schema(focus_areas: list[str]) -> dict:
     """JSON Schema for one answer, in the order the model should reason."""
     focus: dict = {"type": "string"}
-    if profile_labels:
-        focus["enum"] = [*dict.fromkeys(profile_labels), _NO_FOCUS]
+    if focus_areas:
+        focus["enum"] = [*dict.fromkeys(focus_areas), _NO_FOCUS]
     return {
         "type": "object",
         "properties": {
@@ -104,14 +115,20 @@ Answer in this order:
 In the judgment, refer to "the profile" and its focus areas. Never use a person's name, pronouns, or possessives like "his" or "the user's"."""
 
 
-def judge_repository(entry: dict, profile_text: str, readme_fetcher: Callable[[str, int], str]) -> Verdict:
-    """Judge one repo. Raises ``RuntimeError`` when every Claude attempt fails."""
+def judge_repository(
+    entry: dict,
+    profile_text: str,
+    readme_fetcher: Callable[[str, int], str],
+    deadline: float | None = None,
+) -> Verdict:
+    """Judge one repo. Raises ``RuntimeError`` when its README or every Claude attempt fails."""
     repo = entry["repo"]
     output = call_claude(
         build_prompt(entry, readme_fetcher(repo, _README_CHARS), profile_text),
-        _response_schema(extract_profile_labels(profile_text)),
+        _response_schema(_focus_areas(profile_text)),
         label=f"Judging {repo}",
         check=_check_verdict,
+        deadline=deadline,
     )
     return {"repo": repo, "verdict": output["verdict"], "judgment": output["judgment"].strip()}
 
@@ -130,8 +147,9 @@ def judge_repositories(
     """Run LLM judgment on the repos from *needs_evaluation_path*.
 
     Each repo gets its own Claude call, so repos cannot influence each other's
-    verdicts. A repo whose call fails is left out; ``finalize`` names it in the
-    report and keeps it out of state, so it is judged the next time it trends.
+    verdicts. A repo whose README download or call fails, or that is not reached
+    within the time budget, is left out; ``finalize`` names it in the report
+    and keeps it out of state, so it is judged the next time it trends.
     Raises ``RuntimeError`` when no repo could be judged.
     """
     from logger import log
@@ -151,9 +169,14 @@ def judge_repositories(
 
     profile_text = Path(profile_path).read_text() if Path(profile_path).exists() else ""
 
+    deadline = time.monotonic() + _TIME_BUDGET_SECONDS
+
     def judge_one(entry: dict) -> Verdict | None:
+        if time.monotonic() >= deadline:
+            log.error("No verdict for %s: out of time", entry["repo"])
+            return None
         try:
-            return judge_repository(entry, profile_text, get_readme_excerpt)
+            return judge_repository(entry, profile_text, get_readme_excerpt, deadline)
         except RuntimeError as e:
             log.error("No verdict for %s: %s", entry["repo"], e)
             return None

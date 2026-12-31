@@ -254,7 +254,7 @@ def test_render_report_repo_lines_byte_identical():
 def test_report_names_unjudged_repos_without_affecting_the_parsed_edition(tmp_path):
     item = {"repo": "a/b", "stars": 1, "reason": "new", "verdict": "fit", "judgment": "j"}
     report = render_report("2026-01-01", [item], 0, ["c/d", "e/f"])
-    assert "Not judged because the Claude call failed: c/d, e/f." in report
+    assert "Not judged (README download or Claude call failed, or time ran out): c/d, e/f." in report
     path = tmp_path / "2026-01-01.md"
     path.write_text(report)
     digest = parse_report_file(path, {})

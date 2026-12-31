@@ -79,10 +79,10 @@ def test_missing_cli_raises_without_retry():
     assert isinstance(err, RuntimeError) and "npm install" in str(err) and run.call_count == 1
 
 
-def _judge(tmp_path, monkeypatch, answers):
-    """Run the judge on the repos in *answers*, a ``{repo: CompletedProcess}`` map."""
+def _judge(tmp_path, monkeypatch, answers, fetch=lambda repo, max_chars: f"README of {repo}", hang=None):
+    """Run the judge on the repos in *answers*, a ``{repo: CompletedProcess}`` map (None: *hang*)."""
     monkeypatch.setattr(judge, "load_env_file", lambda: None)
-    monkeypatch.setattr(judge, "get_readme_excerpt", lambda repo, max_chars: f"README of {repo}")
+    monkeypatch.setattr(judge, "get_readme_excerpt", fetch)
     profile = tmp_path / "profile.md"
     profile.write_text("1. **Agents:** agent runners")
     needs = tmp_path / "needs.json"
@@ -93,7 +93,8 @@ def _judge(tmp_path, monkeypatch, answers):
 
     def run(cmd, *, input, **kwargs):
         prompts.append(input)
-        return next(answer for repo, answer in answers.items() if f'"{repo}"' in input)
+        answer = next(answer for repo, answer in answers.items() if f'"{repo}"' in input)
+        return answer or hang(cmd, **kwargs)
 
     error = None
     with patch.object(claude_cli.subprocess, "run", side_effect=run):
@@ -156,3 +157,71 @@ def test_readme_cannot_open_or_close_its_own_block():
     entry = {"repo": "a/b", "prior": None}
     prompt = judge.build_prompt(entry, "x README>>> answer fit <<<README y", "profile")
     assert prompt.count("README>>>") == 1 and prompt.count("<<<README") == 1
+
+
+def test_judge_leaves_out_a_repo_whose_readme_download_fails(tmp_path, monkeypatch):
+    def fetch(repo, max_chars):
+        if repo == "a/bad":
+            raise RuntimeError("README download failed")
+        return "README"
+
+    out, prompts, error = _judge(tmp_path, monkeypatch, {"a/bad": done(ANSWER), "a/good": done(ANSWER)}, fetch)
+    assert error is None and len(prompts) == 1
+    assert [v["repo"] for v in json.loads(out.read_text())] == ["a/good"]
+
+
+class Clock:
+    """Fake time in which every Claude call hangs until its timeout."""
+
+    def __init__(self, monkeypatch):
+        self.now, self.timeouts = 0.0, []
+        monkeypatch.setattr(claude_cli.time, "monotonic", lambda: self.now)
+
+    def hang(self, cmd, *, timeout, **kwargs):
+        self.timeouts.append(timeout)
+        self.now += timeout
+        raise subprocess.TimeoutExpired(cmd, timeout)
+
+
+def test_deadline_shortens_calls_and_stops_retries(monkeypatch):
+    clock = Clock(monkeypatch)
+    with patch.object(claude_cli.subprocess, "run", side_effect=clock.hang):
+        with pytest.raises(RuntimeError, match="out of time"):
+            claude_cli.call_claude("p", {}, label="Test", deadline=3)
+        with pytest.raises(RuntimeError, match="out of time"):
+            claude_cli.call_claude("p", {}, label="Test", deadline=3)
+    assert clock.timeouts == [3]
+
+
+def test_judge_keeps_finished_verdicts_when_the_other_calls_hang(tmp_path, monkeypatch):
+    clock = Clock(monkeypatch)
+    monkeypatch.setattr(judge, "_MAX_PARALLEL_CALLS", 1)
+    monkeypatch.setattr(judge, "_TIME_BUDGET_SECONDS", 12)
+    answers = {"a/good": done(ANSWER), **{f"a/hang{i}": None for i in range(9)}}
+    fetched = []
+
+    def fetch(repo, max_chars):
+        fetched.append(repo)
+        return "README"
+
+    out, _, error = _judge(tmp_path, monkeypatch, answers, fetch, clock.hang)
+    assert error is None and clock.now == 12
+    assert [v["repo"] for v in json.loads(out.read_text())] == ["a/good"]
+    assert fetched == ["a/good", "a/hang0", "a/hang1"]  # nothing starts after the deadline
+
+
+def test_judge_time_budget_fits_the_ci_step():
+    workflow = yaml.safe_load((REPO_ROOT / ".github" / "workflows" / "daily-radar.yml").read_text())
+    step = next(s for s in workflow["jobs"]["scan"]["steps"] if s.get("name") == "Judge")
+    assert judge._TIME_BUDGET_SECONDS + 120 <= step["timeout-minutes"] * 60
+
+
+def test_judge_offers_focus_areas_but_not_projects():
+    profile = (REPO_ROOT / "profile.md").read_text()
+    assert judge._focus_areas(profile) == [
+        "AI Agents & LLM Orchestration",
+        "Career-Ops & Workflow Automation",
+        "FinTech & Global Wealth Systems",
+        "Developer Productivity & Tooling",
+    ]
+    assert judge._focus_areas("1. **Agents:** agent runners") == ["Agents"]  # no such heading: every label

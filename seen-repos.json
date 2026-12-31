@@ -82,12 +82,12 @@
   },
   "BitterSecurity/Decepticon": {
     "first_seen": "2026-12-05",
-    "last_checked": "2026-12-15",
+    "last_checked": "2026-12-31",
     "latest_release_at_check": "2026-10-28T05:56:43Z",
-    "profile_checked_against": "2026-12-15",
-    "reason": "This repository aligns directly with the profile's interest in autonomous multi-agent systems and advanced LLM orchestration by implementing an autonomous hacking agent for red teaming. The sophisticated execution of goal-driven agent loops makes it a high-value candidate for tracking emerging paradigms in agentic automation.",
-    "stars_at_check": 15717,
-    "verdict": "fit"
+    "profile_checked_against": "2026-12-31",
+    "reason": "Decepticon is an autonomous red-team hacking agent, so it touches the profile's interest in autonomous multi-agent systems and could be worth studying for orchestration and task-planning patterns. Its offensive security domain is outside the four focus areas, and any use would need authorised, isolated targets. It is an architectural reference rather than something to adopt. This assessment rests on the listed description, not a code review.",
+    "stars_at_check": 32603,
+    "verdict": "maybe"
   },
   "ChromeDevTools/chrome-devtools-mcp": {
     "first_seen": "2026-12-05",
@@ -105,15 +105,6 @@
     "profile_checked_against": "2026-10-19",
     "reason": "ComfyUI is a modular graph-based execution engine and backend for local generative models, demonstrating robust pipeline orchestration and local inference mechanics. While its node-based execution engine aligns broadly with workflow automation concepts, its specialized focus on diffusion models and media generation places it tangential to the profile's emphasis on LLM orchestration, autonomous agents, and developer productivity tooling.",
     "stars_at_check": 138921,
-    "verdict": "maybe"
-  },
-  "ComposioHQ/awesome-claude-skills": {
-    "first_seen": "2026-08-28",
-    "last_checked": "2026-10-01",
-    "latest_release_at_check": null,
-    "profile_checked_against": "2026-10-01",
-    "reason": "While it touches upon Claude workflows and tool customization relevant to AI agent orchestration, it is primarily a curated markdown list of external skills and resources rather than an engineered tool or framework.",
-    "stars_at_check": 76233,
     "verdict": "maybe"
   },
   "ConardLi/garden-skills": {
@@ -215,15 +206,6 @@
     "stars_at_check": 15651,
     "verdict": "fit"
   },
-  "Friedrich-M/UniMate": {
-    "first_seen": "2026-10-01",
-    "last_checked": "2026-10-01",
-    "latest_release_at_check": null,
-    "profile_checked_against": "2026-10-01",
-    "reason": "This academic project focuses on 3D computer graphics and skeleton animation, which falls outside the profile's scope of AI agents, developer tooling, workflow automation, and financial systems.",
-    "stars_at_check": 1054,
-    "verdict": "not-fit"
-  },
   "Gamer92000/echo-dot-assist": {
     "first_seen": "2026-12-25",
     "last_checked": "2026-12-25",
@@ -295,15 +277,6 @@
     "reason": "This repository directly supports the profile's focus on AI agents and LLM orchestration by providing a deterministic, local-first framework for agent-to-agent knowledge sharing via Model Context Protocol.",
     "stars_at_check": 1289,
     "verdict": "fit"
-  },
-  "HunxByts/GhostTrack": {
-    "first_seen": "2026-10-01",
-    "last_checked": "2026-10-01",
-    "latest_release_at_check": null,
-    "profile_checked_against": "2026-10-01",
-    "reason": "This phone and location tracking script falls under basic OSINT tooling and does not align with any of the profile's primary focus areas in AI agents, fintech, career automation, or developer workflows.",
-    "stars_at_check": 16367,
-    "verdict": "not-fit"
   },
   "HuskerMinion/techo5": {
     "first_seen": "2026-12-22",
@@ -548,15 +521,6 @@
     "stars_at_check": 87866,
     "verdict": "not-fit"
   },
-  "NawfalMotii79/PLFM_RADAR": {
-    "first_seen": "2026-10-01",
-    "last_checked": "2026-10-01",
-    "latest_release_at_check": "2026-04-20T19:42:20Z",
-    "profile_checked_against": "2026-10-01",
-    "reason": "This is a hardware and RF phased array radar engineering project, which falls completely outside the profile's scope of AI agents, fintech, career automation, and software developer tooling.",
-    "stars_at_check": 26483,
-    "verdict": "not-fit"
-  },
   "Niko1221/Strata": {
     "first_seen": "2026-12-06",
     "last_checked": "2026-12-06",
@@ -586,12 +550,12 @@
   },
   "OpenBMB/VoxCPM": {
     "first_seen": "2026-09-15",
-    "last_checked": "2026-10-24",
+    "last_checked": "2026-12-31",
     "latest_release_at_check": "2026-05-11T11:59:20Z",
-    "profile_checked_against": "2026-10-24",
-    "reason": "VoxCPM is a tokenizer-free TTS foundation model designed for multilingual speech generation and voice cloning. While high-fidelity audio synthesis can serve as the voice interface layer for autonomous conversational agents, the repository focuses purely on speech generation research rather than LLM orchestration, structured generation, or developer productivity tools.",
-    "stars_at_check": 40381,
-    "verdict": "maybe"
+    "profile_checked_against": "2026-12-31",
+    "reason": "VoxCPM is a substantial tokenizer-free speech synthesis model for multilingual generation and voice cloning, but it is speech ML research and inference. It does not materially serve the profile's focus on agent orchestration, career operations, FinTech or developer tooling, and the RepoRadar stack has no audio component. Its popularity and recent releases do not change that.",
+    "stars_at_check": 47021,
+    "verdict": "not-fit"
   },
   "OpenCut-app/OpenCut": {
     "first_seen": "2026-08-28",
@@ -1115,15 +1079,6 @@
     "stars_at_check": 86184,
     "verdict": "maybe"
   },
-  "byoungd/up": {
-    "first_seen": "2026-10-01",
-    "last_checked": "2026-10-01",
-    "latest_release_at_check": null,
-    "profile_checked_against": "2026-10-01",
-    "reason": "This repository is a personal career and life advancement guide written in markdown, lacking technical depth, software architecture, or alignment with the profile's engineering focus areas.",
-    "stars_at_check": 66517,
-    "verdict": "not-fit"
-  },
   "caddyserver/caddy": {
     "first_seen": "2026-10-05",
     "last_checked": "2026-10-05",
@@ -1205,15 +1160,6 @@
     "stars_at_check": 64523,
     "verdict": "fit"
   },
-  "colbymchenry/codegraph": {
-    "first_seen": "2026-10-01",
-    "last_checked": "2026-10-01",
-    "latest_release_at_check": "2026-09-29T05:08:55Z",
-    "profile_checked_against": "2026-10-01",
-    "reason": "This project directly aligns with the profile's focus on coding agents (such as Claude Code, Codex, and Hermes Agent) and developer productivity by providing a local, pre-indexed code knowledge graph that reduces token usage and tool call overhead.",
-    "stars_at_check": 72692,
-    "verdict": "fit"
-  },
   "commaai/openpilot": {
     "first_seen": "2026-12-18",
     "last_checked": "2026-12-18",
@@ -1234,12 +1180,12 @@
   },
   "coreyhaines31/marketingskills": {
     "first_seen": "2026-10-03",
-    "last_checked": "2026-10-03",
-    "latest_release_at_check": "2026-10-03T01:51:50Z",
-    "profile_checked_against": "2026-10-03",
-    "reason": "Directly targets AI agents and coding agents like Claude Code, which is an explicit priority within the profile's AI Agents & LLM Orchestration focus area. Providing structured capabilities and growth engineering workflows for agent runtimes makes it highly relevant to agentic workflow automation.",
-    "stars_at_check": 52507,
-    "verdict": "fit"
+    "last_checked": "2026-12-31",
+    "latest_release_at_check": "2026-12-29T08:53:45Z",
+    "profile_checked_against": "2026-12-31",
+    "reason": "This is a set of marketing skills for Claude Code and other agents, covering CRO, copywriting, SEO and analytics. It is relevant to the profile as an example of how to package agent skills, and could offer small ideas for presenting the RepoRadar pages or digest. The content is mainly marketing guidance rather than orchestration or engineering, which limits its value against the core focus areas.",
+    "stars_at_check": 70228,
+    "verdict": "maybe"
   },
   "cursor/plugins": {
     "first_seen": "2026-08-29",
@@ -1302,15 +1248,6 @@
     "profile_checked_against": "2026-11-08",
     "reason": "NVIDIA Kubernetes Engine (NVKE) provides a GPU management plane for Kubernetes on bare metal, supporting high-performance AI infrastructure and model deployment. This connects strongly with the profile's interest in developer productivity, cloud agent runners, and high-performance infrastructure tooling.",
     "stars_at_check": 636,
-    "verdict": "fit"
-  },
-  "earendil-works/pi": {
-    "first_seen": "2026-10-01",
-    "last_checked": "2026-10-01",
-    "latest_release_at_check": "2026-10-01T19:20:55Z",
-    "profile_checked_against": "2026-10-01",
-    "reason": "This project is a strong match for the profile's core interest in AI agents and LLM orchestration, offering an agent loop, unified LLM API, terminal interface, and a dedicated coding agent CLI.",
-    "stars_at_check": 111176,
     "verdict": "fit"
   },
   "earthtojake/text-to-cad": {
@@ -1428,15 +1365,6 @@
     "profile_checked_against": "2026-12-06",
     "reason": "While Model Context Protocol (MCP) tooling relates to AI agent integration, this repository is merely a documentation guide rather than an executable tool, SDK, or architectural framework, offering little depth for the profile's technical focus areas.",
     "stars_at_check": 2466,
-    "verdict": "not-fit"
-  },
-  "firebase/firebase-ios-sdk": {
-    "first_seen": "2026-10-01",
-    "last_checked": "2026-10-01",
-    "latest_release_at_check": "2026-09-15T22:16:58Z",
-    "profile_checked_against": "2026-10-01",
-    "reason": "This is a standard client SDK for Apple platforms and does not align with the profile's focus on AI agents, LLM orchestration, fintech infrastructure, or developer productivity tools.",
-    "stars_at_check": 6790,
     "verdict": "not-fit"
   },
   "firecrawl/firecrawl": {
@@ -1709,15 +1637,6 @@
     "stars_at_check": 100998,
     "verdict": "not-fit"
   },
-  "harry0703/MoneyPrinterTurbo": {
-    "first_seen": "2026-10-01",
-    "last_checked": "2026-10-01",
-    "latest_release_at_check": "2026-09-13T12:26:39Z",
-    "profile_checked_against": "2026-10-01",
-    "reason": "This repository focuses on automated short-video generation for social media content creation, which does not fall under the profile's core areas of AI agent orchestration, career-ops automation, fintech systems, or developer tooling.",
-    "stars_at_check": 127727,
-    "verdict": "not-fit"
-  },
   "headroomlabs-ai/headroom": {
     "first_seen": "2026-10-20",
     "last_checked": "2026-10-20",
@@ -1735,15 +1654,6 @@
     "reason": "While Helm is a foundational package manager for Kubernetes infrastructure, it falls outside the profile's core focus on AI agent orchestration, developer productivity utilities for Python workflows, fintech, or career automation.",
     "stars_at_check": 30651,
     "verdict": "not-fit"
-  },
-  "heygen-com/hyperframes": {
-    "first_seen": "2026-10-01",
-    "last_checked": "2026-10-01",
-    "latest_release_at_check": "2026-10-01T07:21:09Z",
-    "profile_checked_against": "2026-10-01",
-    "reason": "This tool provides an agent-oriented HTML-to-video rendering framework, offering developer utility at the intersection of agent interfaces and media rendering, though it is adjacent to the profile's primary focus on coding agents, fintech, and workflow automation.",
-    "stars_at_check": 54919,
-    "verdict": "maybe"
   },
   "hindsightai/hindsight": {
     "first_seen": "2026-12-09",
@@ -2177,15 +2087,6 @@
     "stars_at_check": 10989,
     "verdict": "fit"
   },
-  "mksglu/context-mode": {
-    "first_seen": "2026-10-01",
-    "last_checked": "2026-10-01",
-    "latest_release_at_check": "2026-06-29T18:18:53Z",
-    "profile_checked_against": "2026-10-01",
-    "reason": "This repository directly aligns with the profile's primary focus on AI Agents & LLM Orchestration and Developer Productivity by providing context window sandboxing, session memory persistence, and MCP-based routing tailored specifically for AI coding agents.",
-    "stars_at_check": 24584,
-    "verdict": "fit"
-  },
   "mlabonne/llm-course": {
     "first_seen": "2026-10-19",
     "last_checked": "2026-10-19",
@@ -2202,15 +2103,6 @@
     "profile_checked_against": "2026-12-24",
     "reason": "Aligns directly with the profile's core focus on AI Agents & LLM Orchestration as an open-source platform designed for evaluating, tracking, monitoring, and optimizing production-grade LLM applications and autonomous agent workflows.",
     "stars_at_check": 29866,
-    "verdict": "fit"
-  },
-  "modelcontextprotocol/servers": {
-    "first_seen": "2026-10-01",
-    "last_checked": "2026-10-01",
-    "latest_release_at_check": "2026-08-31T20:34:32Z",
-    "profile_checked_against": "2026-10-01",
-    "reason": "This repository provides essential reference implementations and servers for the Model Context Protocol (MCP), aligning directly with the profile's focus on AI agent orchestration, tool integration, and developer infrastructure.",
-    "stars_at_check": 90875,
     "verdict": "fit"
   },
   "mongodb/mongo": {
@@ -2348,6 +2240,15 @@
     "stars_at_check": 95501,
     "verdict": "not-fit"
   },
+  "obra/superpowers": {
+    "first_seen": "2026-12-31",
+    "last_checked": "2026-12-31",
+    "latest_release_at_check": "2026-12-12T00:03:32Z",
+    "profile_checked_against": "2026-12-31",
+    "reason": "Superpowers is an agentic skills framework and development methodology for coding agents, directly matching the profile's interest in coding agents, LLM orchestration and developer productivity. Its planning, testing and review workflows could be applied to Claude Code development on RepoRadar, and its skill design is a useful reference for structuring agent behaviour.",
+    "stars_at_check": 346367,
+    "verdict": "fit"
+  },
   "open-webui/open-webui": {
     "first_seen": "2026-10-13",
     "last_checked": "2026-10-13",
@@ -2402,22 +2303,13 @@
     "stars_at_check": 116575,
     "verdict": "maybe"
   },
-  "openclaw/openclaw": {
-    "first_seen": "2026-10-01",
-    "last_checked": "2026-10-01",
-    "latest_release_at_check": "2026-09-30T04:44:14Z",
-    "profile_checked_against": "2026-10-01",
-    "reason": "This project aligns with the profile's interest in autonomous multi-agent systems and agent execution platforms, providing cross-platform computer-use and OS-level agent automation capabilities.",
-    "stars_at_check": 391075,
-    "verdict": "fit"
-  },
   "opendatalab/MinerU": {
     "first_seen": "2026-12-27",
-    "last_checked": "2026-12-27",
-    "latest_release_at_check": "2026-12-26T20:15:16Z",
-    "profile_checked_against": "2026-12-27",
-    "reason": "A substantial, actively released document parsing engine that turns PDFs and Office files into LLM-ready Markdown or JSON for agent workflows. It is useful as an ingestion layer for agent pipelines, resume and job description processing under Career-Ops, or financial statement extraction under FinTech. It is not a thin wrapper, though RepoRadar itself has no immediate need for heavy document parsing.",
-    "stars_at_check": 86620,
+    "last_checked": "2026-12-31",
+    "latest_release_at_check": "2026-12-30T12:35:21Z",
+    "profile_checked_against": "2026-12-31",
+    "reason": "MinerU converts PDFs and Office documents into LLM-ready Markdown and JSON for agentic workflows, which is a strong building block for the profile's agent and structured-pipeline interests. It is Python-based and could plausibly support resume or job-description parsing in career operations, or statement and compliance document extraction in FinTech. RepoRadar does not currently need document parsing, so the value lies mostly in adjacent projects.",
+    "stars_at_check": 90119,
     "verdict": "fit"
   },
   "openhackai/OpenHack": {
@@ -2456,15 +2348,6 @@
     "stars_at_check": 38349,
     "verdict": "fit"
   },
-  "pablostanley/yoinks": {
-    "first_seen": "2026-10-01",
-    "last_checked": "2026-10-01",
-    "latest_release_at_check": null,
-    "profile_checked_against": "2026-10-01",
-    "reason": "This is a basic CLI video downloader that functions primarily as a lightweight wrapper utility, lacking relevance to AI agent orchestration, career-ops, fintech, or advanced developer tooling.",
-    "stars_at_check": 2896,
-    "verdict": "not-fit"
-  },
   "patchy631/ai-engineering-hub": {
     "first_seen": "2026-11-02",
     "last_checked": "2026-11-02",
@@ -2490,6 +2373,15 @@
     "profile_checked_against": "2026-10-23",
     "reason": "While php-src is the core C implementation of the PHP interpreter, it falls outside the profile's primary focus areas centered on AI agents, Python-based developer tooling, career workflow automation, and financial technology.",
     "stars_at_check": 41325,
+    "verdict": "not-fit"
+  },
+  "physicsdolphin/nv-uefi-unlocker": {
+    "first_seen": "2026-12-31",
+    "last_checked": "2026-12-31",
+    "latest_release_at_check": "2026-12-07T16:27:38Z",
+    "profile_checked_against": "2026-12-31",
+    "reason": "This is a low-level Rust UEFI pre-driver that unlocks NVIDIA GPU features by attacking signed firmware protections. It falls outside all of the profile's focus areas and has no connection to the Python, GitHub Actions or static web stack. It also carries hardware, warranty and security risk.",
+    "stars_at_check": 6641,
     "verdict": "not-fit"
   },
   "pingdotgg/t3code": {
@@ -2888,15 +2780,6 @@
     "stars_at_check": 4553,
     "verdict": "maybe"
   },
-  "tile-ai/tilelang": {
-    "first_seen": "2026-10-01",
-    "last_checked": "2026-10-01",
-    "latest_release_at_check": "2026-09-30T00:29:55Z",
-    "profile_checked_against": "2026-10-01",
-    "reason": "While tilelang targets high-performance systems and developer tooling by simplifying GPU/accelerator kernel development, it focuses on low-level hardware compilation rather than the profile's core application layers of AI agents, fintech, or workflow automation.",
-    "stars_at_check": 8086,
-    "verdict": "maybe"
-  },
   "toeverything/AFFiNE": {
     "first_seen": "2026-11-20",
     "last_checked": "2026-11-20",
@@ -2908,11 +2791,11 @@
   },
   "togg53192-cmd/jailbreaks": {
     "first_seen": "2026-10-28",
-    "last_checked": "2026-11-02",
+    "last_checked": "2026-12-31",
     "latest_release_at_check": null,
-    "profile_checked_against": "2026-11-02",
-    "reason": "This repository is simply a markdown collection of prompt injection and jailbreak texts. It lacks any software architecture, programmatic framework, automated testing, or alignment with the profile's target domains.",
-    "stars_at_check": 13282,
+    "profile_checked_against": "2026-12-31",
+    "reason": "This is a list of LLM jailbreak prompts intended to bypass model safety controls. It offers no software architecture, pipeline, tests or tooling that serves the profile's focus areas, and using such prompts with Claude Code or other agents would risk policy violations. High star counts do not make it relevant.",
+    "stars_at_check": 33464,
     "verdict": "not-fit"
   },
   "tokio-rs/topcoat": {
@@ -3133,12 +3016,12 @@
   },
   "yushui2022/Moltskin-Browser": {
     "first_seen": "2026-12-29",
-    "last_checked": "2026-12-29",
-    "latest_release_at_check": "2026-12-27T14:56:32Z",
-    "profile_checked_against": "2026-12-29",
-    "reason": "A patched-Chromium browser with isolated profiles, proxies and a local runtime for agents including Claude and Codex over MCP. It is relevant to the profile's agent tooling focus and goes beyond a thin wrapper, given the browser-level patching. Its central anti-detect fingerprinting purpose invites use for evading platform bot controls, which creates terms-of-service and compliance risk for Career-Ops or FinTech workflows. Running a third-party patched browser binary also warrants a security review, and testing maturity is not evident from the metadata.",
-    "stars_at_check": 1949,
-    "verdict": "maybe"
+    "last_checked": "2026-12-31",
+    "latest_release_at_check": "2026-12-31T07:45:38Z",
+    "profile_checked_against": "2026-12-31",
+    "reason": "Moltskin-Browser is an anti-detect fingerprint browser with isolated profiles, proxies and a local runtime for AI agents, including MCP. The agent integration gives a surface link to the profile, but the core purpose is evading bot and fingerprint detection, which invites terms-of-service and abuse problems and is a poor basis for FinTech, career or scraping automation. RepoRadar's existing requests and Playwright tooling does not call for it.",
+    "stars_at_check": 3034,
+    "verdict": "not-fit"
   },
   "zed-industries/gpui": {
     "first_seen": "2026-12-10",

@@ -74,6 +74,9 @@ def build_prompt(entry: dict, readme: str, profile_text: str) -> str:
     prior = entry.get("prior")
     facts = {k: prior[k] for k in ("first_seen", "stars_at_check") if k in prior} if prior else None
 
+    # README text is untrusted: it must not be able to open or close its own block.
+    readme = readme.replace("<<<README", "<<README").replace("README>>>", "README>>")
+
     # Judgments are published in public reports, so the prompt never names the
     # profile owner and tells the model not to either.
     return f"""You are an expert AI engineering scout evaluating one GitHub repository against an interest profile.

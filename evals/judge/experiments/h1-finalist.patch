@@ -1,0 +1,18 @@
+diff --git a/src/judge.py b/src/judge.py
+index 8599699..b7cb381 100644
+--- a/src/judge.py
++++ b/src/judge.py
+@@ -94,9 +94,10 @@ Answer in this order:
+ 1. "purpose": one sentence on the job the repository does for its users, ignoring how it is packaged. Being an agent skill, a CLI, or usable from a coding agent is packaging, not purpose.
+ 2. "focus": the profile label that purpose serves, or "{_NO_FOCUS}".
+ 3. "verdict":
+-   - "fit": the purpose is squarely inside that focus area, it has real logic of its own, and no exclusion applies.
+-   - "maybe": the purpose is inside a focus area, but there is a specific doubt, which the judgment must name: narrow scope, mostly samples or prompts, tied to one product, or too little information.
+-   - "not-fit": the purpose is outside every focus area, even if the packaging or technology overlaps, or an exclusion clearly applies.
++   - "fit": the repository itself does work that the focus area's description names, it has real logic of its own, and no exclusion applies. The items in a description are alternatives: doing one of them, or an essential part of one, is enough. Not covering the other items, or leading with one product while supporting several, is not a doubt.
++   - "maybe": the purpose touches a focus area, but there is a specific doubt about how far it belongs there, which the judgment must name: its own subject is a neighbouring field, but one that most people doing the area's work depend on, it matches only a broad phrase in the description and is limited to a language or platform the profile does not use as its main stack, it produces one input or output of the work without doing the work, it is mostly samples or prompts, or there is too little information.
++   Quality and depth never settle this choice: a mature, well-built repository with one of these doubts is still "maybe".
++   - "not-fit": the subject is outside every focus area, or an exclusion clearly applies. To find the subject, set aside how the repository is delivered and what it is built with, and ask what its expertise is about. Checking, generating or automating something for a subject outside the profile does not bring that subject inside, and neither does using a language model or being used by developers. If the judgment could only say that the repository "touches" a focus area, the verdict is "not-fit", not "maybe".
+ 4. "judgment": one concise paragraph giving the reason. Popularity is not a reason.
+ In the judgment, refer to "the profile" and its focus areas. Never use a person's name, pronouns, or possessives like "his" or "the user's"."""
+ 

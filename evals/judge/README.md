@@ -23,12 +23,18 @@ The held-out set is only for final comparisons; never use its results to design 
 0df541c02cdb59a8f8a34bac4a57ead7202717294b14c79f43defed16c238729
 ```
 
-Its results are now known, so the next round of experiments needs new held-out repos.
+The recorded runs had no stars, descriptions or releases (`fetch --no-metadata`), so they are not production accuracy.
+
+The held-out results are now known, so the next round of experiments needs new held-out repos.
 
 ## CI
 
-CI never calls Claude. `tests/test_judge_eval.py` fails when the prompt, answer format, README budget or model no longer matches `accepted.json`, which means the judge changed without a new eval. To accept a change, run the eval, compare it with the accepted result, then:
+CI never calls Claude, so it cannot measure verdict quality. `tests/test_judge_eval.py` fails when `src/judge.py`, or the Claude command or prompt it produces, no longer matches `accepted.json`: the judge changed without a new eval. It does not notice edits to `profile.md`, timeouts and retries, or a new model behind the `sonnet` alias; rerun the eval for those.
+
+To accept a change, run the eval, compare it with the accepted result, then:
 
 ```bash
 python evals/judge/run_eval.py accept evals/judge/results/<name>-dev.json
 ```
+
+`accept` refuses a result that is worse by more than normal run-to-run noise unless you pass `--allow-drop`.

@@ -126,8 +126,11 @@ def cmd_fetch(args) -> None:
 # --------------------------------------------------------------------------- #
 
 
-def offline_get(inputs: dict[str, dict]):
-    """A ``requests.get`` that serves cached READMEs and refuses everything else."""
+def offline_get(inputs: dict[str, dict], blocked: list[str]):
+    """A ``requests.get`` that serves cached READMEs and refuses everything else.
+
+    Refused URLs also go in *blocked*, because github_api turns errors into an empty README.
+    """
 
     def get(url: str, **kwargs):
         if url.startswith(RAW):
@@ -136,6 +139,7 @@ def offline_get(inputs: dict[str, dict]):
             if item:
                 found = path == item["readme_name"]
                 return SimpleNamespace(status_code=200 if found else 404, text=item["readme"] if found else "")
+        blocked.append(url)
         raise RuntimeError(f"eval blocks live requests: {url}")
 
     return get
@@ -154,7 +158,11 @@ class UsageRecorder:
         return self._local.calls
 
     def __call__(self, *args, **kwargs):
-        proc = self._run(*args, **kwargs)
+        try:
+            proc = self._run(*args, **kwargs)
+        except subprocess.TimeoutExpired:
+            self._local.calls.append({**dict.fromkeys(TOKEN_FIELDS, 0), "cost_usd": 0, "models": []})
+            raise
         try:
             envelope = json.loads(proc.stdout)
             usage = envelope.get("usage") or {}
@@ -185,7 +193,8 @@ def cmd_run(args) -> None:
     inputs = {i["repo"]: json.loads(cache_path(args.cache, i["repo"]).read_text()) for i in key}
     judge, claude_cli = load_judge(args.src)
     claude_cli.load_env_file()
-    requests.get = offline_get(inputs)
+    blocked: list[str] = []
+    requests.get = offline_get(inputs, blocked)
     recorder = UsageRecorder(subprocess.run)
     claude_cli.subprocess = SimpleNamespace(run=recorder, TimeoutExpired=subprocess.TimeoutExpired)
     profile = args.profile.read_text()
@@ -198,7 +207,8 @@ def cmd_run(args) -> None:
         row = {"repo": repo, "run": run, "expected": item["verdict"]}
         try:
             out = judge.judge_repository(entry, profile, judge.get_readme_excerpt)
-            row.update(verdict=out["verdict"], judgment=out["judgment"])
+            valid = out["verdict"] in VERDICTS
+            row.update(verdict=out["verdict"] if valid else FAILED, judgment=out["judgment"])
         except RuntimeError as e:
             row.update(verdict=FAILED, judgment=str(e))
         return {**row, "calls": recorder.calls()}
@@ -207,6 +217,8 @@ def cmd_run(args) -> None:
     start = time.time()
     with ThreadPoolExecutor(args.workers) as pool:
         rows = list(pool.map(one, jobs))
+    if blocked:
+        sys.exit(f"the judge asked for inputs that are not cached: {sorted(set(blocked))}")
     result = {
         "meta": {
             "name": args.name,
@@ -234,9 +246,9 @@ def cmd_run(args) -> None:
     print(render(result))
 
 
-def fingerprint(judge, model: str) -> str:
-    """Hash of what the judge asks Claude, so refactors and profile edits do not change it."""
-    entry = {
+def fingerprint(judge, claude_cli) -> str:
+    """Hash of judge.py and of the exact Claude commands and prompts it sends for fixed inputs."""
+    base = {
         "repo": "owner/name",
         "stars": 1,
         "description": "D",
@@ -244,28 +256,63 @@ def fingerprint(judge, model: str) -> str:
         "reason": "new",
         "prior": None,
     }
-    asked = [
-        judge.build_prompt(entry, "README", "PROFILE"),
-        judge._response_schema(["FOCUS"]),
-        judge._README_CHARS,
-        model,
-    ]
-    return _sha(json.dumps(asked))
+    seen = {**base, "reason": "resurfaced", "prior": {"first_seen": "2026-01-01", "stars_at_check": 1}}
+    sent = []
+
+    def capture(cmd, **kwargs):
+        sent.append([cmd, kwargs["input"]])
+        return subprocess.CompletedProcess(cmd, 0, json.dumps({"structured_output": {}}), "")
+
+    original = claude_cli.subprocess, claude_cli.time
+    claude_cli.subprocess = SimpleNamespace(run=capture, TimeoutExpired=subprocess.TimeoutExpired)
+    claude_cli.time = SimpleNamespace(sleep=lambda seconds: None)
+    try:
+        for entry, readme in ((base, "README"), (seen, ""), (base, "long " * 20000)):
+            try:
+                judge.judge_repository(
+                    entry, "1. **FOCUS:** area", lambda repo, max_chars, text=readme: text[:max_chars]
+                )
+            except RuntimeError:
+                pass  # the stub never answers; only the request matters
+    finally:
+        claude_cli.subprocess, claude_cli.time = original
+    return _sha(json.dumps([Path(judge.__file__).read_text(), sent]))
 
 
 def cmd_accept(args) -> None:
     """Record a development-set result as the one the shipped judge is held to."""
     result = json.loads(args.result.read_text())
+    meta, summary = result["meta"], result["summary"]
     judge, claude_cli = load_judge(ROOT / "src")
-    if result["meta"]["set"] != "dev" or result["meta"]["sha256"]["judge"] != _sha(Path(judge.__file__).read_text()):
-        sys.exit("not a dev result of the current src/judge.py; run the eval again")
+    current = (_sha(Path(judge.__file__).read_text()), str(claude_cli.load_config()["model"]))
+    if meta["set"] != "dev" or (meta["sha256"]["judge"], meta["model"]) != current:
+        sys.exit("not a dev result of the current judge and model; run the eval again")
+    target = HERE / "accepted.json"
+    if target.exists() and not args.allow_drop:
+        drops = accepted_drops(json.loads(target.read_text()), summary)
+        if drops:
+            sys.exit("worse than the accepted result: " + "; ".join(drops) + ". Use --allow-drop to accept anyway")
     accepted = {
         "result": args.result.name,
-        "fingerprint": fingerprint(judge, str(claude_cli.load_config()["model"])),
-        **{k: result["summary"][k] for k in ("accuracy", "stable_repos", "opposite_errors", "failed")},
+        "fingerprint": fingerprint(judge, claude_cli),
+        "resolved_models": meta["resolved_models"],
+        **{k: summary[k] for k in ("accuracy", "stable_repos", "opposite_errors", "failed")},
     }
-    (HERE / "accepted.json").write_text(json.dumps(accepted, indent=1) + "\n")
+    target.write_text(json.dumps(accepted, indent=1) + "\n")
     print(json.dumps(accepted, indent=1))
+
+
+def accepted_drops(accepted: dict, summary: dict) -> list[str]:
+    """What got worse by more than two identical runs have been seen to differ."""
+    drops = []
+    if summary["accuracy"] < accepted["accuracy"] - 0.05:
+        drops.append(f"accuracy {summary['accuracy']:.1%} from {accepted['accuracy']:.1%}")
+    if summary["stable_repos"] < accepted["stable_repos"] - 2:
+        drops.append(f"stable repos {summary['stable_repos']} from {accepted['stable_repos']}")
+    for field in ("opposite_errors", "failed"):
+        if summary[field] > accepted[field]:
+            drops.append(f"{field} {summary[field]} from {accepted[field]}")
+    return drops
 
 
 def _sha(text: str) -> str:
@@ -288,12 +335,12 @@ def summarize(rows: list[dict]) -> dict:
 
     repos = {}
     for repo, rs in by_repo.items():
-        counts = Counter(r["verdict"] for r in rs)
+        counts = Counter(r["verdict"] for r in rs if r["verdict"] != FAILED)
         repos[repo] = {
             "expected": rs[0]["expected"],
             "verdicts": [r["verdict"] for r in rs],
             "accuracy": sum(r["verdict"] == r["expected"] for r in rs) / len(rs),
-            "agreement": counts.most_common(1)[0][1] / len(rs),
+            "agreement": max(counts.values(), default=0) / len(rs),
         }
     calls = [c for r in rows for c in r.get("calls", [])]
     return {
@@ -304,7 +351,7 @@ def summarize(rows: list[dict]) -> dict:
             for v in VERDICTS
             if any(r["expected"] == v for r in repos.values())
         },
-        "stable_repos": sum(r["agreement"] == 1 and r["verdicts"][0] != FAILED for r in repos.values()),
+        "stable_repos": sum(r["agreement"] == 1 for r in repos.values()),
         "total_repos": len(repos),
         "mean_agreement": _mean([r["agreement"] for r in repos.values()]),
         "opposite_errors": confusion["fit"]["not-fit"] + confusion["not-fit"]["fit"],
@@ -415,6 +462,7 @@ def main() -> None:
     comp.add_argument("a", type=Path)
     comp.add_argument("b", type=Path)
     accept.add_argument("result", type=Path)
+    accept.add_argument("--allow-drop", action="store_true", help="accept a result worse than the current one")
     args = ap.parse_args()
     {"fetch": cmd_fetch, "run": cmd_run, "compare": cmd_compare, "accept": cmd_accept}[args.cmd](args)
 

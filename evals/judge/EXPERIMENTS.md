@@ -43,8 +43,21 @@ Baseline and both finalists each judge the 14 held-out repos 10 times. One repo 
 | Fit/not-fit swaps | 0 of 140 | 2 of 140 | 0 of 140 |
 | Output tokens | 51,203 | 53,578 | 57,964 |
 
-Neither finalist gained more than 7.1 points or 2 stable repos, so neither qualifies. H1 also added fit/not-fit swaps (`bitcoin`), and H3 lost 2 stable repos.
+Neither finalist gained more than 7.1 points or 2 stable repos, so neither qualifies. This means no improvement was demonstrated on 14 repos, not that the finalists are shown to be no better. H1 also added fit/not-fit swaps (`bitcoin`), and H3 lost 2 stable repos.
 
-H1's gain was mostly fitted to the development repos: it fixed all six development misses but none of the four held-out repos the baseline always gets wrong. H3 fixed one of those four (`Kronos`) every time and two sometimes, but turned `llm-course` from always right to always wrong.
+H1 improved all six development misses but none of the four held-out repos the baseline always gets wrong; its whole held-out gain is one repo (`ha-mcp`). Overfitting is the likely reason, since several of its clauses trace to development repos, but a change of domain explains it too: three of those four are finance-related and the development set has no FinTech repo. H3 fixed one of those four (`Kronos`) every time and two sometimes, but turned `llm-course` from always right to always wrong.
 
 The held-out set has now been used. Results on it can no longer count as unseen for ideas inspired by this table; a new round needs new held-out repos.
+
+## Independent review
+
+A separate agent recomputed every summary from the raw rows, checked the git timeline and read the experiment transcripts. It found no answer leakage and agreed the baseline should stay. Limits it raised:
+
+- **Not production accuracy.** The judge saw only the name and README here. Production also sends stars, description and latest release. No case covers a repo judged before or one without a README.
+- **Labels are not independent.** Claude proposed them after reading the READMEs and the owner approved them. Several "maybe" labels are debatable, so part of the low "maybe" score may be label ambiguity.
+- **Held out from tuning, not new to RepoRadar.** 10 of the 14 have old verdicts in `seen-repos.json`. No agent was found reading them.
+- **The rule had a dead branch.** The baseline was stable on 13 of 14 repos, so a gain of 2 was impossible. A next round should use mean agreement, more repos, and matching domains in both sets.
+
+After the review, `src/judge.py` gained one change: README text can no longer open or close its own prompt block. None of the 40 cached READMEs contains those markers, so their prompts are unchanged. The shipped judge was evaluated again (`results/shipped-dev.md`): 80.0%, 23 of 26 stable.
+
+The finalists' code is in `experiments/h1-finalist.patch` and `experiments/h3-finalist.patch`.

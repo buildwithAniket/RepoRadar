@@ -38,7 +38,7 @@ def test_summary_scores_accuracy_consistency_and_confusion():
 
 def test_failed_calls_count_as_wrong_and_never_as_stable():
     s = run_eval.summarize(rows("a/a", "fit", "failed", "failed"))
-    assert s["accuracy"] == 0 and s["failed"] == 2 and s["stable_repos"] == 0
+    assert s["accuracy"] == 0 and s["failed"] == 2 and s["stable_repos"] == 0 and s["mean_agreement"] == 0
 
 
 def test_compare_pairs_repos_and_rejects_different_answer_keys():
@@ -51,12 +51,14 @@ def test_compare_pairs_repos_and_rejects_different_answer_keys():
 
 
 def test_offline_get_serves_cache_and_blocks_everything_else():
-    get = run_eval.offline_get({"a/a": {"readme_name": "README.md", "readme": "hello"}})
+    blocked = []
+    get = run_eval.offline_get({"a/a": {"readme_name": "README.md", "readme": "hello"}}, blocked)
     assert get(run_eval.RAW + "a/a/HEAD/README.md").text == "hello"
     assert get(run_eval.RAW + "a/a/HEAD/readme.md").status_code == 404
     for url in (run_eval.API + "a/a", run_eval.RAW + "b/b/HEAD/README.md"):
         with pytest.raises(RuntimeError, match="blocks live requests"):
             get(url)
+    assert len(blocked) == 2
 
 
 def test_usage_recorder_keeps_tokens_of_every_attempt():
@@ -117,11 +119,10 @@ def test_answer_keys_are_valid_and_do_not_overlap():
 
 
 def test_shipped_judge_is_the_one_that_was_evaluated():
-    """Fails when the prompt, answer format, README budget or model changes without a new eval."""
+    """Fails when judge.py, or the Claude command or prompt it produces, changes without a new eval."""
     accepted = json.loads((EVAL / "accepted.json").read_text())
-    model = str(claude_cli.load_config()["model"])
     assert (
-        run_eval.fingerprint(judge, model) == accepted["fingerprint"]
+        run_eval.fingerprint(judge, claude_cli) == accepted["fingerprint"]
     ), "The judge changed. Run evals/judge/run_eval.py `run`, `compare` with the accepted result, then `accept`."
 
 
@@ -134,3 +135,36 @@ def test_accepted_scores_match_the_recorded_verdicts_and_current_labels():
     for field in ("accuracy", "stable_repos", "opposite_errors", "failed"):
         assert summary[field] == accepted[field], field
     assert summary["opposite_errors"] == 0 and summary["failed"] == 0
+
+
+def test_fingerprint_notices_the_system_prompt_and_readme_budget(monkeypatch):
+    before = run_eval.fingerprint(judge, claude_cli)
+    monkeypatch.setattr(claude_cli, "_SYSTEM_PROMPT", "other")
+    changed = run_eval.fingerprint(judge, claude_cli)
+    monkeypatch.undo()
+    monkeypatch.setattr(judge, "_README_CHARS", 10)
+    assert len({before, changed, run_eval.fingerprint(judge, claude_cli)}) == 3
+
+
+def test_accept_refuses_a_material_drop_but_not_noise():
+    accepted = {"accuracy": 0.8, "stable_repos": 23, "opposite_errors": 0, "failed": 0}
+    assert run_eval.accepted_drops(accepted, {**accepted, "accuracy": 0.78, "stable_repos": 22}) == []
+    worse = {"accuracy": 0.7, "stable_repos": 20, "opposite_errors": 1, "failed": 1}
+    assert len(run_eval.accepted_drops(accepted, worse)) == 4
+
+
+def test_recorder_counts_a_timed_out_attempt():
+    def hang(*args, **kwargs):
+        raise subprocess.TimeoutExpired("claude", 1)
+
+    recorder = run_eval.UsageRecorder(hang)
+    recorder.start()
+    with pytest.raises(subprocess.TimeoutExpired):
+        recorder()
+    assert len(recorder.calls()) == 1
+
+
+def test_check_judge_labels_agree_with_the_dev_set():
+    dev = {i["repo"]: i["verdict"] for i in run_eval.load_key(EVAL / "dev.yaml")}
+    old = run_eval.load_key(ROOT / "tests" / "judge_answer_key.yaml")
+    assert all(dev[i["repo"]] == i["verdict"] for i in old)

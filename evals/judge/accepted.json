@@ -1,7 +1,10 @@
 {
- "result": "baseline-dev.json",
- "fingerprint": "2040cb35954ade3b",
- "accuracy": 0.7923,
+ "result": "shipped-dev.json",
+ "fingerprint": "9fc5042b0251cf3e",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "accuracy": 0.8,
  "stable_repos": 23,
  "opposite_errors": 0,
  "failed": 0

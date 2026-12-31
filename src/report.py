@@ -28,8 +28,8 @@ def _use_case_lines(item: dict) -> list[str]:
     return []
 
 
-def render_report(date: str, evaluated: list[dict], skipped: int) -> str:
-    """Return a Markdown digest string."""
+def render_report(date: str, evaluated: list[dict], skipped: int, unjudged: list[str] | None = None) -> str:
+    """Return a Markdown digest string; *unjudged* names repos whose judge call failed."""
     fits = [e for e in evaluated if e["verdict"] == "fit"]
     maybes = [e for e in evaluated if e["verdict"] == "maybe"]
     not_fits = [e for e in evaluated if e["verdict"] == "not-fit"]
@@ -48,6 +48,9 @@ def render_report(date: str, evaluated: list[dict], skipped: int) -> str:
         f"Scanned trending repositories: evaluated {len(evaluated)} (skipped {skipped} unchanged/filtered).",
         "",
     ]
+
+    if unjudged:
+        lines += [f"Not judged because the Claude call failed: {', '.join(unjudged)}.", ""]
 
     if fits:
         lines.append("## 🟢 Fit")

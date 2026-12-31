@@ -41,8 +41,8 @@ def env(tmp_path, monkeypatch):
     reports.mkdir()
     captured: dict = {}
 
-    def fake_render(date, evaluated, skipped):
-        captured["evaluated"] = evaluated
+    def fake_render(date, evaluated, skipped, unjudged):
+        captured.update(evaluated=evaluated, unjudged=unjudged)
         return "report"
 
     monkeypatch.setattr(scan, "NEEDS_EVALUATION", needs)
@@ -64,6 +64,13 @@ def test_finalize_attaches_use_cases(env):
     assert one["use_cases"] == [{"title": "T"}] and one["skipped_reason"] == ""
     assert "use_cases" not in two
     assert "use_cases" not in env["state"]["a/one"]
+
+
+def test_finalize_names_unjudged_repos_and_keeps_them_out_of_state(env):
+    Path(env["args"].verdicts).write_text(json.dumps([{"repo": "a/one", "verdict": "fit", "judgment": "j"}]))
+    scan.cmd_finalize(env["args"])
+    assert env["captured"]["unjudged"] == ["a/two"]
+    assert list(env["state"]) == ["a/one"]
 
 
 def test_finalize_without_file_unchanged(env):

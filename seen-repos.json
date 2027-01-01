@@ -1,11 +1,11 @@
 {
   "0x0funky/agent-sprite-forge": {
     "first_seen": "2026-12-25",
-    "last_checked": "2026-12-30",
-    "latest_release_at_check": "2026-12-29T21:19:55Z",
-    "profile_checked_against": "2026-12-30",
-    "reason": "These agent skills generate 2D game art and browser games. They touch the profile's coding-agent interest only as an add-on skill pack, and game asset creation falls outside all four focus areas: orchestration architecture, career-ops, FinTech and developer productivity. The description gives no sign of testing or workflow tooling that would carry over to RepoRadar.",
-    "stars_at_check": 14031,
+    "last_checked": "2027-01-01",
+    "latest_release_at_check": "2026-12-31T19:33:39Z",
+    "profile_checked_against": "2027-01-01",
+    "reason": "This is a set of agent skills for generating 2D game art, maps and browser games. It touches coding-agent skills, but its domain is game asset creation, which none of the profile's focus areas cover (career-ops, fintech, developer tooling, agent orchestration). It may offer minor ideas on how to package skills, but nothing direct for RepoRadar. It has resurfaced with more stars, which does not change its relevance.",
+    "stars_at_check": 16298,
     "verdict": "not-fit"
   },
   "0x4m4/hexstrike-ai": {
@@ -343,11 +343,11 @@
   },
   "KeygraphHQ/shannon": {
     "first_seen": "2026-12-13",
-    "last_checked": "2026-12-13",
-    "latest_release_at_check": "2026-12-02T09:11:26Z",
-    "profile_checked_against": "2026-12-13",
-    "reason": "This repository aligns directly with the profile's interest in autonomous multi-agent systems and advanced LLM orchestration by implementing an AI-driven penetration testing framework capable of executing complex code analysis and real-world exploits.",
-    "stars_at_check": 53187,
+    "last_checked": "2027-01-01",
+    "latest_release_at_check": "2026-12-30T20:22:48Z",
+    "profile_checked_against": "2027-01-01",
+    "reason": "An autonomous AI pentester that analyzes source code and runs real exploits to prove vulnerabilities. It matches the profile's interest in autonomous agent systems and in developer productivity through automated testing pipelines. It could also serve as a pre-production security check for web apps and APIs, including compliance-sensitive fintech services. It should only be run against systems one is authorized to test. RepoRadar's static UI gives it limited direct use there.",
+    "stars_at_check": 56158,
     "verdict": "fit"
   },
   "Kruk2/jasna": {
@@ -547,6 +547,15 @@
     "reason": "This repository targets coding agents specifically highlighted in the profile, such as Claude Code and Codex. By supplying custom design skills and quality guidelines to improve output quality for AI coding tools, it directly serves the profile's interests in developer productivity and AI coding agent enhancement.",
     "stars_at_check": 32507,
     "verdict": "fit"
+  },
+  "OpenBMB/MiniCPM-o": {
+    "first_seen": "2027-01-01",
+    "last_checked": "2027-01-01",
+    "latest_release_at_check": "2025-05-27T09:55:51Z",
+    "profile_checked_against": "2027-01-01",
+    "reason": "A multimodal model line for seeing, listening and speaking in real time. It is model research and inference, not orchestration, workflow automation, fintech or developer tooling as the profile defines them. The latest listed release dates to May 2025, and it has no clear use in RepoRadar's text-based pipeline built on headless Claude Code.",
+    "stars_at_check": 28173,
+    "verdict": "not-fit"
   },
   "OpenBMB/VoxCPM": {
     "first_seen": "2026-09-15",
@@ -1078,6 +1087,15 @@
     "reason": "This repository partially overlaps with the interview preparation aspect of the profile's Career-Ops focus area. However, it functions as a static collection of DevOps questions and reference materials rather than an automated tool, workflow pipeline, or software system.",
     "stars_at_check": 86184,
     "verdict": "maybe"
+  },
+  "bytedance/deer-flow": {
+    "first_seen": "2027-01-01",
+    "last_checked": "2027-01-01",
+    "latest_release_at_check": "2026-11-04T12:56:57Z",
+    "profile_checked_against": "2027-01-01",
+    "reason": "A long-horizon agent harness with sandboxes, memory, tools, skills, subagents and a message gateway for research, coding and content tasks. It directly matches the profile's top focus on autonomous multi-agent systems and agent runners. Its subagent and memory design could inform deeper research or ideation stages in a pipeline like RepoRadar.",
+    "stars_at_check": 88464,
+    "verdict": "fit"
   },
   "caddyserver/caddy": {
     "first_seen": "2026-10-05",
@@ -1636,6 +1654,15 @@
     "reason": "This repository provides real-time face swapping and deepfake video capabilities. While technologically sophisticated, it falls outside the core focus areas of the profile, which prioritizes AI agent orchestration, developer tooling, workflow automation, and financial systems.",
     "stars_at_check": 100998,
     "verdict": "not-fit"
+  },
+  "hatchet-dev/hatchet": {
+    "first_seen": "2027-01-01",
+    "last_checked": "2027-01-01",
+    "latest_release_at_check": "2026-12-07T20:49:52Z",
+    "profile_checked_against": "2027-01-01",
+    "reason": "An orchestration engine for background tasks, AI agents and durable workflows, squarely within the profile's agent orchestration and workflow automation areas. Retries, scheduling and durable execution are relevant to career application pipelines and multi-step agent runs. RepoRadar's daily GitHub Actions cron does not need this much infrastructure, but the project is a strong reference for prepare, judge, ideate and finalize style pipelines.",
+    "stars_at_check": 8872,
+    "verdict": "fit"
   },
   "headroomlabs-ai/headroom": {
     "first_seen": "2026-10-20",
@@ -2620,12 +2647,12 @@
   },
   "shinyobjectz/raea": {
     "first_seen": "2026-12-30",
-    "last_checked": "2026-12-30",
-    "latest_release_at_check": "2026-12-30T04:04:24Z",
-    "profile_checked_against": "2026-12-30",
-    "reason": "A TypeScript engine for AI-directed video, motion graphics, 3D and game rendering on a local GPU. Its use of Three.js overlaps superficially with the RepoRadar UI, but the core purpose is creative media generation, not agent orchestration, career automation, FinTech or developer productivity.",
-    "stars_at_check": 8499,
-    "verdict": "not-fit"
+    "last_checked": "2027-01-01",
+    "latest_release_at_check": "2026-12-30T20:19:17Z",
+    "profile_checked_against": "2027-01-01",
+    "reason": "An agent-driven engine for rendering videos, motion graphics, 3D and games in TypeScript with Solid and Three.js on a local GPU. It overlaps with the profile through agent-directed generation and the Three.js used in the RepoRadar UI, and could inspire visual or video digest output. Its core purpose is creative media, which is outside the main focus areas.",
+    "stars_at_check": 9972,
+    "verdict": "maybe"
   },
   "shiyu-coder/Kronos": {
     "first_seen": "2026-10-20",
@@ -2653,6 +2680,15 @@
     "reason": "This frontend UI library conflicts with the profile's exclusion criteria regarding frontend-only toy or UI applications that lack backend utility, developer workflow, or API depth.",
     "stars_at_check": 36723,
     "verdict": "not-fit"
+  },
+  "soxoj/maigret": {
+    "first_seen": "2027-01-01",
+    "last_checked": "2027-01-01",
+    "latest_release_at_check": "2026-12-31T09:05:10Z",
+    "profile_checked_against": "2027-01-01",
+    "reason": "A mature Python CLI that collects public accounts for a username across many sites. It fits the profile's interest in high-performance Python CLI tooling, and its large-scale site checking is worth studying. A link to talent discovery is possible, but building dossiers on individuals raises serious privacy and consent concerns for candidate tracking, and it has little to do with agents or fintech.",
+    "stars_at_check": 43202,
+    "verdict": "maybe"
   },
   "spotify/portal-ai-plugins": {
     "first_seen": "2026-11-04",

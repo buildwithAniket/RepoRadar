@@ -10350,9 +10350,9 @@ window.REPORADAR_DIGESTS = {
         "id": "KeygraphHQ/shannon",
         "owner": "KeygraphHQ",
         "name": "shannon",
-        "stars": 53187,
+        "stars": 56158,
         "language": "Unknown",
-        "pushedAt": "2026-12-02",
+        "pushedAt": "2026-12-30",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -12182,9 +12182,9 @@ window.REPORADAR_DIGESTS = {
         "id": "0x0funky/agent-sprite-forge",
         "owner": "0x0funky",
         "name": "agent-sprite-forge",
-        "stars": 14031,
+        "stars": 16298,
         "language": "Markdown",
-        "pushedAt": "2026-12-29",
+        "pushedAt": "2026-12-31",
         "confidence": "low",
         "verdict": "not-fit",
         "verdictLabel": "ARCHIVED / PASS",
@@ -12332,9 +12332,9 @@ window.REPORADAR_DIGESTS = {
         "id": "0x0funky/agent-sprite-forge",
         "owner": "0x0funky",
         "name": "agent-sprite-forge",
-        "stars": 14031,
+        "stars": 16298,
         "language": "Markdown",
-        "pushedAt": "2026-12-29",
+        "pushedAt": "2026-12-31",
         "confidence": "medium",
         "verdict": "maybe",
         "verdictLabel": "UNDER REVIEW",
@@ -12734,9 +12734,9 @@ window.REPORADAR_DIGESTS = {
         "id": "0x0funky/agent-sprite-forge",
         "owner": "0x0funky",
         "name": "agent-sprite-forge",
-        "stars": 14031,
+        "stars": 16298,
         "language": "Markdown",
-        "pushedAt": "2026-12-29",
+        "pushedAt": "2026-12-31",
         "confidence": "low",
         "verdict": "not-fit",
         "verdictLabel": "ARCHIVED / PASS",
@@ -12806,9 +12806,9 @@ window.REPORADAR_DIGESTS = {
         "id": "0x0funky/agent-sprite-forge",
         "owner": "0x0funky",
         "name": "agent-sprite-forge",
-        "stars": 14031,
+        "stars": 16298,
         "language": "Markdown",
-        "pushedAt": "2026-12-29",
+        "pushedAt": "2026-12-31",
         "confidence": "medium",
         "verdict": "maybe",
         "verdictLabel": "UNDER REVIEW",
@@ -13015,9 +13015,9 @@ window.REPORADAR_DIGESTS = {
         "id": "0x0funky/agent-sprite-forge",
         "owner": "0x0funky",
         "name": "agent-sprite-forge",
-        "stars": 14031,
+        "stars": 16298,
         "language": "Markdown",
-        "pushedAt": "2026-12-29",
+        "pushedAt": "2026-12-31",
         "confidence": "low",
         "verdict": "not-fit",
         "verdictLabel": "ARCHIVED / PASS",
@@ -13032,7 +13032,7 @@ window.REPORADAR_DIGESTS = {
         "id": "shinyobjectz/raea",
         "owner": "shinyobjectz",
         "name": "raea",
-        "stars": 8499,
+        "stars": 9972,
         "language": "TypeScript",
         "pushedAt": "2026-12-30",
         "confidence": "low",
@@ -13229,26 +13229,218 @@ window.REPORADAR_DIGESTS = {
         "useCaseNote": ""
       }
     ]
+  },
+  "2027-01-01": {
+    "date": "2027-01-01",
+    "evaluatedCount": 7,
+    "skippedCount": 4,
+    "stats": {
+      "fit": 3,
+      "maybe": 2,
+      "notFit": 2,
+      "total": 7
+    },
+    "summary": {
+      "evaluated": 7,
+      "skipped": 4,
+      "fit": 3,
+      "maybe": 2,
+      "notFit": 2,
+      "total": 7
+    },
+    "repos": [
+      {
+        "id": "KeygraphHQ/shannon",
+        "owner": "KeygraphHQ",
+        "name": "shannon",
+        "stars": 56158,
+        "language": "Unknown",
+        "pushedAt": "2026-12-30",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "An autonomous AI pentester that analyzes source code and runs real exploits to prove vulnerabilities. It matches the profile's interest in autonomous agent systems and in developer productivity through automated testing pipelines. It could also serve as a pre-production security check for web apps and APIs, including compliance-sensitive fintech services. It should only be run against systems one is authorized to test. RepoRadar's static UI gives it limited direct use there.",
+        "classification": "resurfaced",
+        "topics": [],
+        "url": "https://github.com/KeygraphHQ/shannon",
+        "useCases": [
+          {
+            "title": "Study exploit-gated reporting for agent pipelines",
+            "kind": "learn",
+            "effort": "hour",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "Shannon reports a finding only when a working proof-of-concept backs it. Tracing how that gate is built could inform verification stages in agent pipelines, such as checking RepoRadar's generated claims before finalize.",
+            "firstStep": "Read `llms-full.txt` and note how candidate attack paths are validated or discarded before reporting, then list which checks could carry over to the judge and ideate stages."
+          },
+          {
+            "title": "Pentest a staging fintech API before releases",
+            "kind": "integrate",
+            "effort": "weekend",
+            "focus": "FinTech & Global Wealth Systems",
+            "pitch": "For a portfolio or payments service with source code and a running staging copy, Shannon adds exploit-proven security testing at release cadence. Run it only on systems that are authorized for testing, never on production.",
+            "firstStep": "Stand up a disposable staging copy of an owned API with test data, run `npx @keygraph/shannon@latest`, and follow the interactive launcher through the first pentest."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "hatchet-dev/hatchet",
+        "owner": "hatchet-dev",
+        "name": "hatchet",
+        "stars": 8872,
+        "language": "Unknown",
+        "pushedAt": "2026-12-07",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "An orchestration engine for background tasks, AI agents and durable workflows, squarely within the profile's agent orchestration and workflow automation areas. Retries, scheduling and durable execution are relevant to career application pipelines and multi-step agent runs. RepoRadar's daily GitHub Actions cron does not need this much infrastructure, but the project is a strong reference for prepare, judge, ideate and finalize style pipelines.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/hatchet-dev/hatchet",
+        "useCases": [
+          {
+            "title": "Prototype a rate-limited career application pipeline",
+            "kind": "build",
+            "effort": "weekend",
+            "focus": "Career-Ops & Workflow Automation",
+            "pitch": "Model job applications as tasks that respect third-party API limits and retry on failure, with per-key concurrency so one source does not starve the others.",
+            "firstStep": "Install the Hatchet CLI with Docker available, run `hatchet server start`, then define one rate-limited task that fetches job postings from a single source."
+          },
+          {
+            "title": "Compare durable tasks and DAGs for RepoRadar",
+            "kind": "learn",
+            "effort": "hour",
+            "focus": "RepoRadar",
+            "pitch": "Map the prepare, judge, ideate and finalize stages onto both models to decide whether RepoRadar needs checkpointed recovery from failed LLM calls, without adopting the server in production.",
+            "firstStep": "Run `hatchet server start` locally, then read the durable-tasks-vs-DAGs guide and sketch the four RepoRadar stages in each style."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "bytedance/deer-flow",
+        "owner": "bytedance",
+        "name": "deer-flow",
+        "stars": 88464,
+        "language": "Markdown",
+        "pushedAt": "2026-11-04",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "A long-horizon agent harness with sandboxes, memory, tools, skills, subagents and a message gateway for research, coding and content tasks. It directly matches the profile's top focus on autonomous multi-agent systems and agent runners. Its subagent and memory design could inform deeper research or ideation stages in a pipeline like RepoRadar.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/bytedance/deer-flow",
+        "useCases": [],
+        "useCaseNote": "No suggestion passed quality checks"
+      },
+      {
+        "id": "soxoj/maigret",
+        "owner": "soxoj",
+        "name": "maigret",
+        "stars": 43202,
+        "language": "Python",
+        "pushedAt": "2026-12-31",
+        "confidence": "medium",
+        "verdict": "maybe",
+        "verdictLabel": "UNDER REVIEW",
+        "reason": "A mature Python CLI that collects public accounts for a username across many sites. It fits the profile's interest in high-performance Python CLI tooling, and its large-scale site checking is worth studying. A link to talent discovery is possible, but building dossiers on individuals raises serious privacy and consent concerns for candidate tracking, and it has little to do with agents or fintech.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/soxoj/maigret",
+        "useCases": [
+          {
+            "title": "Audit your own public footprint before applying",
+            "kind": "integrate",
+            "effort": "hour",
+            "focus": "Career-Ops & Workflow Automation",
+            "pitch": "Add a self-audit step to application preparation that lists public accounts tied to your own handle, so stale or unwanted profiles can be cleaned up before recruiters find them. Limiting it to self-search avoids profiling candidates without consent.",
+            "firstStep": "Run `pip install maigret`, then `maigret YOUR_USERNAME` with your own handle, and mark each reported account as keep, update or delete."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "shinyobjectz/raea",
+        "owner": "shinyobjectz",
+        "name": "raea",
+        "stars": 9972,
+        "language": "TypeScript",
+        "pushedAt": "2026-12-30",
+        "confidence": "medium",
+        "verdict": "maybe",
+        "verdictLabel": "UNDER REVIEW",
+        "reason": "An agent-driven engine for rendering videos, motion graphics, 3D and games in TypeScript with Solid and Three.js on a local GPU. It overlaps with the profile through agent-directed generation and the Three.js used in the RepoRadar UI, and could inspire visual or video digest output. Its core purpose is creative media, which is outside the main focus areas.",
+        "classification": "resurfaced",
+        "topics": [],
+        "url": "https://github.com/shinyobjectz/raea",
+        "useCases": [
+          {
+            "title": "Render daily RepoRadar picks as video digest",
+            "kind": "build",
+            "effort": "weekend",
+            "focus": "RepoRadar",
+            "pitch": "A single TypeScript scene reads each day's picks from a table and renders a short visual recap to publish alongside the Markdown report. It would need a runner that can render, so try it locally before considering GitHub Actions.",
+            "firstStep": "Save a scene that shows one day's top picks, then run `raea render` on it locally to produce an MP4 and check render time and quality."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "0x0funky/agent-sprite-forge",
+        "owner": "0x0funky",
+        "name": "agent-sprite-forge",
+        "stars": 16298,
+        "language": "Markdown",
+        "pushedAt": "2026-12-31",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "This is a set of agent skills for generating 2D game art, maps and browser games. It touches coding-agent skills, but its domain is game asset creation, which none of the profile's focus areas cover (career-ops, fintech, developer tooling, agent orchestration). It may offer minor ideas on how to package skills, but nothing direct for RepoRadar. It has resurfaced with more stars, which does not change its relevance.",
+        "classification": "resurfaced",
+        "topics": [],
+        "url": "https://github.com/0x0funky/agent-sprite-forge",
+        "useCases": [],
+        "useCaseNote": ""
+      },
+      {
+        "id": "OpenBMB/MiniCPM-o",
+        "owner": "OpenBMB",
+        "name": "MiniCPM-o",
+        "stars": 28173,
+        "language": "Unknown",
+        "pushedAt": "2025-05-27",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "A multimodal model line for seeing, listening and speaking in real time. It is model research and inference, not orchestration, workflow automation, fintech or developer tooling as the profile defines them. The latest listed release dates to May 2025, and it has no clear use in RepoRadar's text-based pipeline built on headless Claude Code.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/OpenBMB/MiniCPM-o",
+        "useCases": [],
+        "useCaseNote": ""
+      }
+    ]
   }
 };
 
 // Non-enumerable metadata helpers for ergonomic access without polluting Object.keys()
 Object.defineProperty(window.REPORADAR_DIGESTS, 'dates', {
-  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29", "2026-12-30", "2026-12-31"],
+  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29", "2026-12-30", "2026-12-31", "2027-01-01"],
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestDate', {
-  value: "2026-12-31",
+  value: "2027-01-01",
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestActiveDate', {
-  value: "2026-12-31",
+  value: "2027-01-01",
   enumerable: false,
   configurable: true,
   writable: true

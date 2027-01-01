@@ -1,0 +1,2881 @@
+{
+ "meta": {
+  "name": "h2-r3",
+  "set": "dev",
+  "runs": 5,
+  "model": "sonnet",
+  "resolved_models": [
+   "claude-sonnet-5-6"
+  ],
+  "metadata_included": false,
+  "seconds": 74,
+  "at": "2026-12-31T16:55:52+00:00",
+  "sha256": {
+   "answer_key": "65b9d5f866f4f36a",
+   "profile": "386b1f5a97b8ec2f",
+   "judge": "68ebdd4701bf5c21",
+   "inputs": {
+    "pydantic/monty": "37a634c1c59a3150",
+    "pingdotgg/t3code": "a8b5bb5a7f385a6d",
+    "NVIDIA/NOCA": "f7fa8bcb30032ced",
+    "1jehuang/jcode": "2d9fa1c65e2a5018",
+    "ccch1mneyyy/dsh-Go": "a5e77bafa117a25d",
+    "ccch1mneyyy/dsh-TUI": "b4e857d503401ae2",
+    "google-gemini/demolab": "525a44e1d79caa83",
+    "openai/plugins": "e754a810839e25f0",
+    "aquasecurity/trivy": "50b7f57ac55b5200",
+    "nextlevelbuilder/ui-ux-pro-max-skill": "676ceac73721539f",
+    "0x0funky/agent-sprite-forge": "218cf130376884b0",
+    "Jakubantalik/transitions.dev": "12b0d9024e7ce70e",
+    "fastrepl/anarlog": "46b3d534dd49f544",
+    "twbs/bootstrap": "e60eb1e451e3049c",
+    "Gamer92000/echo-dot-assist": "dd07705f02d811a2",
+    "armanlife/arman-vpn-client": "549ecff1eedad0d7",
+    "debpalash/VoiceStudio": "99a0beb127aa6dbe",
+    "google/GNM": "05e7087d80261f94",
+    "commaai/openpilot": "6c65709e4fa65812",
+    "qbittorrent/qBittorrent": "41dcf0ffa434fc85",
+    "srbhr/Resume-Matcher": "dc1284d717069999",
+    "dottxt-ai/outlines": "0626f75fa9a92a82",
+    "rendercv/rendercv": "cedb6fd4a5b9c9b2",
+    "eslint/eslint": "701f48c3808f3a42",
+    "Leonxlnx/cinetic": "d78ac45602ee9c7e",
+    "mckaywrigley/chatbot-ui": "49d11104580e34db"
+   }
+  }
+ },
+ "summary": {
+  "accuracy": 0.8231,
+  "accuracy_by_run": [
+   0.8077,
+   0.8077,
+   0.7692,
+   0.8846,
+   0.8462
+  ],
+  "accuracy_by_label": {
+   "fit": 1.0,
+   "maybe": 0.44,
+   "not-fit": 0.8615
+  },
+  "stable_repos": 22,
+  "total_repos": 26,
+  "mean_agreement": 0.9615,
+  "opposite_errors": 0,
+  "failed": 0,
+  "confusion": {
+   "fit": {
+    "fit": 40,
+    "maybe": 0,
+    "not-fit": 0,
+    "failed": 0
+   },
+   "maybe": {
+    "fit": 14,
+    "maybe": 11,
+    "not-fit": 0,
+    "failed": 0
+   },
+   "not-fit": {
+    "fit": 0,
+    "maybe": 9,
+    "not-fit": 56,
+    "failed": 0
+   }
+  },
+  "tokens": {
+   "input_tokens": 260,
+   "cache_creation_input_tokens": 154096,
+   "cache_read_input_tokens": 360720,
+   "output_tokens": 46555
+  },
+  "cost_usd": 1.1185,
+  "claude_calls": 130,
+  "repos": {
+   "pydantic/monty": {
+    "expected": "fit",
+    "verdicts": [
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit"
+    ],
+    "accuracy": 1.0,
+    "agreement": 1.0
+   },
+   "pingdotgg/t3code": {
+    "expected": "fit",
+    "verdicts": [
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit"
+    ],
+    "accuracy": 1.0,
+    "agreement": 1.0
+   },
+   "NVIDIA/NOCA": {
+    "expected": "fit",
+    "verdicts": [
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit"
+    ],
+    "accuracy": 1.0,
+    "agreement": 1.0
+   },
+   "1jehuang/jcode": {
+    "expected": "fit",
+    "verdicts": [
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit"
+    ],
+    "accuracy": 1.0,
+    "agreement": 1.0
+   },
+   "ccch1mneyyy/dsh-Go": {
+    "expected": "fit",
+    "verdicts": [
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit"
+    ],
+    "accuracy": 1.0,
+    "agreement": 1.0
+   },
+   "ccch1mneyyy/dsh-TUI": {
+    "expected": "fit",
+    "verdicts": [
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit"
+    ],
+    "accuracy": 1.0,
+    "agreement": 1.0
+   },
+   "google-gemini/demolab": {
+    "expected": "maybe",
+    "verdicts": [
+     "maybe",
+     "maybe",
+     "maybe",
+     "maybe",
+     "maybe"
+    ],
+    "accuracy": 1.0,
+    "agreement": 1.0
+   },
+   "openai/plugins": {
+    "expected": "maybe",
+    "verdicts": [
+     "maybe",
+     "maybe",
+     "maybe",
+     "maybe",
+     "maybe"
+    ],
+    "accuracy": 1.0,
+    "agreement": 1.0
+   },
+   "aquasecurity/trivy": {
+    "expected": "maybe",
+    "verdicts": [
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit"
+    ],
+    "accuracy": 0.0,
+    "agreement": 1.0
+   },
+   "nextlevelbuilder/ui-ux-pro-max-skill": {
+    "expected": "not-fit",
+    "verdicts": [
+     "not-fit",
+     "maybe",
+     "maybe",
+     "not-fit",
+     "not-fit"
+    ],
+    "accuracy": 0.6,
+    "agreement": 0.6
+   },
+   "0x0funky/agent-sprite-forge": {
+    "expected": "not-fit",
+    "verdicts": [
+     "not-fit",
+     "not-fit",
+     "not-fit",
+     "not-fit",
+     "not-fit"
+    ],
+    "accuracy": 1.0,
+    "agreement": 1.0
+   },
+   "Jakubantalik/transitions.dev": {
+    "expected": "not-fit",
+    "verdicts": [
+     "maybe",
+     "maybe",
+     "maybe",
+     "maybe",
+     "maybe"
+    ],
+    "accuracy": 0.0,
+    "agreement": 1.0
+   },
+   "fastrepl/anarlog": {
+    "expected": "not-fit",
+    "verdicts": [
+     "not-fit",
+     "not-fit",
+     "maybe",
+     "not-fit",
+     "not-fit"
+    ],
+    "accuracy": 0.8,
+    "agreement": 0.8
+   },
+   "twbs/bootstrap": {
+    "expected": "not-fit",
+    "verdicts": [
+     "not-fit",
+     "not-fit",
+     "not-fit",
+     "not-fit",
+     "not-fit"
+    ],
+    "accuracy": 1.0,
+    "agreement": 1.0
+   },
+   "Gamer92000/echo-dot-assist": {
+    "expected": "not-fit",
+    "verdicts": [
+     "not-fit",
+     "not-fit",
+     "not-fit",
+     "not-fit",
+     "not-fit"
+    ],
+    "accuracy": 1.0,
+    "agreement": 1.0
+   },
+   "armanlife/arman-vpn-client": {
+    "expected": "not-fit",
+    "verdicts": [
+     "not-fit",
+     "not-fit",
+     "not-fit",
+     "not-fit",
+     "not-fit"
+    ],
+    "accuracy": 1.0,
+    "agreement": 1.0
+   },
+   "debpalash/VoiceStudio": {
+    "expected": "not-fit",
+    "verdicts": [
+     "not-fit",
+     "not-fit",
+     "not-fit",
+     "not-fit",
+     "not-fit"
+    ],
+    "accuracy": 1.0,
+    "agreement": 1.0
+   },
+   "google/GNM": {
+    "expected": "not-fit",
+    "verdicts": [
+     "not-fit",
+     "not-fit",
+     "not-fit",
+     "not-fit",
+     "not-fit"
+    ],
+    "accuracy": 1.0,
+    "agreement": 1.0
+   },
+   "commaai/openpilot": {
+    "expected": "not-fit",
+    "verdicts": [
+     "not-fit",
+     "not-fit",
+     "not-fit",
+     "not-fit",
+     "not-fit"
+    ],
+    "accuracy": 1.0,
+    "agreement": 1.0
+   },
+   "qbittorrent/qBittorrent": {
+    "expected": "not-fit",
+    "verdicts": [
+     "not-fit",
+     "not-fit",
+     "not-fit",
+     "not-fit",
+     "not-fit"
+    ],
+    "accuracy": 1.0,
+    "agreement": 1.0
+   },
+   "srbhr/Resume-Matcher": {
+    "expected": "fit",
+    "verdicts": [
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit"
+    ],
+    "accuracy": 1.0,
+    "agreement": 1.0
+   },
+   "dottxt-ai/outlines": {
+    "expected": "fit",
+    "verdicts": [
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit"
+    ],
+    "accuracy": 1.0,
+    "agreement": 1.0
+   },
+   "rendercv/rendercv": {
+    "expected": "maybe",
+    "verdicts": [
+     "fit",
+     "fit",
+     "fit",
+     "maybe",
+     "fit"
+    ],
+    "accuracy": 0.2,
+    "agreement": 0.8
+   },
+   "eslint/eslint": {
+    "expected": "maybe",
+    "verdicts": [
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit"
+    ],
+    "accuracy": 0.0,
+    "agreement": 1.0
+   },
+   "Leonxlnx/cinetic": {
+    "expected": "not-fit",
+    "verdicts": [
+     "not-fit",
+     "not-fit",
+     "not-fit",
+     "not-fit",
+     "not-fit"
+    ],
+    "accuracy": 1.0,
+    "agreement": 1.0
+   },
+   "mckaywrigley/chatbot-ui": {
+    "expected": "not-fit",
+    "verdicts": [
+     "maybe",
+     "not-fit",
+     "not-fit",
+     "not-fit",
+     "not-fit"
+    ],
+    "accuracy": 0.8,
+    "agreement": 0.8
+   }
+  }
+ },
+ "rows": [
+  {
+   "repo": "pydantic/monty",
+   "run": 1,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "Running model-written code is a core building block for coding agents and agent runners, which places this squarely in the profile's AI Agents & LLM Orchestration area. It has substantial logic of its own: a Rust-implemented Python subset with resource limits, snapshots, host-function bridging and pooled workers, with Python, JavaScript and Rust packages and documentation. No exclusion applies. The hosted Agent Sandboxes option is tied to Pydantic Logfire, but the MIT-licensed sandbox installs on its own. Adopters should note that it supports only a subset of Python, so it may not run arbitrary generated code.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 3293,
+     "cache_read_input_tokens": 656,
+     "output_tokens": 379,
+     "cost_usd": 0.0170316,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "pingdotgg/t3code",
+   "run": 1,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The purpose sits squarely within the profile's AI Agents & LLM Orchestration area, which names local and cloud agent runners and coding agents. The README describes a local server with a CLI, desktop and mobile clients, remote access, provider sign-in and an architecture overview, which points to real logic of its own beyond a basic wrapper or frontend-only app. It depends on external agents for the actual coding, but it is not presented as tied to a single one. The excerpt does not show test coverage, though the documentation and build runbook mean the exclusion for incomplete repositories does not clearly apply.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 3135,
+     "cache_read_input_tokens": 656,
+     "output_tokens": 368,
+     "cost_usd": 0.0162896,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "NVIDIA/NOCA",
+   "run": 1,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The purpose sits squarely in the profile's AI Agents & LLM Orchestration area: it is an agent runner that handles separate planning and execution models, parallel tasks across sandboxed machines, tool approvals and inspection of recorded actions. The README describes real logic of its own, including controllers that act through the target user's session, sandboxing built on NVIDIA OpenShell, and repeatable examples and benchmark runs, so no exclusion is evident from what was provided. It is labelled experimental and aimed at security research, and its setup of target VMs and sandboxes makes it heavier than a simple coding-agent runner, but that does not move it outside the focus area. Test coverage could not be confirmed from the README excerpt.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 3376,
+     "cache_read_input_tokens": 656,
+     "output_tokens": 432,
+     "cost_usd": 0.0178936,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "1jehuang/jcode",
+   "run": 1,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "A coding agent and local agent runner sits squarely inside the profile's AI Agents & LLM Orchestration focus. The README points to its own architecture rather than a thin wrapper: a shared daemon serving multiple sessions, per-session memory measurements, swarm coordination, support for multiple providers, live updating of running sessions and a self-development mode. It is documented, so no exclusion clearly applies, although the README excerpt does not show the state of the test suite. The benchmark figures are reported by the authors and have not been independently checked.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 3358,
+     "cache_read_input_tokens": 656,
+     "output_tokens": 346,
+     "cost_usd": 0.0169616,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ccch1mneyyy/dsh-Go",
+   "run": 1,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The purpose sits squarely in the profile's AI Agents & LLM Orchestration area: running coding agents locally or over SSH, switching among many of them including custom ACP agents, and coordinating them across devices through shared task boards, per-seat permissions and a command approval queue. The README describes substantial logic of its own, such as bundled on-device runtimes, an encrypted LAN gateway and MCP server management, so this does not read as a basic wrapper. The client leans toward DeepSeek Harness and carries extras like companions, pets and themes that add nothing for the profile, and the excerpt does not show test coverage, though it points to documentation including an architecture guide. These claims come from the README alone and the code was not inspected.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 3305,
+     "cache_read_input_tokens": 656,
+     "output_tokens": 409,
+     "cost_usd": 0.017379600000000002,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ccch1mneyyy/dsh-TUI",
+   "run": 1,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "Running and supervising coding agents sits squarely within the profile's AI Agents & LLM Orchestration area, which names coding agents and agent runners. The README describes substantial logic of its own: a shared interface over multiple agent kernels and ACP backends, read-only history migration, credential handling and coordinated upgrades, so it is not a basic wrapper. It is rooted in the DSH ecosystem, which it installs alongside, but support for Claude, Codex and other agents keeps it from being tied to one product. Test coverage could not be checked from the excerpt, though the documentation is evidently extensive. The default Windows profile runs with full access and no approval prompts, which should be tightened before use.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 3362,
+     "cache_read_input_tokens": 656,
+     "output_tokens": 415,
+     "cost_usd": 0.0176676,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "google-gemini/demolab",
+   "run": 1,
+   "expected": "maybe",
+   "verdict": "maybe",
+   "judgment": "The library extends what coding agents can do, and its deep-research skill orchestrates parallel subagents to verify sources and write cited reports, which falls within the profile's AI Agents & LLM Orchestration area. The doubts are that much of the collection is about frontend design and visuals rather than orchestration, it appears to consist mainly of skill instructions (the README excerpt mentions a Node.js pipeline and Playwright QA for one skill, but not how much code ships), and it is tuned for Gemini 4 and Nano Banana 3 models despite listing installation for other agents. The excerpt is not enough to confirm how much custom logic or testing the repository contains.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 3238,
+     "cache_read_input_tokens": 656,
+     "output_tokens": 400,
+     "cost_usd": 0.017021599999999998,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "openai/plugins",
+   "run": 1,
+   "expected": "maybe",
+   "verdict": "maybe",
+   "judgment": "Extending a coding agent such as Codex falls within the profile's AI Agents & LLM Orchestration area. The specific doubts are that the repository describes itself as a collection of plugin examples, is tied to one product, and from the README appears to consist largely of manifests, skills and integration configuration rather than orchestration logic of its own. The README also does not describe tests, and only an excerpt and no code was reviewed. It is mainly useful as a reference for how agent plugins and marketplaces are structured.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 2789,
+     "cache_read_input_tokens": 656,
+     "output_tokens": 356,
+     "cost_usd": 0.0147856,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "aquasecurity/trivy",
+   "run": 1,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "The profile's Developer Productivity & Tooling area covers clean CLI utilities, automated testing pipelines and developer workflow enhancers, and a scanner run from the command line or in CI to catch dependency, secret and configuration problems serves that directly. It has substantial logic of its own across several targets and scanner types, with documentation, so no exclusion applies. It could be added to the profile's GitHub Actions checks to scan the Python dependencies and secrets of a project like RepoRadar. It is primarily a security tool and is linked to a vendor's commercial offering, but it is usable on its own.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 3236,
+     "cache_read_input_tokens": 656,
+     "output_tokens": 398,
+     "cost_usd": 0.0169936,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "run": 1,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The job here is UI/UX design guidance. Delivery as an AI skill with a CLI installer is packaging and does not make it agent orchestration or developer tooling in the sense the profile describes, which centers on agent systems, CLI utilities, Python systems, testing pipelines and workflow enhancers. It also serves neither career automation nor FinTech. The README describes a reasoning engine with industry-specific rules, so it is not being rejected as an empty wrapper; the purpose simply falls outside the profile's focus areas, even though RepoRadar has a static web UI that design advice could touch incidentally.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 3542,
+     "cache_read_input_tokens": 656,
+     "output_tokens": 390,
+     "cost_usd": 0.0181376,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "0x0funky/agent-sprite-forge",
+   "run": 1,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The repository's job is producing 2D game art and browser games. It is delivered as agent skills for Claude Code, Codex and other coding agents, but that is packaging: it does not advance agent orchestration, structured generation frameworks or developer workflow tooling as the profile describes them. Game asset creation also falls outside career-ops and FinTech, so it sits outside every focus area in the profile, even though the skill-based delivery overlaps technically with the coding-agent interest.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 3234,
+     "cache_read_input_tokens": 656,
+     "output_tokens": 309,
+     "cost_usd": 0.016095599999999998,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Jakubantalik/transitions.dev",
+   "run": 1,
+   "expected": "not-fit",
+   "verdict": "maybe",
+   "judgment": "The purpose falls within the profile's developer workflow enhancers: the README describes a local, deterministic motion scanner that scores code, proposes diffs or pull requests, and can run as a CI check, which is more than a set of prompts or a frontend toy. The doubt is narrow scope: it covers only UI animation in CSS and React, much of the content is a library of copy-ready snippets and agent skills, and some features are tied to paid Pro or Business tiers. The excerpt also does not show the scanner's implementation or its tests, so the depth of its logic is unconfirmed.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 3292,
+     "cache_read_input_tokens": 656,
+     "output_tokens": 371,
+     "cost_usd": 0.0169476,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "fastrepl/anarlog",
+   "run": 1,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The repository is a desktop meeting notepad for general knowledge workers, an open-source alternative to Granola. The profile's Developer Productivity focus covers CLI utilities, Python systems, testing pipelines and developer workflow enhancers, and a meeting-notes app is none of these. The README lists CLI and MCP support, but that is an access route into the notes rather than the product's purpose. The app does not target agent orchestration, career pipelines or financial systems either. No exclusion drives this verdict, since the project appears to have substantial logic and documentation; its purpose simply falls outside the profile's focus areas.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 3412,
+     "cache_read_input_tokens": 656,
+     "output_tokens": 381,
+     "cost_usd": 0.0175276,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "twbs/bootstrap",
+   "run": 1,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The framework serves front-end styling and UI components, which is outside the profile's focus areas of AI agents, career workflow automation, FinTech, and developer productivity tooling such as CLI utilities, Python systems and testing pipelines. It does speed up web development, but as a UI library rather than a developer workflow tool. The active project's static UI could use any styling framework, but that is only a technology overlap and does not bring the purpose into scope.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 3497,
+     "cache_read_input_tokens": 656,
+     "output_tokens": 304,
+     "cost_usd": 0.0170976,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Gamer92000/echo-dot-assist",
+   "run": 1,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The job here is repurposing consumer smart-speaker hardware for home automation, which involves bootloader unlocking, system partition writes and a device daemon. This falls outside the profile's focus areas. Home Assistant voice control is not autonomous agent or LLM orchestration, the workflow automation area of the profile is about careers and hiring, and developer productivity covers tooling for software work rather than home devices. AI authorship of the code and notes is packaging of how it was built and does not bring it into the agent focus area.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 3433,
+     "cache_read_input_tokens": 656,
+     "output_tokens": 325,
+     "cost_usd": 0.0170516,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "armanlife/arman-vpn-client",
+   "run": 1,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "A consumer VPN and censorship-circumvention client falls outside all four of the profile's focus areas: it is not agent or LLM orchestration, career workflow automation, financial technology, or developer tooling. The terminal management, web panel and Docker image for servers are ways of running the VPN and do not change its purpose into developer productivity.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 3405,
+     "cache_read_input_tokens": 656,
+     "output_tokens": 280,
+     "cost_usd": 0.0164896,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "debpalash/VoiceStudio",
+   "run": 1,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The purpose is voice and audio content production, which falls outside the profile's focus areas of agent orchestration, career workflow automation, FinTech and developer productivity. The local API, MCP access, recipes and watch folders let agents and scripts connect to the studio, but they are ways of reaching a media tool and do not make it an agent framework or developer tool.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 3167,
+     "cache_read_input_tokens": 656,
+     "output_tokens": 274,
+     "cost_usd": 0.015477600000000001,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "google/GNM",
+   "run": 1,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The purpose is 3D human modelling and reconstruction for computer vision and graphics, which falls outside every focus area in the profile: it does not concern AI agents or LLM orchestration, career or workflow automation, financial technology, or developer productivity tooling. The Python codebase with NumPy, JAX, PyTorch and TensorFlow backends is a technology overlap only, and the three.js use in the RepoRadar stack is for its UI, which does not make human shape modelling a profile interest.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 3300,
+     "cache_read_input_tokens": 656,
+     "output_tokens": 327,
+     "cost_usd": 0.0165396,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "commaai/openpilot",
+   "run": 1,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The purpose is in-car driver assistance and robotics, which falls outside all of the profile's focus areas: it is not LLM or agent orchestration, career workflow automation, financial technology, or a developer productivity tool. It appears to be a substantial system with its own logic and documentation, and Python-related engineering or testing practices may overlap with the profile's interests, but that overlap concerns technology rather than the job the repository does.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 3196,
+     "cache_read_input_tokens": 656,
+     "output_tokens": 289,
+     "cost_usd": 0.0157436,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "qbittorrent/qBittorrent",
+   "run": 1,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The repository is a BitTorrent client written in C++/Qt on top of libtorrent, and peer-to-peer file transfer falls outside every focus area in the profile. It does not serve AI agent orchestration, career operations or workflow automation, financial technology, or developer productivity tooling: it is a general end-user application, and the C++/Qt stack also has little overlap with the Python pipeline and static web UI of RepoRadar. No exclusion is needed to reach this verdict, since the purpose alone is outside the profile's interests.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 2914,
+     "cache_read_input_tokens": 656,
+     "output_tokens": 322,
+     "cost_usd": 0.0149456,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "srbhr/Resume-Matcher",
+   "run": 1,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The purpose sits squarely in the profile's Career-Ops & Workflow Automation area, covering application pipelines and interview preparation. The README describes logic beyond a basic LLM wrapper: a FastAPI and SQLite backend, ATS scoring and parsing checks in plain code without LLM calls, PDF rendering from multiple templates, support for hosted and local models, and an MCP server that lets coding agents write tailored resumes that the application stores, checks and renders. It has a backend and documentation, so it is not a frontend-only toy. The README excerpt does not show test coverage, but nothing in it indicates that an exclusion applies.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 3681,
+     "cache_read_input_tokens": 656,
+     "output_tokens": 391,
+     "cost_usd": 0.0187036,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "dottxt-ai/outlines",
+   "run": 1,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The profile's AI Agents & LLM Orchestration area explicitly names structured generation frameworks, and this library is one: it enforces output structure during generation rather than repairing it with parsing afterwards, and offers a single interface across backends such as Transformers, OpenAI, Ollama and vLLM. That is core logic of its own, not a thin wrapper, and the README documents installation and usage, so no exclusion clearly applies. The excerpt does not show test coverage, and it does not establish how strong the guarantees are for each hosted provider. The profile's LLM pipeline relies on structured output from headless Claude Code, so the ideas are relevant, though the excerpt shows no integration with that setup.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 3268,
+     "cache_read_input_tokens": 656,
+     "output_tokens": 414,
+     "cost_usd": 0.0172816,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "rendercv/rendercv",
+   "run": 1,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "Generating resumes is a core artifact step in the application pipelines covered by the profile's Career-Ops & Workflow Automation area, and a text-based, scriptable render command suits automated, per-role resume builds. The README describes real logic of its own, including YAML parsing with strict validation, a JSON Schema, theming and typography controls, multi-language support and PDF generation, so it is more than a thin wrapper. It does not cover talent discovery or candidate tracking, but document generation is squarely within application workflows, and nothing shown triggers an exclusion.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 3391,
+     "cache_read_input_tokens": 656,
+     "output_tokens": 365,
+     "cost_usd": 0.0172836,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "eslint/eslint",
+   "run": 1,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "Static analysis from a command-line tool is squarely a developer workflow enhancer under the profile's Developer Productivity & Tooling area. The README shows substantial logic of its own, with AST-based rule evaluation on the Espree parser, a runtime plugin architecture and configurable severity levels, so it is not a thin wrapper. It is documented and none of the exclusions apply. It is a JavaScript tool rather than a Python one, but it could apply to the static HTML/JS UI in the RepoRadar stack, which currently lists ruff and black for linting and formatting Python.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 3495,
+     "cache_read_input_tokens": 656,
+     "output_tokens": 361,
+     "cost_usd": 0.017659599999999998,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Leonxlnx/cinetic",
+   "run": 1,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The job here is creative video production and motion graphics, which falls outside all of the profile's focus areas. It installs as a skill or plugin for Codex and Claude Code, but that is packaging: it does not advance agent orchestration, multi-agent systems, agent runners or structured generation. The README describes local rendering, audio and review tools built on Python and FFmpeg, so this is not simply an empty wrapper, but that technical overlap does not make motion design a developer-productivity, career-workflow or FinTech purpose.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 3227,
+     "cache_read_input_tokens": 656,
+     "output_tokens": 342,
+     "cost_usd": 0.0163976,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "mckaywrigley/chatbot-ui",
+   "run": 1,
+   "expected": "not-fit",
+   "verdict": "maybe",
+   "judgment": "A chat interface for language models sits at the edge of the AI Agents & LLM Orchestration focus area. It has backend depth, with Supabase (Postgres) storage, migrations and optional local models through Ollama, so it is not a frontend-only toy. The doubt is narrow scope relative to the profile: the README describes a chat app and shows no agents, multi-agent coordination, agent runners or structured generation. It also gives no sign of tests, and it announces a pending major update covering deployment, backend compatibility and mobile layouts.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 3358,
+     "cache_read_input_tokens": 656,
+     "output_tokens": 349,
+     "cost_usd": 0.0169916,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "pydantic/monty",
+   "run": 2,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "Executing model-written code is core infrastructure for coding agents and agent runners, which places this squarely in the profile's AI agents focus area. It has substantial logic of its own: a Python-subset sandbox written in Rust, with pooling, resource limits, snapshots and bindings for Python, JavaScript and Rust, so it is not a thin wrapper. No exclusion applies, since the README points to documentation on the security model and limitations. A hosted version exists within a commercial platform, but the MIT-licensed sandbox installs as a standalone package. Adopters should check that the supported Python subset covers the code their agents generate.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3293,
+     "output_tokens": 383,
+     "cost_usd": 0.0067873,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "pingdotgg/t3code",
+   "run": 2,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "A control plane for coding agents falls squarely within the profile's AI Agents & LLM Orchestration area, which names local and cloud agent runners and coding agents. The README describes a local server, desktop and mobile clients, remote access, provider sign-in and an architecture overview, which points to logic well beyond a thin wrapper or a frontend-only app. No exclusion clearly applies: documentation is present, although the README excerpt does not show what test coverage exists.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3137,
+     "output_tokens": 330,
+     "cost_usd": 0.0062377000000000005,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "NVIDIA/NOCA",
+   "run": 2,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The purpose sits squarely in the profile's AI Agents & LLM Orchestration area: it is an agent runner for desktop, browser and terminal tasks, with separate planning and execution models, sandboxed filesystem and network controls, tool approvals, recorded runs and parallel experiments across several machines. The README describes real system architecture, documentation and repeatable examples rather than a thin model wrapper, so no exclusion is evident. It is labelled experimental and research-oriented, and its sandbox layer relies on NVIDIA OpenShell, which matters for practical adoption but does not move it outside the focus area. Test coverage could not be confirmed from the README excerpt.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3376,
+     "output_tokens": 415,
+     "cost_usd": 0.0071116,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "1jehuang/jcode",
+   "run": 2,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The purpose falls squarely within the profile's focus on coding agents, local agent runners and multi-agent systems. The README describes substantial logic of its own: a shared daemon serving parallel sessions, swarm coordination, multiple model providers with OAuth, self-modification and live updating of running sessions, along with memory benchmarks that state their method. These are authors' claims, and the excerpt does not show test coverage, but the documented installation, features and benchmarking give no sign that the profile's exclusions for thin wrappers or undocumented, incomplete projects apply.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3358,
+     "output_tokens": 363,
+     "cost_usd": 0.0065898,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ccch1mneyyy/dsh-Go",
+   "run": 2,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The purpose sits squarely in the profile's agent focus area, which names local and cloud agent runners and coding agents. The README describes substantial logic of its own, including bundled local runtimes on several platforms, switching between multiple coding agents, ACP and MCP support, an encrypted LAN gateway, and multi-device coordination through shared task boards and permission queues, so the thin-wrapper and frontend-only exclusions do not appear to apply. The main caveats are that it is a community client built around DeepSeek Harness first, carries extras unrelated to the profile such as companions and pets, and the README excerpt gives no information about test coverage.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3305,
+     "output_tokens": 390,
+     "cost_usd": 0.0068545,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ccch1mneyyy/dsh-TUI",
+   "run": 2,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The purpose falls within the profile's agent focus area, which names coding agents and agent runners. The README describes substantive logic beyond a thin wrapper: switching between multiple coding kernels through a shared interface, an ACP integration layer, read-only import of existing session histories, and agent team views. It is closely associated with DSH, but the Claude, Codex and ACP backends mean it is not limited to one product, although available features depend on each agent's advertised capabilities. It is documented, so no exclusion clearly applies; test coverage was not visible in the excerpt. The Windows profile defaults to full access with no approval prompts, which should be tightened before use near credentials or untrusted repositories.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3362,
+     "output_tokens": 415,
+     "cost_usd": 0.007114199999999999,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "google-gemini/demolab",
+   "run": 2,
+   "expected": "maybe",
+   "verdict": "maybe",
+   "judgment": "The purpose falls within the profile's AI Agents & LLM Orchestration area, since the skills steer coding agents and the deep-research skill orchestrates parallel subagents that verify sources and synthesize reports. The doubt is that this is a skill library that appears to be mostly prompts and workflow guidance, with much of it aimed at frontend design and visuals. It is also tuned to Gemini models, so it is tied largely to one vendor, although installation covers other agents. The README mentions a Node.js pipeline and Playwright checks for one skill, but the excerpt does not show how much original code or testing the repository contains.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 654,
+     "cache_read_input_tokens": 3238,
+     "output_tokens": 385,
+     "cost_usd": 0.006793799999999999,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "openai/plugins",
+   "run": 2,
+   "expected": "maybe",
+   "verdict": "maybe",
+   "judgment": "The repository falls under the profile's AI Agents & LLM Orchestration area, which names coding agents such as Codex, and it shows how to package skills, MCP servers, sub-agents, commands and hooks for one. The doubts are that it is described as a collection of examples and is tied to a single product, Codex. The README excerpt also does not show how much custom logic the plugins contain beyond manifests, instructions and integration configuration, or whether they are tested. It is most useful as a reference for plugin structure, not as an orchestration system in its own right.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 654,
+     "cache_read_input_tokens": 2789,
+     "output_tokens": 369,
+     "cost_usd": 0.0065889,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "aquasecurity/trivy",
+   "run": 2,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "Security scanning of code, dependencies and infrastructure is a developer workflow tool that runs from the command line and in CI, which places it inside the profile's Developer Productivity & Tooling area under clean CLI utilities, automated testing pipelines and workflow enhancers. It has substantial logic of its own, with several scanner types across multiple target types, and the README points to documentation and integrations such as GitHub Actions, so no exclusion applies. It is not written in Python according to any evidence here, and the README does not state its language, but it could be used directly to check dependencies and secrets in a GitHub Actions pipeline like the one RepoRadar runs on.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3237,
+     "output_tokens": 401,
+     "cost_usd": 0.006957699999999999,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "run": 2,
+   "expected": "not-fit",
+   "verdict": "maybe",
+   "judgment": "Helping developers make UI design decisions can count as a developer workflow enhancer under the profile, and the README describes a design system generator with industry-specific reasoning rules and a CLI installer, which suggests more than a thin wrapper. The doubt is scope: it is a specialised UI/UX design aid rather than the CLI utilities, Python systems or testing pipelines that the profile emphasises, and much of its value appears to rest on curated design data and rules. The README also separates this basic version from a premium one, and the excerpt does not show how deep the logic goes or whether it is tested.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3543,
+     "output_tokens": 575,
+     "cost_usd": 0.0087283,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "0x0funky/agent-sprite-forge",
+   "run": 2,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The job here is producing 2D game art and browser games, which falls outside all of the profile's focus areas. It plugs into coding agents such as Claude Code and Codex, but that is packaging: it does not orchestrate agents, run them or provide structured generation as a general capability, and it does not serve career automation, FinTech or general developer productivity. The excerpt is too limited to judge how much custom logic or testing sits behind the skills, but that would not change the mismatch in purpose.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 3235,
+     "output_tokens": 317,
+     "cost_usd": 0.006125500000000001,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Jakubantalik/transitions.dev",
+   "run": 2,
+   "expected": "not-fit",
+   "verdict": "maybe",
+   "judgment": "The purpose falls within the profile's Developer Productivity & Tooling area as a developer workflow enhancer. According to the README, the deterministic local scanner, diff or pull request fixes and CI scoring are logic beyond a snippet collection. The doubt is narrow scope: it covers only UI motion, much of it is a transition library and agent skill guidance, and some features are tied to paid Pro or Business tiers. The README excerpt does not show tests, and it offers little on how the scanner works internally. It could be relevant to the static HTML/JS interface in RepoRadar, but it does not touch the profile's core Python and automation interests.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 3293,
+     "output_tokens": 407,
+     "cost_usd": 0.007031300000000001,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "fastrepl/anarlog",
+   "run": 2,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The job is general meeting note-taking for any attendee, which is personal or office productivity. The profile's Developer Productivity & Tooling area covers CLI utilities, Python systems, testing pipelines and developer workflow enhancers, and a desktop notepad does not fall within it. The README lists CLI and MCP support, but that is an access route and does not change the purpose. Local transcription and AI summaries overlap technically with LLM tooling without making this an agent or orchestration system, and nothing in the README excerpt targets career operations or interview preparation, or financial systems. The app appears substantial, so the verdict rests on scope and not on any exclusion.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3412,
+     "output_tokens": 389,
+     "cost_usd": 0.006859200000000001,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "twbs/bootstrap",
+   "run": 2,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "This is a front-end UI framework for styling and building web pages. The Developer Productivity & Tooling area in the profile covers CLI utilities, Python systems, testing pipelines and workflow enhancers, and a CSS and component library does not serve that purpose even though it speeds up web development. It does not touch AI agents, career operations or FinTech. RepoRadar has a static HTML/JS interface, but that overlap in technology does not bring the framework's purpose inside any focus area.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3497,
+     "output_tokens": 310,
+     "cost_usd": 0.0060737,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Gamer92000/echo-dot-assist",
+   "run": 2,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The purpose is smart-home hardware modification: unlocking bootloaders, rewriting the system partition and running a voice satellite daemon for Home Assistant. That falls outside the profile's focus areas. It is not agent or LLM orchestration, career automation or FinTech, and it is not developer productivity tooling, since it serves home users with Echo hardware rather than development workflows. The README says the code and docs were written with an AI, but how the project was built does not change what it does. It appears to have substantial logic of its own across many devices, so the verdict rests on topic, not on quality.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3433,
+     "output_tokens": 366,
+     "cost_usd": 0.0066273,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "armanlife/arman-vpn-client",
+   "run": 2,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The purpose is consumer networking, privacy and censorship circumvention, which falls outside every focus area in the profile: it does not involve AI agents, career or recruiting workflows, financial technology, or developer productivity. The terminal commands, Docker image and server web panel are ways of deploying the VPN and do not make it developer tooling. The README describes an unofficial client that relies on Mozilla's service, but the decisive issue is the mismatch with the profile's focus areas.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 3405,
+     "output_tokens": 323,
+     "cost_usd": 0.0062025,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "debpalash/VoiceStudio",
+   "run": 2,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The repository is a voice and media production studio for cloning, dubbing, transcription and narration, which falls outside the profile's focus areas of agent orchestration, career workflow automation, FinTech and developer tooling. Its local API, MCP access, batch queues and watch folders let agents or scripts drive it, but these are ways of connecting to an audio product and do not change its purpose. Local model execution is a technical overlap with local agent runners, but the models here produce and process speech rather than run or coordinate agents.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3169,
+     "output_tokens": 327,
+     "cost_usd": 0.006214900000000001,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "google/GNM",
+   "run": 2,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The repository serves 3D human modeling and perception for computer vision and graphics, which falls outside every focus area in the profile: it is not agent or LLM orchestration, career workflow automation, financial technology, or developer tooling. Its Python code and multi-framework backends overlap with the profile's technology stack, and the README's mention of generative AI as an application area does not make it an agent or structured generation framework.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3301,
+     "output_tokens": 296,
+     "cost_usd": 0.0059141,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "commaai/openpilot",
+   "run": 2,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The purpose is in-vehicle driver assistance and robotics, which falls outside every focus area in the profile: it is not LLM or coding-agent orchestration, career workflow automation, financial technology, or a general developer productivity tool. Its autonomy and Python-related engineering may overlap superficially with agent or tooling interests, but that technical overlap does not bring a car control system into the profile's scope.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3196,
+     "output_tokens": 283,
+     "cost_usd": 0.0057736,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "qbittorrent/qBittorrent",
+   "run": 2,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "Peer-to-peer file transfer falls outside every focus area in the profile: it does not involve AI agents or LLM orchestration, career workflow automation, financial technology, or developer productivity tooling. It is a substantial end-user application written in C++ with Qt, but that technology and its engineering depth do not connect its purpose to the profile's interests or to the RepoRadar stack.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 2916,
+     "output_tokens": 285,
+     "cost_usd": 0.0057696,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "srbhr/Resume-Matcher",
+   "run": 2,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The purpose falls squarely within the profile's Career-Ops focus, covering application pipelines and interview preparation. The README describes logic beyond a thin LLM wrapper: ATS scoring and parse checks in plain code with no LLM call, a pdfminer-based view of what a tracking system would extract, a FastAPI backend with SQLite, multi-provider and local model support, and an MCP server that lets coding agents drive tailoring. No exclusion clearly applies, since it has a backend and substantial documentation. Test coverage is not described in the excerpt, so that was not verified.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3680,
+     "output_tokens": 363,
+     "cost_usd": 0.006626,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "dottxt-ai/outlines",
+   "run": 2,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "Structured generation frameworks are named explicitly under the profile's AI Agents & LLM Orchestration area, and this library's purpose is exactly that. It enforces structure during generation instead of repairing output afterwards, accepts Python types and Pydantic models, and works with local and hosted backends such as Transformers, vLLM, Ollama and OpenAI, so it has substantial logic of its own rather than being a thin wrapper. It is a documented Python library and no exclusion clearly applies, though the README excerpt does not show its test coverage. It could also be relevant to pipelines that depend on structured LLM output, such as RepoRadar's judging step, but that step uses headless Claude Code with its own structured output, so direct adoption there is not a given.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3268,
+     "output_tokens": 414,
+     "cost_usd": 0.0070907999999999995,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "rendercv/rendercv",
+   "run": 2,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "Producing version-controlled, reproducible resumes is a direct part of the application pipelines covered by the profile's Career-Ops & Workflow Automation area. The README describes real logic beyond a wrapper or frontend toy: a command-line renderer, a JSON Schema for the YAML input, strict validation, design options and multi-language support. The documentation site and published package show it is documented, so no exclusion clearly applies, although the README excerpt does not show test coverage. Its scope is document generation rather than candidate tracking or talent discovery, but it could serve as a scriptable step in a larger application workflow.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 3392,
+     "output_tokens": 368,
+     "cost_usd": 0.0066512,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "eslint/eslint",
+   "run": 2,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "The purpose falls squarely within the profile's Developer Productivity & Tooling area, which covers developer workflow enhancers and clean CLI utilities. It has substantial logic of its own, including AST-based rule evaluation and a plugin architecture in which every rule can be swapped or extended, and the README documents installation, configuration and version support, so no exclusion applies. The RepoRadar project's UI uses JavaScript with Node unit tests, so linting could be relevant there, although the listed checks use ruff and black for Python and name no JavaScript linter. ESLint is a long-established tool, so it is unlikely to be a new discovery despite being flagged as new here.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3495,
+     "output_tokens": 386,
+     "cost_usd": 0.0068335,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Leonxlnx/cinetic",
+   "run": 2,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The repository's job is motion design and video production. Delivery as a skill and plugin for coding agents is packaging and does not make it agent orchestration, structured generation or developer tooling in the sense of the profile. It appears to include some real local tooling for drawing, audio, export and review, but that logic serves filmmaking, which falls outside all of the profile's focus areas, including career automation and FinTech.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 3228,
+     "output_tokens": 300,
+     "cost_usd": 0.0059548,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "mckaywrigley/chatbot-ui",
+   "run": 2,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The repository is a general-purpose AI chat interface. The profile's AI focus area covers autonomous multi-agent systems, agent runners, coding agents and structured generation frameworks, and the README describes none of these. It does have a backend (Supabase with Postgres migrations), so it is not merely a frontend toy, but using LLMs is a technology overlap rather than agent orchestration. It also does not serve career automation, FinTech or developer productivity.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 3358,
+     "output_tokens": 318,
+     "cost_usd": 0.0061478,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "pydantic/monty",
+   "run": 3,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "Safe execution of model-written code is core infrastructure for the profile's focus on coding agents and agent runners. The README describes substantial logic of its own: a Python-subset sandbox written in Rust, with no default filesystem or network access, resource limits, snapshots, pooled workers, and Python, JavaScript and Rust packages. No exclusion applies, as it is a backend runtime with documentation, though test coverage is not shown in the excerpt. The hosted Agent Sandboxes option is tied to Pydantic Logfire, but the MIT-licensed package is described as installable on its own. The main practical limit is that it runs only a subset of Python.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3293,
+     "output_tokens": 391,
+     "cost_usd": 0.0068673,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "pingdotgg/t3code",
+   "run": 3,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "Running and supervising coding agents sits squarely in the profile's AI Agents & LLM Orchestration focus, which names agent runners and coding agents. The README describes a local server, desktop and mobile apps, remote access for approving steps, and sign-in to different agent providers, which points to real control-plane logic rather than a basic wrapper or frontend-only toy. It also links to documentation, an architecture overview and a development runbook, so the documentation exclusion does not apply. The README excerpt says nothing about test coverage, and contributions of new features are restricted to approved discussions, but neither changes the fit.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 3137,
+     "output_tokens": 370,
+     "cost_usd": 0.0066457,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "NVIDIA/NOCA",
+   "run": 3,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "Running computer-use agents, splitting planning from execution across different models and orchestrating parallel tasks in sandboxes falls squarely within the profile's focus on autonomous agents and local or cloud agent runners. The README describes real logic of its own, including target-machine controllers, tool approvals, action recording and configurable planner and executor models, with NVIDIA OpenShell supplying the sandbox, so it is more than a thin wrapper. It also documents a quickstart, a CLI reference and example experiments, and no exclusion clearly applies, although the README excerpt does not show whether there are tests. It is labelled experimental and aimed at security and agent research, so it is better suited to study and experimentation than to production use.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3376,
+     "output_tokens": 436,
+     "cost_usd": 0.0073256,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "1jehuang/jcode",
+   "run": 3,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "Running coding agents in parallel is squarely within the profile's AI Agents & LLM Orchestration area, which names coding agents and agent runners. The README points to substantial logic of its own: a shared daemon serving multiple sessions, swarm coordination, multiple provider and OAuth integrations, live updates of running sessions, and benchmarks of memory use per additional session. This is well beyond a thin wrapper, and documentation is evident. The excerpt does not show the test suite, and the performance figures are the authors' own measurements, but neither gives grounds for applying an exclusion.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3358,
+     "output_tokens": 365,
+     "cost_usd": 0.0066137999999999995,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ccch1mneyyy/dsh-Go",
+   "run": 3,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The purpose sits squarely in the profile's agent orchestration area, which names local and cloud agent runners and coding agents. The README describes substantial logic of its own, including local agent runtimes on several platforms, SSH and remote connections, custom ACP agent support, MCP server management, and a shared task board for multiple agents with per-seat permissions, so it is more than a basic wrapper. No exclusion clearly applies: there is documentation and a real backend, although the excerpt says nothing about tests. The main caveats are that the project is centered on DeepSeek Harness and bundles many consumer extras (companion room, pets, themes) unrelated to the profile's interests.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 3305,
+     "output_tokens": 405,
+     "cost_usd": 0.0070125,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ccch1mneyyy/dsh-TUI",
+   "run": 3,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "Running coding agents is squarely within the profile's AI Agents & LLM Orchestration area. The README describes substantive logic beyond a thin wrapper: a shared UI over several agent kernels and ACP backends, read-only history migration, credential handling and a plugin ecosystem. The project is rooted in the DSH engine, but its support for other agents means it is not tied to one product. It has installation, security and documentation material, so no exclusion clearly applies. This assessment rests on the README excerpt alone, and test coverage was not checked.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3362,
+     "output_tokens": 360,
+     "cost_usd": 0.006564200000000001,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "google-gemini/demolab",
+   "run": 3,
+   "expected": "maybe",
+   "verdict": "maybe",
+   "judgment": "The deep-research skill, which spawns parallel subagents to search, verify primary sources and synthesize cited reports, falls within the profile's agent orchestration focus area. The doubts are that the collection is largely design and visual guidance rather than orchestration, appears from the README to be mostly prompt-style skills with limited code of its own (the parallax skill's image pipeline and Playwright checks are an exception), and is tuned to Gemini models and Nano Banana. The README excerpt also does not show how much tested logic backs the research workflow.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3238,
+     "output_tokens": 352,
+     "cost_usd": 0.006467799999999999,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "openai/plugins",
+   "run": 3,
+   "expected": "maybe",
+   "verdict": "maybe",
+   "judgment": "Extending a coding agent falls inside the profile's AI Agents & LLM Orchestration focus, which names Codex. The doubts are that the README describes the repository as a collection of plugin examples, made up largely of manifests, skills and integration configs, and that the format is tied to one product, Codex. The README excerpt does not show how much original logic or testing the individual plugins contain, so it is mainly useful as a reference for how agent plugins are structured rather than as an orchestration system in its own right.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 2789,
+     "output_tokens": 357,
+     "cost_usd": 0.0064729,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "aquasecurity/trivy",
+   "run": 3,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "The profile's Developer Productivity & Tooling area covers CLI utilities, automated testing pipelines and developer workflow enhancers, and security scanning of code, dependencies and images is a direct part of that workflow. The repository provides a CLI with several scanners across multiple targets, plus CI, editor and Kubernetes integrations, so it has substantial logic of its own and is not a thin wrapper. No exclusion applies, since it is documented and is neither a frontend toy nor a wrapper. It could also serve the RepoRadar GitHub Actions and Python setup as a dependency, secret and misconfiguration check. The vendor's commercial upsell does not make the scanner itself dependent on that product.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3237,
+     "output_tokens": 423,
+     "cost_usd": 0.007181699999999999,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "run": 3,
+   "expected": "not-fit",
+   "verdict": "maybe",
+   "judgment": "The purpose fits the profile's Developer Productivity & Tooling area as a workflow enhancer for people building interfaces, with a design-system generator and industry-specific reasoning rules that suggest more than a basic wrapper. The doubt is that it is narrowly about visual design, and much of its value appears to be a curated catalogue of styles, palettes and rules rather than engineering depth. The README excerpt also shows no evidence of tests, and it describes this repository as the basic version alongside a premium one. It could be a useful reference for the static HTML/JS interface in the RepoRadar project, but it does not touch that project's core pipeline.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3543,
+     "output_tokens": 403,
+     "cost_usd": 0.007012299999999999,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "0x0funky/agent-sprite-forge",
+   "run": 3,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The repository's job is creating game art and browser games. That is creative content production, which falls outside the profile's focus areas of agent orchestration, career and workflow automation, FinTech, and developer productivity. It runs as agent skills for Claude Code, Codex and others, but that is packaging: the README excerpt presents it as a way to produce sprites, maps and effects, not as a framework for orchestrating agents or a general developer tool.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3235,
+     "output_tokens": 306,
+     "cost_usd": 0.0060115,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Jakubantalik/transitions.dev",
+   "run": 3,
+   "expected": "not-fit",
+   "verdict": "maybe",
+   "judgment": "The purpose falls within the profile's Developer Productivity & Tooling area as a developer workflow enhancer: the README describes a local, deterministic scanner that scores motion, proposes fixes as diffs or pull requests, and can run in CI, which suggests logic beyond a set of prompts or samples. The doubts are its narrow scope (UI transitions only), a large share that is a library of CSS and React snippets and agent skills, and some features tied to paid Pro or Business tiers. The excerpt also does not show tests, so the depth and test coverage of the scanner are unconfirmed.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3293,
+     "output_tokens": 376,
+     "cost_usd": 0.0067133,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "fastrepl/anarlog",
+   "run": 3,
+   "expected": "not-fit",
+   "verdict": "maybe",
+   "judgment": "The job is meeting note-taking, a general productivity task for any meeting participant, so it sits only at the edge of the profile's Developer Productivity & Tooling area, which centres on CLI utilities, Python systems, testing pipelines and developer workflow improvements. The specific doubt is that narrow overlap: the README lists CLI and MCP access, which could feed meeting context into developer or agent workflows, but the excerpt shows only the heading and no detail. The project appears to have real logic of its own, including local audio capture, on-device transcription options and SQLite storage across several platforms, and no exclusion clearly applies, although the excerpt does not establish the state of its tests.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3412,
+     "output_tokens": 399,
+     "cost_usd": 0.006955199999999999,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "twbs/bootstrap",
+   "run": 3,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "This is a front-end UI framework for styling and interactive components, which serves none of the profile's focus areas: AI agents, career workflow automation, financial technology, or developer productivity tooling in the sense of CLI utilities, Python systems, testing pipelines and workflow enhancers. It could make web development faster in general, and the RepoRadar UI is static HTML and JavaScript, but that overlap is in technology rather than in the job the profile is looking for.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3497,
+     "output_tokens": 308,
+     "cost_usd": 0.0060537,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Gamer92000/echo-dot-assist",
+   "run": 3,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The job here is smart-home hardware repurposing: unlocking Echo bootloaders and running a daemon that exposes each device to Home Assistant as a voice satellite. This falls outside the profile's focus areas. It is not AI agent or LLM orchestration, career operations, financial technology, or developer productivity tooling. The README says the code was written with Claude, but that describes how it was built and does not change what it does. The work appears to involve real device-level logic, so the verdict rests on relevance rather than on any judgment that it is a thin wrapper.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3433,
+     "output_tokens": 337,
+     "cost_usd": 0.0063413,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "armanlife/arman-vpn-client",
+   "run": 3,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The job here is consumer VPN access and getting around network blocking, which falls outside all of the profile's focus areas: AI agents, career workflow automation, FinTech and wealth systems, and developer productivity. The web panel, terminal management, Docker image and install script are ways of packaging and running the VPN, not developer tooling. The README describes substantial client features, but that technical overlap does not bring the purpose into scope.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3405,
+     "output_tokens": 312,
+     "cost_usd": 0.0060845,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "debpalash/VoiceStudio",
+   "run": 3,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The repository is a voice and audio production studio covering voice cloning, dubbing, transcription, narration and music generation, which is outside every focus area in the profile. It offers a local API, MCP access, batch jobs and watch folders, but these are ways to connect to and automate the audio features. They don't make it an agent orchestration, career workflow, financial technology or developer productivity tool. The exclusions are not the deciding factor here; the purpose itself does not match.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3169,
+     "output_tokens": 309,
+     "cost_usd": 0.0060349,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "google/GNM",
+   "run": 3,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The repository serves 3D human modelling and reconstruction for computer vision and graphics, which falls outside all of the profile's focus areas: agents and LLM orchestration, career workflows, financial technology and developer tooling. It appears to be a substantive library with NumPy, JAX, PyTorch and TensorFlow backends, but the Python stack and generative AI mentions are only technical overlap, not a match in purpose.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3301,
+     "output_tokens": 300,
+     "cost_usd": 0.0059540999999999995,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "commaai/openpilot",
+   "run": 3,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The repository serves in-car driver assistance and robotics, which falls outside all of the profile's focus areas: AI agents and LLM orchestration, career operations and workflow automation, fintech and wealth systems, and developer productivity tooling. It is a substantial system with its own logic and documented safety and testing practices, so no exclusion is the issue. Any overlap through Python or AI technology is incidental to a purpose the profile does not cover.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3196,
+     "output_tokens": 299,
+     "cost_usd": 0.0059376,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "qbittorrent/qBittorrent",
+   "run": 3,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "Peer-to-peer file sharing falls outside every focus area in the profile: it is not AI agent orchestration, career or workflow automation, financial technology, or developer tooling. It is an end-user application written in C++/Qt on top of libtorrent, so it has real engineering behind it, but it does not serve the profile's interests or the RepoRadar pipeline.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 2916,
+     "output_tokens": 277,
+     "cost_usd": 0.0056936,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "srbhr/Resume-Matcher",
+   "run": 3,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The purpose sits squarely in the profile's Career-Ops & Workflow Automation area, covering application pipelines and technical interview preparation. The README describes logic beyond a thin LLM wrapper: a FastAPI backend with SQLite storage, deterministic ATS scoring and PDF text-extraction checks that make no model call, prompts constrained against inventing experience, multiple export templates, support for local or remote models, and an MCP server that lets coding agents drive it. It is not a frontend-only toy and is documented, so no exclusion clearly applies. Test coverage is not shown in the excerpt and was not verified.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3680,
+     "output_tokens": 387,
+     "cost_usd": 0.006866000000000001,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "dottxt-ai/outlines",
+   "run": 3,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The profile names structured generation frameworks under AI Agents & LLM Orchestration, and this library does exactly that job. It enforces types, Pydantic models and other constraints while the model generates, rather than repairing output afterwards, and works across backends such as Transformers, OpenAI, Ollama and vLLM. That is substantive logic rather than a thin wrapper, and the README shows installation and usage documentation, so no exclusion appears to apply. The excerpt does not show the test setup. One practical limit for RepoRadar is that its LLM step runs through headless Claude Code with structured output, and the excerpt does not show support for that route, so the value lies mainly in the focus area rather than as a direct drop-in.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3268,
+     "output_tokens": 407,
+     "cost_usd": 0.007024800000000001,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "rendercv/rendercv",
+   "run": 3,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "Resume generation is part of the application pipeline covered by the profile's Career-Ops focus area, and a text-based, scriptable CV source suits automated tailoring and versioning of application documents. The README describes strict validation, a JSON Schema, detailed design options and multi-language support, which points to real logic beyond a thin wrapper, and the project is documented and published as a Python package. The scope is limited to producing documents, not discovery or candidate tracking, but that is a core step in an application workflow. Test coverage could not be confirmed from the README excerpt, though no exclusion clearly applies.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 654,
+     "cache_read_input_tokens": 3392,
+     "output_tokens": 357,
+     "cost_usd": 0.006529200000000001,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "eslint/eslint",
+   "run": 3,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "Linting is squarely a developer workflow enhancer, which places it inside the profile's Developer Productivity & Tooling focus area. It has substantial logic of its own, including AST-based rule evaluation, a runtime plugin architecture and a configurable CLI, and the README documents installation, configuration and versioning, so no exclusion clearly applies. It targets JavaScript rather than the Python side of the profile's stack, although the stack does include a static HTML/JS UI with Node unit tests.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 3495,
+     "output_tokens": 336,
+     "cost_usd": 0.0063415,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Leonxlnx/cinetic",
+   "run": 3,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The job here is video and motion design production, which falls outside the profile's focus areas of agent orchestration, career and workflow automation, FinTech, and developer productivity tooling. It is delivered as a skill and plugin for coding agents and bundles local Python and FFmpeg rendering tools, but that is packaging and technology overlap: it does not orchestrate agents or improve development workflows. The README suggests substantive material, including a timing editor and a Remotion kit, so the verdict rests on purpose rather than on an exclusion.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3228,
+     "output_tokens": 342,
+     "cost_usd": 0.006370800000000001,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "mckaywrigley/chatbot-ui",
+   "run": 3,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The repository is a general-purpose chat interface for talking to models. The profile's AI focus is on multi-agent systems, agent runners, coding agents and structured generation frameworks, and the README describes none of these. It does have backend substance, including Supabase persistence, migrations and auth, so it is not merely a frontend toy. Using LLMs is still only a technology overlap, and a chat app does not serve the career, FinTech or developer-tooling areas either. The README also says a larger update is still on the way, though that does not drive the verdict.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 3358,
+     "output_tokens": 339,
+     "cost_usd": 0.0063578,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "pydantic/monty",
+   "run": 4,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "Running model-written code safely is a core need of agent runners and coding agents, so the purpose sits squarely within the profile's AI Agents & LLM Orchestration focus. The project has substantial logic of its own, described as a Rust-implemented Python sandbox with resource limits, snapshots, host-function bridging and bindings for Python, JavaScript and Rust, so it is not a thin wrapper and no exclusion applies. The README points to documentation on the security model and limitations; it runs only a subset of Python, which is worth checking before adoption, and a hosted version is tied to Pydantic Logfire, though the open-source package is MIT licensed and installable on its own.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3293,
+     "output_tokens": 396,
+     "cost_usd": 0.0069172999999999995,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "pingdotgg/t3code",
+   "run": 4,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "A control plane for coding agents falls squarely within the profile's AI Agents & LLM Orchestration area, which names agent runners and coding agents. The README describes a local server that runs agents, a web app, desktop and mobile clients, remote access and multiple provider sign-ins, which points to substantive logic beyond a basic wrapper or a frontend-only app. It also links to an architecture overview, a development runbook and contribution guidance, so the documentation exclusion does not apply. The README excerpt does not show test coverage, but nothing in it indicates the project is untested or incomplete.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 3137,
+     "output_tokens": 368,
+     "cost_usd": 0.0066257,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "NVIDIA/NOCA",
+   "run": 4,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The purpose sits squarely in the profile's AI Agents & LLM Orchestration area: running agents on separate target machines, in parallel, with separately configurable planning and execution models and recorded traces for inspection. The README describes real system logic, including its own agent and experiment tooling, sandboxing through NVIDIA OpenShell, and target-side controllers, so this is not a basic wrapper. The project calls itself an experimental research toolkit and requires a sandbox plus a separate target machine, so it is better suited to study and experimentation than to dropping into an existing pipeline. The README points to documentation and repeatable examples; test coverage was not visible in the excerpt, but nothing shown indicates that an exclusion applies.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3376,
+     "output_tokens": 425,
+     "cost_usd": 0.0072115999999999994,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "1jehuang/jcode",
+   "run": 4,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "Coding agents and local agent runners are named directly in the profile's AI Agents & LLM Orchestration area, and this project is both. The README describes substantive engineering of its own, including a shared daemon for parallel sessions, measured per-session memory costs, a swarm feature, multiple providers and self-development with live updates of running sessions, so it is not a thin wrapper and not a frontend-only toy. Only the opening of the README and later headings were available, so test coverage was not verified, though the documented installation, update channels and benchmarks give no reason to apply the incomplete-repository exclusion. The performance figures are the authors' own measurements and have not been independently checked.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3358,
+     "output_tokens": 387,
+     "cost_usd": 0.006833799999999999,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ccch1mneyyy/dsh-Go",
+   "run": 4,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The purpose falls squarely within the profile's agents and orchestration focus, which names agent runners and coding agents. The README describes substantial logic beyond a thin wrapper: bundled local runtimes across several platforms, SSH and remote connections, custom ACP agent support, MCP server management, and multi-agent rooms with a shared task board, per-seat permissions and a command approval queue. It has documentation, including a user guide and architecture notes, though the excerpt does not show test coverage. Companion, pet and theme features add consumer-oriented breadth that is peripheral to the profile, and the client is community-built with DeepSeek Harness at its center, but support for many other agents means it is not tied to one product.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 3305,
+     "output_tokens": 433,
+     "cost_usd": 0.0072925,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ccch1mneyyy/dsh-TUI",
+   "run": 4,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The repository falls within the profile's AI Agents & LLM Orchestration focus, which names coding agents and local agent runners. The README describes substantive logic beyond a thin wrapper: one shared UI over several coding kernels and ACP agents, kernel switching, read-only history migration, host credential handling and session branching. It is built around DSH as its base engine, but support for other agents means it is not tied to a single product. Neither the frontend-only nor the thin-wrapper exclusion clearly applies, and there is documentation. The README excerpt does not show test coverage, and the default Windows profile runs with full access and no approval prompts, which is worth tightening before any trial.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 3362,
+     "output_tokens": 408,
+     "cost_usd": 0.0070482,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "google-gemini/demolab",
+   "run": 4,
+   "expected": "maybe",
+   "verdict": "maybe",
+   "judgment": "The profile's AI Agents & LLM Orchestration area covers coding agents, and part of this library fits it: the deep-research skill orchestrates parallel subagents that verify sources and synthesize cited reports. The doubts are that the library is a set of agent skills rather than a runner or framework, much of it targets frontend design and visual storytelling, which sits outside the focus areas, and several skills are tuned to Gemini and Nano Banana models. The README excerpt mentions Playwright QA and blind evaluations, but it does not show how much executable logic or testing the repository holds beyond skill instructions.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3238,
+     "output_tokens": 384,
+     "cost_usd": 0.006791800000000001,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "openai/plugins",
+   "run": 4,
+   "expected": "maybe",
+   "verdict": "maybe",
+   "judgment": "Extending a coding agent such as Codex falls inside the profile's AI Agents & LLM Orchestration focus. The doubt is that the repository is described as a collection of plugin examples, organized around manifests, skills and connector configuration and tied to one product, Codex. The README excerpt shows no orchestration engine or runner of its own and does not describe tests, so how much custom logic the individual plugins contain is unclear. It is mainly useful as a reference for how agent plugins are structured.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 2789,
+     "output_tokens": 351,
+     "cost_usd": 0.0064129,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "aquasecurity/trivy",
+   "run": 4,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "The purpose falls within the profile's Developer Productivity & Tooling area: a command-line scanner that automates security checks on code and build artifacts, and can run in CI pipelines such as GitHub Actions, one of the platforms in the profile's stack. It has substantial logic of its own, with several scanner types applied across several kinds of target, so the wrapper and frontend-only exclusions do not apply. The README points to full documentation, so it is not an undocumented project, although the excerpt says nothing about its tests. The focus is security scanning rather than Python performance, but it remains a developer workflow enhancer.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3237,
+     "output_tokens": 391,
+     "cost_usd": 0.0068617,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "run": 4,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The purpose is UI/UX design intelligence for building interfaces, which falls outside the profile's focus areas of agent orchestration, career workflows, FinTech and developer productivity as defined by CLI utilities, Python systems, testing pipelines and workflow enhancers. Delivery as an agent skill with a CLI installer is packaging and does not make it agent orchestration. The README describes a reasoning engine with industry-specific rules, so this is not dismissed as a thin wrapper; the mismatch is one of subject. It could be of incidental use for styling a static dashboard such as the RepoRadar UI, but that does not move its purpose into a focus area.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3543,
+     "output_tokens": 394,
+     "cost_usd": 0.006922299999999999,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "0x0funky/agent-sprite-forge",
+   "run": 4,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The job here is producing 2D game art and games, which is outside all four focus areas in the profile. It runs through coding agents such as Claude Code and Codex, and the README describes one model directing others, but that is packaging and production method. It does not offer agent orchestration, runners or structured generation as something to build on. Nor does it serve career workflows, FinTech or general developer productivity. This assessment rests on the opening of the README and its section headings, not on the code.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 654,
+     "cache_read_input_tokens": 3235,
+     "output_tokens": 304,
+     "cost_usd": 0.0059835,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Jakubantalik/transitions.dev",
+   "run": 4,
+   "expected": "not-fit",
+   "verdict": "maybe",
+   "judgment": "The purpose falls within the profile's Developer Productivity & Tooling area as a workflow enhancer: the README describes a local, deterministic scanner that scores motion, proposes diffs or pull requests, and can run as a CI check, which indicates logic beyond a set of prompts or a frontend toy. The specific doubt is narrow scope: it addresses only UI animation, much of the offering is a transition library and agent skills, and some parts (Pro transitions, revamp mode, MCP access) are tied to paid tiers. The README excerpt also does not show whether the scanner is tested.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 3293,
+     "output_tokens": 374,
+     "cost_usd": 0.0067013,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "fastrepl/anarlog",
+   "run": 4,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The job here is meeting note-taking for general knowledge work, which falls outside the profile's focus areas. It is not agent orchestration, career or interview workflow automation, financial technology or developer tooling. The CLI and MCP interfaces listed in the README headings, and the use of LLMs and on-device transcription, are packaging and technology overlap rather than a change of purpose. Meeting notes could incidentally serve interview preparation, but the README excerpt presents no feature aimed at that.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 654,
+     "cache_read_input_tokens": 3412,
+     "output_tokens": 324,
+     "cost_usd": 0.0062012000000000005,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "twbs/bootstrap",
+   "run": 4,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "A front-end styling and component framework falls outside the profile's focus areas: it does not address agent orchestration, career workflow automation or financial systems. The Developer Productivity & Tooling area covers CLI utilities, high-performance Python systems, testing pipelines and workflow enhancers, and a UI framework for web pages is none of these, even though it speeds up front-end work. The profile's active project uses a static HTML/JS interface, but that technology overlap does not place this purpose inside a focus area.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 653,
+     "cache_read_input_tokens": 3497,
+     "output_tokens": 316,
+     "cost_usd": 0.0061256999999999995,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Gamer92000/echo-dot-assist",
+   "run": 4,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The repository is a smart-home and device-hacking project: it unlocks Echo hardware and runs a daemon that exposes each device to Home Assistant over ESPHome. It appears to have substantial logic of its own, but that job falls outside the profile's focus areas. It does not build or orchestrate AI agents, support career or application workflows, serve financial systems, or improve developer workflows. Being written with an AI coding assistant and involving voice hardware does not change what the project is for.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3433,
+     "output_tokens": 316,
+     "cost_usd": 0.0061273,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "armanlife/arman-vpn-client",
+   "run": 4,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "A consumer VPN and censorship-circumvention client falls outside every focus area in the profile: it does not involve AI agents or LLM orchestration, career workflows, FinTech or wealth systems, or developer productivity tooling. The web panel, terminal management and Docker image are deployment options for the VPN and do not make it a developer tool.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3405,
+     "output_tokens": 280,
+     "cost_usd": 0.0057645,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "debpalash/VoiceStudio",
+   "run": 4,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The repository's job is voice and audio content production: cloning, dubbing, narration, transcription and music generation. None of the profile's focus areas covers this. The local API, MCP access, watch folders and reusable recipes let agents or automated workflows drive it, but they are ways of accessing an audio studio and do not make it an agent orchestration system or a developer productivity tool. The dictation widget is one feature of a media application. No exclusion is needed to reach this verdict, since the purpose itself falls outside the profile.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3169,
+     "output_tokens": 329,
+     "cost_usd": 0.0062349,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "google/GNM",
+   "run": 4,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The repository does 3D human shape modelling and monocular face fitting for computer vision and graphics, which is outside all of the profile's focus areas: agent orchestration, career workflow automation, FinTech, and developer productivity. Its Python implementation and multi-framework backends for NumPy, JAX, PyTorch and TensorFlow overlap with the profile's technology interests, and it appears to have substantial logic of its own, but that does not bring its purpose into scope.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3301,
+     "output_tokens": 316,
+     "cost_usd": 0.0061181,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "commaai/openpilot",
+   "run": 4,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The job here is in-vehicle driver assistance and robotics, which falls outside all of the profile's focus areas: it is not LLM agent orchestration, career workflow automation, financial technology or developer tooling. The overlap with the profile is only in technology, such as autonomy and a repository that welcomes development contributions, and that does not move its purpose into any focus area.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3196,
+     "output_tokens": 270,
+     "cost_usd": 0.0056436,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "qbittorrent/qBittorrent",
+   "run": 4,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "Peer-to-peer file transfer falls outside all of the profile's focus areas: it does not involve AI agents, career or workflow automation, financial technology, or developer tooling. It is an established C++/Qt application built on libtorrent, so it has real logic of its own, but the C++ codebase and end-user purpose also have little overlap with the RepoRadar Python pipeline and static web UI.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 2916,
+     "output_tokens": 279,
+     "cost_usd": 0.0057056,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "srbhr/Resume-Matcher",
+   "run": 4,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The purpose sits squarely in the profile's Career-Ops & Workflow Automation area: it serves the application pipeline and interview preparation. The README describes real logic beyond prompting an LLM, including ATS scoring and parse checks in plain code, a tailoring queue, PDF template rendering, support for local and remote models, and an MCP server that lets coding agents drive it. It is not a basic wrapper or a frontend-only toy, since it has a FastAPI backend and a database, and it is documented. The README excerpt does not show the state of its tests, but nothing indicates an exclusion applies.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3680,
+     "output_tokens": 377,
+     "cost_usd": 0.0067659999999999994,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "dottxt-ai/outlines",
+   "run": 4,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "Structured generation frameworks are named explicitly in the profile's AI Agents & LLM Orchestration area, and this library does that job at generation time instead of repairing bad output afterwards. It has substantive logic of its own, since it enforces Python types, Pydantic models and grammars across several model backends, so it is not a basic wrapper. The README shows documentation and a clear Python API. It does not show the test suite, but nothing indicates that an exclusion applies. It could also be relevant to pipelines that depend on structured LLM output, such as the profile's RepoRadar judge step, though that step currently uses headless Claude Code, and the README excerpt does not show support for that route.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3268,
+     "output_tokens": 394,
+     "cost_usd": 0.0068908,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "rendercv/rendercv",
+   "run": 4,
+   "expected": "maybe",
+   "verdict": "maybe",
+   "judgment": "Producing resumes is part of the application pipeline that the profile's Career-Ops focus covers, and the project shows logic of its own: a YAML schema, strict validation, a configurable typography and theme system, multi-language support and a CLI that fits scripted workflows. The specific doubt is narrow scope. It only renders documents and, going by the README excerpt, does not handle talent discovery, candidate tracking, application management or interview preparation. Its value to the profile would be as a building block in a larger pipeline, such as generating tailored resume variants from structured data. No exclusion applies, since it is documented, published as a package and has backend rendering logic; the excerpt does not show its test coverage.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3392,
+     "output_tokens": 394,
+     "cost_usd": 0.006907199999999999,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "eslint/eslint",
+   "run": 4,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "Static code analysis is squarely within the profile's Developer Productivity & Tooling focus, which covers CLI utilities and developer workflow enhancers. It has substantial logic of its own, including AST-based rule evaluation and a runtime plugin system, and it is documented. No exclusion applies: it is not a thin wrapper or a frontend-only toy. It is a JavaScript tool rather than a Python one, so it matters to the profile mainly as workflow tooling, for example for linting a static HTML/JS interface like the one in RepoRadar.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3495,
+     "output_tokens": 355,
+     "cost_usd": 0.0065235,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Leonxlnx/cinetic",
+   "run": 4,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The job here is video and motion design production, which falls outside the profile's focus areas of agent orchestration, career workflow automation, FinTech and developer productivity tooling. It is packaged as a skill and plugin for Codex and Claude Code and ships Python and FFmpeg-based local tools, but that is packaging and implementation overlap: it does not orchestrate agents or improve development workflows, it helps an agent make films.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3228,
+     "output_tokens": 307,
+     "cost_usd": 0.0060208,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "mckaywrigley/chatbot-ui",
+   "run": 4,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The job here is general-purpose AI chat for end users. The profile's AI focus area covers autonomous multi-agent systems, agent runners, coding agents and structured generation frameworks, and the README describes none of these. Using LLMs and supporting local models is a technology overlap rather than agent orchestration. It also does not serve career workflows, FinTech or developer productivity. The app does have a backend, with Supabase storage and migrations, so it is not dismissed as a frontend-only toy. It is simply outside the profile's focus areas.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3358,
+     "output_tokens": 341,
+     "cost_usd": 0.0063698,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "pydantic/monty",
+   "run": 5,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "Safely executing model-written code is core infrastructure for coding agents and agent runners, which places it squarely in the profile's AI Agents & LLM Orchestration area. The README describes a Rust implementation of a sandboxed Python subset with host-function calls, resource limits, snapshots and bindings for Python, JavaScript and Rust, which is substantial logic rather than a wrapper. It also points to documentation covering the security model and limitations. A hosted version is tied to Pydantic Logfire, but the MIT-licensed package is offered for standalone use, so no exclusion applies. Anyone adopting it should check that the supported Python subset covers the intended workloads.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 654,
+     "cache_read_input_tokens": 3293,
+     "output_tokens": 395,
+     "cost_usd": 0.006899300000000001,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "pingdotgg/t3code",
+   "run": 5,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The purpose sits squarely in the profile's AI Agents & LLM Orchestration area, which names local and cloud agent runners and coding agents. Going by the README, this is more than a thin wrapper or a frontend-only app: it runs a local server, ships desktop and mobile clients, supports remote access and approval of agent steps, and signs in to agent providers, with an architecture overview and development runbook referenced. No exclusion clearly applies. The README excerpt does not show test coverage, but the documentation and contribution process give no sign of an incomplete project. The source is MIT-licensed, while names and branding are reserved, which matters only for forks or redistribution.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3137,
+     "output_tokens": 394,
+     "cost_usd": 0.0068777,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "NVIDIA/NOCA",
+   "run": 5,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The purpose sits squarely in the profile's AI Agents & LLM Orchestration area: it is an agent runner that separates planning from execution models, drives computer-use agents across isolated machines, runs experiments in parallel and records actions for inspection. The README describes substantive machinery of its own, including target-machine controllers, tool approvals, credential separation and sandboxing built on NVIDIA OpenShell, plus documentation and repeatable examples, so it is not a thin wrapper and no exclusion clearly applies. It is labelled experimental and research-oriented, and running it appears to need OpenShell and separate target machines, so it is more of an infrastructure and evaluation toolkit than a drop-in tool. The README excerpt does not show the state of its tests.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3376,
+     "output_tokens": 448,
+     "cost_usd": 0.0074456,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "1jehuang/jcode",
+   "run": 5,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The purpose sits squarely within the profile's AI Agents & LLM Orchestration area, which names coding agents and agent runners. The README describes substantive logic of its own, including a shared daemon serving multiple sessions, multi-agent \"Swarm\" support, multiple model providers, live updates of running sessions and video input. It also documents memory benchmarks with a stated method, though these are the authors' own figures and were not independently verified. None of the exclusions clearly applies: this is not a thin wrapper or a frontend-only toy, and it is documented. The README excerpt does not show the state of the test suite.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3358,
+     "output_tokens": 368,
+     "cost_usd": 0.0066398,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ccch1mneyyy/dsh-Go",
+   "run": 5,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The purpose falls squarely within the profile's AI agents and LLM orchestration area: it covers running agents locally or remotely, switching between them in one interface, and a shared task board with per-seat permissions for multi-agent work across devices. The README describes substantial logic beyond a thin wrapper, including bundled runtimes on several platforms, SSH and ACP connectivity, an encrypted LAN gateway and MCP server management, so no exclusion clearly applies. It presents itself as a community client centred on DeepSeek Harness but supports other agents too. Companion, pet and theme features add breadth unrelated to the profile, and only the README was reviewed, so test coverage and implementation quality are unverified.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3305,
+     "output_tokens": 430,
+     "cost_usd": 0.007258499999999999,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ccch1mneyyy/dsh-TUI",
+   "run": 5,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The purpose sits inside the profile's AI agents focus, which names coding agents and local agent runners. The README describes logic well beyond a basic wrapper: multiple agent kernels behind a shared UI, ACP agent support with capability-dependent features, history import and a plugin ecosystem. The main caveat is that it grew around the DSH (DeepSeek Harness) engine, which the CLI install includes and whose upgrades affect it, though support for Claude, Codex and ACP agents keeps it from being tied to one product. Only the README excerpt was assessed, so test coverage was not verified; documentation is evidently present.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3362,
+     "output_tokens": 400,
+     "cost_usd": 0.0069602,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "google-gemini/demolab",
+   "run": 5,
+   "expected": "maybe",
+   "verdict": "maybe",
+   "judgment": "The deep-research skill, which spawns parallel subagents to search, verify sources and synthesize cited reports, falls within the profile's agent orchestration focus, and coding-agent craft is relevant there. The doubts are narrow scope and reliance on prompt guidance: most of the listed skills concern frontend design and visuals, which fall outside the focus areas. The library also appears tuned to Gemini 4 and Nano Banana 3 models, even though installation covers several agents. The README excerpt does not show how much real code or testing sits behind the skills. It mentions Playwright QA and a Node.js image pipeline for the parallax skill, but the evaluation claims are the authors' own.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3238,
+     "output_tokens": 409,
+     "cost_usd": 0.007041799999999999,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "openai/plugins",
+   "run": 5,
+   "expected": "maybe",
+   "verdict": "maybe",
+   "judgment": "Extending a coding agent falls within the profile's agent focus area, which names Codex, and the collection shows how manifests, skills, MCP configs, hooks and agents can be packaged together. The doubt is that the README describes it as a set of plugin examples tied to one product, apparently built largely from skills, configuration and integration bundles, with little evidence of orchestration logic of its own. The README excerpt also says nothing about tests, so it is better treated as a reference for plugin structure than as an agent system.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 2789,
+     "output_tokens": 361,
+     "cost_usd": 0.0065209,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "aquasecurity/trivy",
+   "run": 5,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "Security scanning of code, dependencies and images is a developer workflow enhancer that runs from a CLI and plugs into automated pipelines such as GitHub Actions, which places it within the profile's Developer Productivity & Tooling focus. It has substantial logic of its own, with several scanner types across multiple target types, rather than wrapping a single service. The README points to full documentation and none of the exclusion criteria clearly applies, although the excerpt does not itself describe the test suite. It could also be applied to a Python and GitHub Actions project like RepoRadar, for example to check dependencies and leaked secrets.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 3237,
+     "output_tokens": 393,
+     "cost_usd": 0.0068857,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "run": 5,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The job here is UI/UX design guidance: choosing styles, palettes, fonts and page patterns for interfaces. The profile's focus areas cover agent orchestration, career workflow automation, wealth systems, and developer productivity in the sense of CLI utilities, Python systems, testing pipelines and workflow enhancers. Delivery as an agent skill with an installer CLI is packaging and does not make it agent orchestration or a developer tooling project. The README describes a reasoning engine with industry-specific rules, so it appears to have logic beyond a bare wrapper, but that logic serves visual design, which is outside the profile.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3543,
+     "output_tokens": 397,
+     "cost_usd": 0.0069523,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "0x0funky/agent-sprite-forge",
+   "run": 5,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The purpose is generating 2D game assets and browser games, which falls outside every focus area in the profile. It is packaged as skills for Claude Code, Codex and other coding agents, but that overlap with the AI Agents area is only packaging: the job is game art production, not agent orchestration, agent running or structured generation frameworks. It also does not serve career workflows, FinTech or developer tooling.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 3235,
+     "output_tokens": 288,
+     "cost_usd": 0.0058355,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Jakubantalik/transitions.dev",
+   "run": 5,
+   "expected": "not-fit",
+   "verdict": "maybe",
+   "judgment": "The purpose falls within the profile's developer workflow enhancers: the README describes a local, deterministic scanner that scores motion, proposes diffs or pull requests and can check pull requests in CI, which is more than a set of snippets. The doubt is narrow scope: it covers only UI animation polish, and much of it is a transition library and agent skills, with some features reserved for paid tiers. The library is frontend-oriented, though the scanner gives it utility beyond a frontend toy. This assessment rests on a README excerpt, so the scanner's depth and test coverage are unverified.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 654,
+     "cache_read_input_tokens": 3293,
+     "output_tokens": 372,
+     "cost_usd": 0.0066692999999999995,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "fastrepl/anarlog",
+   "run": 5,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The job here is meeting note-taking: capturing audio, transcribing it and storing notes locally. None of the profile's focus areas covers that. It is not agent or LLM orchestration, career or application workflow automation, wealth or payments technology, or developer tooling. The README's local transcription, choice of AI providers and CLI and MCP section are technology and packaging overlaps, and they do not make this a tool for running agents or improving developer workflows. It appears to be a substantial application rather than a thin wrapper, so the verdict rests on purpose, not on any exclusion.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 3412,
+     "output_tokens": 347,
+     "cost_usd": 0.0064432000000000005,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "twbs/bootstrap",
+   "run": 5,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "This is a general front-end CSS and JavaScript framework, which serves none of the profile's focus areas: AI agents, career workflow automation, FinTech, or developer productivity in the sense the profile describes (CLI utilities, Python systems, testing pipelines and workflow enhancers). It could make web development faster, including for a static UI, but the job it does is interface styling and components, and it offers no backend utility or API depth of the kind the profile looks for.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3497,
+     "output_tokens": 303,
+     "cost_usd": 0.0060076999999999995,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Gamer92000/echo-dot-assist",
+   "run": 5,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The purpose is smart-home hardware repurposing: unlocking Echo bootloaders, flashing the system partition and connecting the devices to Home Assistant for voice control. This falls outside the profile's focus areas of agent orchestration, career workflow automation, fintech and developer productivity tooling. A voice satellite is not an agent runner or LLM orchestration framework, and the README's statement that the code was written by an AI concerns how it was built, not what it does. The project appears to involve real device-level engineering, but that does not bring it into any focus area.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 3433,
+     "output_tokens": 350,
+     "cost_usd": 0.0064753,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "armanlife/arman-vpn-client",
+   "run": 5,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "A consumer VPN client for network privacy and censorship circumvention falls outside all of the profile's focus areas. It does not address AI agents or LLM orchestration, career or application workflows, financial technology, or developer productivity. The Linux terminal management, Docker image and web panel are ways of deploying the VPN and do not turn it into developer tooling. Cross-platform support and connection features may involve real engineering, but that does not bring the purpose within the profile.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 3405,
+     "output_tokens": 316,
+     "cost_usd": 0.0061325,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "debpalash/VoiceStudio",
+   "run": 5,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The repository's job is voice and audio production, which falls outside all of the profile's focus areas. It offers a local API, MCP access, watch folders and reusable recipes, but these are ways to connect to and automate an audio studio and do not make it agent orchestration or developer tooling. Dictation can help personal productivity, but it is one feature of a media creation app rather than a developer workflow enhancer.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3169,
+     "output_tokens": 291,
+     "cost_usd": 0.0058549000000000006,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "google/GNM",
+   "run": 5,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The repository is a 3D human modelling and computer vision library for representing and reconstructing human geometry, which serves none of the profile's focus areas: agent orchestration, career workflow automation, FinTech, or developer productivity tooling. It appears to contain substantial logic of its own, with NumPy, JAX, PyTorch and TensorFlow backends, but Python and multi-framework support are technology overlap only. The use of three.js in the profile's RepoRadar UI does not make 3D human modelling an area of interest.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3301,
+     "output_tokens": 332,
+     "cost_usd": 0.0062781,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "commaai/openpilot",
+   "run": 5,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The repository serves in-car driver assistance and robotics, which falls outside every focus area in the profile: it does not orchestrate AI agents or LLMs, automate career workflows, handle financial technology, or provide general developer productivity tooling. Its testing, safety material and Python-adjacent tooling may overlap with the profile technically, but that overlap does not change what it does for its users. No exclusion criterion is the reason for this verdict; the purpose is simply out of scope.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 3196,
+     "output_tokens": 309,
+     "cost_usd": 0.0060416,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "qbittorrent/qBittorrent",
+   "run": 5,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "This is a C++/Qt BitTorrent client, an end-user file-transfer application. That job falls outside all of the profile's focus areas: it does not involve AI agents or LLM orchestration, career or hiring workflows, financial technology, or developer productivity tooling. Being an established software project with its own codebase does not bring it into scope, and its stack has no particular overlap with the RepoRadar pipeline.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 654,
+     "cache_read_input_tokens": 2916,
+     "output_tokens": 292,
+     "cost_usd": 0.005831599999999999,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "srbhr/Resume-Matcher",
+   "run": 5,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "Tailoring applications and preparing for interviews fall squarely within the profile's Career-Ops & Workflow Automation area, which names application pipelines and technical interview preparation. The README describes logic beyond a model wrapper: a FastAPI and SQLite backend, ATS scoring and parse checks written in plain code with no LLM call, a tailoring queue, template rendering to PDF, and an MCP server that lets coding agents drive it. No exclusion clearly applies, since it has a real backend and documentation. The README excerpt does not show its test coverage.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3680,
+     "output_tokens": 356,
+     "cost_usd": 0.006552,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "dottxt-ai/outlines",
+   "run": 5,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "Structured generation frameworks are named explicitly in the profile's AI Agents & LLM Orchestration focus area, and this library addresses that job directly. It enforces types, Pydantic models and literal choices during generation rather than repairing output afterwards, which is real logic well beyond a basic wrapper, and it works with backends such as Transformers, Ollama, vLLM and OpenAI. The README documents installation and usage, and no exclusion clearly applies, though test coverage is not visible in the excerpt. One practical limit is that the profile's RepoRadar pipeline already gets structured output through headless Claude Code, so the library is relevant to the focus area more than as an immediate addition to that pipeline.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3268,
+     "output_tokens": 407,
+     "cost_usd": 0.007020800000000001,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "rendercv/rendercv",
+   "run": 5,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "Producing resumes is part of the application pipeline covered by the profile's Career-Ops & Workflow Automation area, and a text-based, scriptable CV source suits automated tailoring and version control. The README describes real logic beyond a wrapper, including a YAML schema with strict validation, themes with detailed design controls, multi-language support and a render CLI. No exclusion applies: it is not a frontend-only toy and it has documentation, although test coverage is not shown in the excerpt. Its scope is document generation only, not candidate tracking or talent discovery.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3392,
+     "output_tokens": 353,
+     "cost_usd": 0.0064972,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "eslint/eslint",
+   "run": 5,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "Linting is a core developer workflow tool, which places it squarely inside the profile's Developer Productivity & Tooling focus area. It has substantial logic of its own, with AST-based rule evaluation and a fully pluggable rule system, and the README documents installation, configuration and versioning, so no exclusion applies. The profile's stack is mainly Python, but it also includes a static HTML/JS UI with Node unit tests, where a JavaScript linter could apply directly.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3495,
+     "output_tokens": 318,
+     "cost_usd": 0.006153499999999999,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "Leonxlnx/cinetic",
+   "run": 5,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The job here is creative video production. Delivery as a skill and plugin for coding agents is packaging and does not make it agent orchestration, developer productivity tooling or workflow automation in the sense the profile means, and it has no connection to career operations or FinTech. The README describes local tooling, including Python rendering, audio and review tools and a timing editor, so this is not dismissed as an empty wrapper. Its purpose simply falls outside the profile's focus areas.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3228,
+     "output_tokens": 323,
+     "cost_usd": 0.0061768,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "mckaywrigley/chatbot-ui",
+   "run": 5,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The repository is a general-purpose chat interface for language models. It shares LLM technology with the profile's AI Agents & LLM Orchestration area, but the README describes no autonomous or multi-agent behaviour, agent running, coding-agent capability or structured generation, so its purpose falls outside that area and the other focus areas. It does have a backend (Supabase persistence, migrations and local model support), so the frontend-only exclusion is not the reason; the mismatch is one of purpose. The README also shows no testing information, though that alone does not establish that tests are absent.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3358,
+     "output_tokens": 362,
+     "cost_usd": 0.006583800000000001,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  }
+ ]
+}

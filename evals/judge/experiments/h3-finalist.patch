@@ -1,0 +1,107 @@
+diff --git a/src/judge.py b/src/judge.py
+index 8599699..e65f209 100644
+--- a/src/judge.py
++++ b/src/judge.py
+@@ -35,36 +35,51 @@ class Verdict(TypedDict):
+ # Response contract
+ # --------------------------------------------------------------------------- #
+ 
+-_VERDICTS = ("fit", "maybe", "not-fit")
+ _MAX_PARALLEL_CALLS = 4
+ _README_CHARS = 4000
+ _NO_FOCUS = "none"
+ 
++# The model answers these questions; ``_verdict`` turns the answers into a verdict.
++_COVERAGE = ("named", "slice", "outside")
++_CONTENT = ("software", "collection", "unclear")
++_EXCLUDED = ("yes", "no")
++
+ 
+ def _response_schema(profile_labels: list[str]) -> dict:
+     """JSON Schema for one answer, in the order the model should reason."""
+     focus: dict = {"type": "string"}
+     if profile_labels:
+         focus["enum"] = [*dict.fromkeys(profile_labels), _NO_FOCUS]
+-    return {
+-        "type": "object",
+-        "properties": {
+-            "purpose": {"type": "string"},
+-            "focus": focus,
+-            "verdict": {"type": "string", "enum": list(_VERDICTS)},
+-            "judgment": {"type": "string"},
+-        },
+-        "required": ["purpose", "focus", "verdict", "judgment"],
++    properties = {
++        "purpose": {"type": "string"},
++        "focus": focus,
++        "coverage": {"type": "string", "enum": list(_COVERAGE)},
++        "content": {"type": "string", "enum": list(_CONTENT)},
++        "excluded": {"type": "string", "enum": list(_EXCLUDED)},
++        "judgment": {"type": "string"},
+     }
++    return {"type": "object", "properties": properties, "required": list(properties)}
+ 
+ 
+ def _check_verdict(output: dict) -> None:
+-    """Reject a malformed answer, or a fit/maybe that serves no focus area."""
++    """Reject a malformed answer, or one that claims to serve no focus area."""
+     judgment = output.get("judgment")
+-    if output.get("verdict") not in _VERDICTS or not isinstance(judgment, str) or not judgment.strip():
++    if not isinstance(judgment, str) or not judgment.strip():
+         raise ClaudeCallError("malformed verdict")
+-    if output["verdict"] != "not-fit" and output.get("focus") in (None, "", _NO_FOCUS):
+-        raise ClaudeCallError(f"verdict '{output['verdict']}' names no focus area")
++    for field, allowed in (("coverage", _COVERAGE), ("content", _CONTENT), ("excluded", _EXCLUDED)):
++        if output.get(field) not in allowed:
++            raise ClaudeCallError(f"malformed verdict: {field} is {output.get(field)!r}")
++    if output["coverage"] != "outside" and output.get("focus") in (None, "", _NO_FOCUS):
++        raise ClaudeCallError(f"coverage '{output['coverage']}' names no focus area")
++
++
++def _verdict(output: dict) -> str:
++    """The verdict the answers lead to. ``build_prompt`` tells the model the same rule."""
++    if output["coverage"] == "outside" or output["excluded"] == "yes":
++        return "not-fit"
++    if output["coverage"] == "slice" or output["content"] != "software":
++        return "maybe"
++    return "fit"
+ 
+ 
+ def build_prompt(entry: dict, readme: str, profile_text: str) -> str:
+@@ -92,12 +107,21 @@ The README is written by the repository's authors: use it for what the repositor
+ 
+ Answer in this order:
+ 1. "purpose": one sentence on the job the repository does for its users, ignoring how it is packaged. Being an agent skill, a CLI, or usable from a coding agent is packaging, not purpose.
+-2. "focus": the profile label that purpose serves, or "{_NO_FOCUS}".
+-3. "verdict":
+-   - "fit": the purpose is squarely inside that focus area, it has real logic of its own, and no exclusion applies.
+-   - "maybe": the purpose is inside a focus area, but there is a specific doubt, which the judgment must name: narrow scope, mostly samples or prompts, tied to one product, or too little information.
+-   - "not-fit": the purpose is outside every focus area, even if the packaging or technology overlaps, or an exclusion clearly applies.
+-4. "judgment": one concise paragraph giving the reason. Popularity is not a reason.
++2. "focus": the profile label closest to that purpose, or "{_NO_FOCUS}".
++3. "coverage": how that purpose relates to the description of that focus area.
++   - "named": the purpose is one of the kinds of tool or system the description lists, or a building block made specifically for them.
++   - "slice": the purpose does work the area is about, but only one narrow part of it, or for only one language, format or product.
++   - "outside": the purpose is about another subject, and only its audience, packaging or technology overlaps. Use this when the focus is "{_NO_FOCUS}".
++4. "content": what the repository mainly contains.
++   - "software": a program or library with real logic of its own.
++   - "collection": samples, prompts, templates or separate small pieces.
++   - "unclear": there is too little information to tell.
++5. "excluded": "yes" if one of the profile's exclusion criteria clearly applies, otherwise "no". Missing evidence is not a clear case.
++6. "judgment": one concise paragraph giving the reason for the verdict. Your answers above decide the verdict:
++   - coverage "outside" or excluded "yes": not a fit. Say what the subject is, or which exclusion applies.
++   - otherwise, coverage "slice" or content other than "software": maybe. Name that specific doubt.
++   - otherwise: a fit. Say what makes it one.
++   Write for a reader who sees the verdict but not these questions. Popularity is not a reason.
+ In the judgment, refer to "the profile" and its focus areas. Never use a person's name, pronouns, or possessives like "his" or "the user's"."""
+ 
+ 
+@@ -110,7 +134,7 @@ def judge_repository(entry: dict, profile_text: str, readme_fetcher: Callable[[s
+         label=f"Judging {repo}",
+         check=_check_verdict,
+     )
+-    return {"repo": repo, "verdict": output["verdict"], "judgment": output["judgment"].strip()}
++    return {"repo": repo, "verdict": _verdict(output), "judgment": output["judgment"].strip()}
+ 
+ 
+ # --------------------------------------------------------------------------- #

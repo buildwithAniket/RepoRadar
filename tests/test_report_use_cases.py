@@ -9,6 +9,7 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_ROOT / "src"))
 
+from build_ui_data import parse_report_file
 from report import _use_case_lines, render_report
 
 
@@ -248,3 +249,14 @@ def test_render_report_repo_lines_byte_identical():
 
     # The repo line should be in original format exactly
     assert "- **[owner/name](https://github.com/owner/name)** (42000 stars) [trending]: excellent match" in report
+
+
+def test_report_names_unjudged_repos_without_affecting_the_parsed_edition(tmp_path):
+    item = {"repo": "a/b", "stars": 1, "reason": "new", "verdict": "fit", "judgment": "j"}
+    report = render_report("2026-01-01", [item], 0, ["c/d", "e/f"])
+    assert "Not judged (README download or Claude call failed, or time ran out): c/d, e/f." in report
+    path = tmp_path / "2026-01-01.md"
+    path.write_text(report)
+    digest = parse_report_file(path, {})
+    assert [r["id"] for r in digest["repos"]] == ["a/b"] and digest["evaluatedCount"] == 1
+    assert "Not judged" not in render_report("2026-01-01", [item], 0)

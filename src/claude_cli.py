@@ -53,7 +53,7 @@ def load_config() -> dict:
     return cfg
 
 
-def _run_once(prompt: str, schema: dict, model: str, timeout: int) -> dict:
+def _run_once(prompt: str, schema: dict, model: str, timeout: float) -> dict:
     cmd = ["claude", "-p", "--model", model, "--safe-mode", "--tools", "", "--strict-mcp-config"]
     cmd += ["--no-session-persistence", "--system-prompt", _SYSTEM_PROMPT]
     cmd += ["--output-format", "json", "--json-schema", json.dumps(schema)]
@@ -61,7 +61,7 @@ def _run_once(prompt: str, schema: dict, model: str, timeout: int) -> dict:
         try:
             proc = subprocess.run(cmd, input=prompt, capture_output=True, text=True, timeout=timeout, cwd=cwd)
         except subprocess.TimeoutExpired as e:
-            raise ClaudeCallError(f"timed out after {timeout}s") from e
+            raise ClaudeCallError(f"timed out after {timeout:.0f}s") from e
     try:
         envelope = json.loads(proc.stdout)
     except ValueError as e:
@@ -77,10 +77,18 @@ def _run_once(prompt: str, schema: dict, model: str, timeout: int) -> dict:
     return output
 
 
-def call_claude(prompt: str, schema: dict, *, label: str, check: Callable[[dict], None] | None = None) -> dict:
+def call_claude(
+    prompt: str,
+    schema: dict,
+    *,
+    label: str,
+    check: Callable[[dict], None] | None = None,
+    deadline: float | None = None,
+) -> dict:
     """Return Claude's structured output for *prompt*, matching *schema*.
 
     *check* may raise ``ClaudeCallError`` to reject an answer and trigger a retry.
+    No attempt runs past *deadline*, a ``time.monotonic()`` value.
     Raises ``RuntimeError`` when the CLI is missing or every attempt fails.
     """
     from logger import log
@@ -89,9 +97,15 @@ def call_claude(prompt: str, schema: dict, *, label: str, check: Callable[[dict]
     attempts = int(cfg["attempts"])
     failures: list[str] = []
     for attempt in range(1, attempts + 1):
+        timeout = float(cfg["timeout_seconds"])
+        if deadline is not None:
+            timeout = min(timeout, deadline - time.monotonic())
+            if timeout <= 0:
+                failures.append("out of time")
+                break
         log.info("%s with Claude %s (attempt %d/%d)...", label, cfg["model"], attempt, attempts)
         try:
-            output = _run_once(prompt, schema, str(cfg["model"]), int(cfg["timeout_seconds"]))
+            output = _run_once(prompt, schema, str(cfg["model"]), timeout)
             if check:
                 check(output)
             return output
@@ -102,4 +116,4 @@ def call_claude(prompt: str, schema: dict, *, label: str, check: Callable[[dict]
             failures.append(str(e))
         if attempt < attempts:
             time.sleep(_RETRY_DELAY_SECONDS)
-    raise RuntimeError(f"{label} failed after {attempts} attempt(s):\n  " + "\n  ".join(failures))
+    raise RuntimeError(f"{label} failed:\n  " + "\n  ".join(failures))

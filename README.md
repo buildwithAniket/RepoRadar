@@ -39,11 +39,13 @@ Everything else is skipped. The latest release of each trending repository is lo
 **Measured on the 99 daily reports in [`reports/`](reports/), as of 25 December 2026:** 1,383 trending repositories scanned, **934 (68%) skipped deterministically**, 449 judged. **16 days needed no LLM call at all.** A repository is judged once, then again only when a rule fires or its last verdict is more than 90 days old.
 
 ### Stage 2 — LLM-as-judge
-The surviving candidates are evaluated **in a single batched request** against the scouting taxonomy in [`profile.md`](profile.md) ([`src/judge.py`](src/judge.py)):
+Each surviving candidate is evaluated **in its own request**, so repositories cannot influence each other's verdicts, against the scouting taxonomy in [`profile.md`](profile.md) ([`src/judge.py`](src/judge.py)):
 
-- Output contract: `{repo, verdict ∈ fit | maybe | not-fit, judgment}` per repository, enforced with a JSON Schema. An answer that misses a repository is rejected.
+- **Evidence:** the judge reads the repository's metadata and the first 4,000 characters of its README, because a one-line description is often too vague to judge.
+- **Order of reasoning:** Claude states what the repository does for its users, ignoring packaging such as "agent skill"; picks the profile focus area that serves, if any; then gives a verdict of `fit`, `maybe` or `not-fit`. Every `maybe` must name a specific doubt.
+- The answer format is enforced with a JSON Schema, and a `fit` or `maybe` that names no focus area is rejected. Up to four requests run at a time.
 - Runs headless Claude Code (`claude -p`, [`src/claude_cli.py`](src/claude_cli.py)) on a Claude subscription, with all tools disabled because repository text is untrusted. Model, attempts and timeout live in [`config.yaml`](config.yaml) (`claude`).
-- **Fails loud:** if Claude is unavailable after one retry, it raises `RuntimeError` rather than fabricating verdicts.
+- **Never fabricates a verdict:** a repository whose README download or request fails twice, or that is not reached within 12 minutes, is named in the report as not judged, and is judged the next time it trends. If none can be judged, the run fails with a `RuntimeError`.
 
 ### Stage 3 — Use-case suggestions
 `ideate` asks Claude for up to two concrete use cases for each `fit` or `maybe` repository, one call per repository ([`src/ideate.py`](src/ideate.py)). Code then checks every suggestion: its evidence must be an exact README quote, its first step must name a command, file or API from the README, and its focus must be one of the profile's labels. Anything that fails is dropped. This step is best-effort, so a failure never blocks the digest.
@@ -79,7 +81,7 @@ flowchart LR
 ## Key technical decisions
 
 - **Deterministic first.** Scraping, diffing, and state are pure mechanics with no model in the loop, so they're unit-testable and rate-limit safe. The LLM only receives what the rules could not decide, and its output never silently replaces a failed call.
-- **One batched judgment per run,** plus one suggestion call per `fit` or `maybe` repository. Cost scales with *change*, not with the size of the trending page. A quiet day costs nothing.
+- **One judgment call per new or changed repository,** plus one suggestion call per `fit` or `maybe` repository. Cost scales with *change*, not with the size of the trending page. A quiet day costs nothing.
 - **State hygiene.** Entries expire 90 days after their last verdict, which keeps `seen-repos.json` bounded. An expired repository counts as new the next time it trends.
 - **Static, hardware-accelerated UI.** Each judged repository is a vinyl disc rendered with Three.js: canvas-generated groove and label textures, `MeshPhysicalMaterial` discs, `THREE.Raycaster` picking, and `polygonOffset` on the label and groove layers to prevent coplanar Z-fighting. GSAP drives the transitions. The UI supports light and dark themes and respects `prefers-reduced-motion`. See [`ui/README.md`](ui/README.md).
 - **Tests that don't rot.** The suite asserts invariants (every report is discovered, repo counts match the markdown source, the Node-loaded bundle mirrors the Python build) rather than today's data. Adding a report never breaks the Python or UI unit tests, and tests never write into the working tree.
@@ -118,6 +120,14 @@ python src/scan.py finalize --dry-run    # report + state + UI bundle, no email/
 
 `prepare` works without a GitHub token; export `GITHUB_TOKEN` in your shell for a higher rate limit. `finalize` writes that day's report, so running it again on the same day replaces the earlier one.
 
+**Check the judge**
+
+```bash
+python src/check_judge.py                # compare live verdicts with tests/judge_answer_key.yaml
+```
+
+Run this after changing the judge prompt, the Claude model or `profile.md`. It calls Claude once per repository in the answer key, so CI does not run it.
+
 ## Automation
 
 | Workflow | Trigger | What it does |
@@ -133,7 +143,7 @@ The daily workflow is inert until you set the repository variable `RADAR_ENABLED
 
 ```
 src/        pipeline: scan.py (entry point), scraper, GitHub API, diff engine, state,
-            Claude CLI wrapper, judge, ideate, report, mailer, UI bundle builder
+            Claude CLI wrapper, judge, judge check, ideate, report, mailer, UI bundle builder
 tests/      pytest suite (unit, adversarial, and finalize integration tests)
 ui/         static WebGL archive: index.html, css/ and js/ per-feature modules (no build step),
             vendored Three.js + GSAP in lib/, generated data/, Node unit tests in tests/

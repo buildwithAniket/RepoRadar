@@ -1,0 +1,2990 @@
+{
+ "meta": {
+  "name": "h1-r3",
+  "set": "heldout",
+  "runs": 10,
+  "model": "sonnet",
+  "resolved_models": [
+   "claude-sonnet-5-6"
+  ],
+  "metadata_included": false,
+  "seconds": 67,
+  "at": "2026-12-31T17:00:38+00:00",
+  "sha256": {
+   "answer_key": "0df541c02cdb59a8",
+   "profile": "386b1f5a97b8ec2f",
+   "judge": "6bf76e0d0105262f",
+   "inputs": {
+    "MadsLorentzen/ai-job-search": "9f9145a9e5b480b4",
+    "ghostfolio/ghostfolio": "0d095455f7815ce3",
+    "moov-io/watchman": "4d3771f820352eea",
+    "astral-sh/uv": "7260e6f3a77cf0c5",
+    "pytest-dev/pytest-xdist": "2e9a70ff1f55bf13",
+    "bregman-arie/devops-exercises": "24f3cddc4a9fcdac",
+    "beancount/beancount": "017afc72f89f9912",
+    "shiyu-coder/Kronos": "2ce396db4cdba2f0",
+    "infiniflow/ragflow": "98d6b4a11e5744d0",
+    "mlabonne/llm-course": "7e172d04a07f31fc",
+    "homeassistant-ai/ha-mcp": "d0e926634e35fb42",
+    "bitcoin/bitcoin": "ae4b4d258f274ef6",
+    "immich-app/immich": "7004ab95b283c0e1",
+    "PathOfBuildingCommunity/PathOfBuilding-PoE2": "7591b77a88a6284c"
+   }
+  }
+ },
+ "summary": {
+  "accuracy": 0.7143,
+  "accuracy_by_run": [
+   0.7143,
+   0.7143,
+   0.7143,
+   0.7143,
+   0.7143,
+   0.7143,
+   0.7143,
+   0.7143,
+   0.7143,
+   0.7143
+  ],
+  "accuracy_by_label": {
+   "fit": 1.0,
+   "maybe": 0.4,
+   "not-fit": 0.75
+  },
+  "stable_repos": 13,
+  "total_repos": 14,
+  "mean_agreement": 0.9857,
+  "opposite_errors": 2,
+  "failed": 0,
+  "confusion": {
+   "fit": {
+    "fit": 50,
+    "maybe": 0,
+    "not-fit": 0,
+    "failed": 0
+   },
+   "maybe": {
+    "fit": 30,
+    "maybe": 20,
+    "not-fit": 0,
+    "failed": 0
+   },
+   "not-fit": {
+    "fit": 2,
+    "maybe": 8,
+    "not-fit": 30,
+    "failed": 0
+   }
+  },
+  "tokens": {
+   "input_tokens": 280,
+   "cache_creation_input_tokens": 139959,
+   "cache_read_input_tokens": 525127,
+   "output_tokens": 53578
+  },
+  "cost_usd": 1.1487,
+  "claude_calls": 140,
+  "repos": {
+   "MadsLorentzen/ai-job-search": {
+    "expected": "fit",
+    "verdicts": [
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit"
+    ],
+    "accuracy": 1.0,
+    "agreement": 1.0
+   },
+   "ghostfolio/ghostfolio": {
+    "expected": "fit",
+    "verdicts": [
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit"
+    ],
+    "accuracy": 1.0,
+    "agreement": 1.0
+   },
+   "moov-io/watchman": {
+    "expected": "fit",
+    "verdicts": [
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit"
+    ],
+    "accuracy": 1.0,
+    "agreement": 1.0
+   },
+   "astral-sh/uv": {
+    "expected": "fit",
+    "verdicts": [
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit"
+    ],
+    "accuracy": 1.0,
+    "agreement": 1.0
+   },
+   "pytest-dev/pytest-xdist": {
+    "expected": "fit",
+    "verdicts": [
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit"
+    ],
+    "accuracy": 1.0,
+    "agreement": 1.0
+   },
+   "bregman-arie/devops-exercises": {
+    "expected": "maybe",
+    "verdicts": [
+     "maybe",
+     "maybe",
+     "maybe",
+     "maybe",
+     "maybe",
+     "maybe",
+     "maybe",
+     "maybe",
+     "maybe",
+     "maybe"
+    ],
+    "accuracy": 1.0,
+    "agreement": 1.0
+   },
+   "beancount/beancount": {
+    "expected": "maybe",
+    "verdicts": [
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit"
+    ],
+    "accuracy": 0.0,
+    "agreement": 1.0
+   },
+   "shiyu-coder/Kronos": {
+    "expected": "maybe",
+    "verdicts": [
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit"
+    ],
+    "accuracy": 0.0,
+    "agreement": 1.0
+   },
+   "infiniflow/ragflow": {
+    "expected": "maybe",
+    "verdicts": [
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit",
+     "fit"
+    ],
+    "accuracy": 0.0,
+    "agreement": 1.0
+   },
+   "mlabonne/llm-course": {
+    "expected": "maybe",
+    "verdicts": [
+     "maybe",
+     "maybe",
+     "maybe",
+     "maybe",
+     "maybe",
+     "maybe",
+     "maybe",
+     "maybe",
+     "maybe",
+     "maybe"
+    ],
+    "accuracy": 1.0,
+    "agreement": 1.0
+   },
+   "homeassistant-ai/ha-mcp": {
+    "expected": "not-fit",
+    "verdicts": [
+     "not-fit",
+     "not-fit",
+     "not-fit",
+     "not-fit",
+     "not-fit",
+     "not-fit",
+     "not-fit",
+     "not-fit",
+     "not-fit",
+     "not-fit"
+    ],
+    "accuracy": 1.0,
+    "agreement": 1.0
+   },
+   "bitcoin/bitcoin": {
+    "expected": "not-fit",
+    "verdicts": [
+     "maybe",
+     "maybe",
+     "fit",
+     "fit",
+     "maybe",
+     "maybe",
+     "maybe",
+     "maybe",
+     "maybe",
+     "maybe"
+    ],
+    "accuracy": 0.0,
+    "agreement": 0.8
+   },
+   "immich-app/immich": {
+    "expected": "not-fit",
+    "verdicts": [
+     "not-fit",
+     "not-fit",
+     "not-fit",
+     "not-fit",
+     "not-fit",
+     "not-fit",
+     "not-fit",
+     "not-fit",
+     "not-fit",
+     "not-fit"
+    ],
+    "accuracy": 1.0,
+    "agreement": 1.0
+   },
+   "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
+    "expected": "not-fit",
+    "verdicts": [
+     "not-fit",
+     "not-fit",
+     "not-fit",
+     "not-fit",
+     "not-fit",
+     "not-fit",
+     "not-fit",
+     "not-fit",
+     "not-fit",
+     "not-fit"
+    ],
+    "accuracy": 1.0,
+    "agreement": 1.0
+   }
+  }
+ },
+ "rows": [
+  {
+   "repo": "MadsLorentzen/ai-job-search",
+   "run": 1,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The repository directly does work named in the profile's Career-Ops & Workflow Automation area: automating application pipelines and interview preparation, with commands for scraping postings, applying, tracking and interviewing. The README excerpt describes a structured multi-command workflow built on Claude Code and shows a CI badge and a setup guide, so it does not look like a bare wrapper, an undocumented project or a frontend-only toy. The excerpt does not show the implementation or tests in detail, so the depth of its custom logic rests on the described workflow, but no exclusion clearly applies.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 4201,
+     "cache_read_input_tokens": 656,
+     "output_tokens": 357,
+     "cost_usd": 0.0204436,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ghostfolio/ghostfolio",
+   "run": 1,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The repository does portfolio tracking and wealth management, which the profile's FinTech & Global Wealth Systems area names directly. It has substantial logic of its own, including transaction and multi-account management, return calculations that include dividends, static risk analysis and import/export, backed by a NestJS, PostgreSQL and Redis backend, so it is not a thin wrapper or a frontend-only app. The TypeScript and Angular stack differs from the profile's Python-based projects, but the focus area is not tied to a language. No exclusion applies: it is documented and offers self-hosting, and the excerpt gives no sign that it lacks tests. The experimental MCP server is a secondary feature and does not change the classification.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 4278,
+     "cache_read_input_tokens": 656,
+     "output_tokens": 421,
+     "cost_usd": 0.021391599999999997,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "moov-io/watchman",
+   "run": 1,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "Sanctions screening is compliance tooling for financial services, which the profile's FinTech focus names directly. The repository does this work itself: it ingests the lists, indexes them, narrows candidates and scores matches across multiple fields, with per-step explanations, an HTTP API and a Go client. That is substantial logic of its own, not a wrapper. It is written in Go, not the profile's Python stack, but the focus area is not tied to a language, and no exclusion applies, since it is documented and has a build workflow.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 4223,
+     "cache_read_input_tokens": 656,
+     "output_tokens": 347,
+     "cost_usd": 0.0204316,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "astral-sh/uv",
+   "run": 1,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The profile's Developer Productivity & Tooling area names clean CLI utilities and developer workflow enhancers, and this repository does that work directly: it is a command-line tool that handles dependency resolution, lockfiles, environments, Python versions and script execution, with its own substantial logic written in Rust. Being implemented in Rust does not limit its relevance, since it serves Python projects, the main language of the profile's stack. No exclusion applies: it is not a thin wrapper or a frontend toy, and the README points to extensive documentation and benchmarks.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 4276,
+     "cache_read_input_tokens": 656,
+     "output_tokens": 354,
+     "cost_usd": 0.020713600000000002,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "pytest-dev/pytest-xdist",
+   "run": 1,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "Parallel test execution is direct work on automated testing pipelines and developer workflow, both named in the profile's Developer Productivity & Tooling area. The plugin has its own execution logic for spawning workers and distributing tests, so it is not a thin wrapper. It is Python and extends pytest, which the profile's active stack already uses for checks. The README excerpt points to hosted documentation and shows a test workflow badge, so no exclusion applies.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 3025,
+     "cache_read_input_tokens": 656,
+     "output_tokens": 382,
+     "cost_usd": 0.0159896,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "bregman-arie/devops-exercises",
+   "run": 1,
+   "expected": "maybe",
+   "verdict": "maybe",
+   "judgment": "The profile's Career-Ops area names technical interview preparation systems, and this repository offers study material for that job. The doubt is that it is a question-and-exercise collection, not a system or automation: the README shows content organized by topic, with no tooling for practice, tracking or assessment. It also states that most questions do not represent an actual interview, and its subject is largely DevOps knowledge in general. That makes it useful input to interview preparation without doing the workflow work itself.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 4231,
+     "cache_read_input_tokens": 656,
+     "output_tokens": 331,
+     "cost_usd": 0.0203036,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "beancount/beancount",
+   "run": 1,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "Beancount is financial technology with substantial logic of its own: a bookkeeping language with a grammar, an in-memory transaction model and report generation. That places it within the profile's FinTech & Global Wealth Systems area, as the ledger foundation for tracking personal or organisational finances. No exclusion applies, since it is not a wrapper or frontend-only toy and it has documentation. The README notes that version 3 is trimmed down and many former tools now live in separate projects, so the repository is best seen as the core accounting engine rather than a complete portfolio-tracking product.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 3843,
+     "cache_read_input_tokens": 656,
+     "output_tokens": 362,
+     "cost_usd": 0.0190616,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "shiyu-coder/Kronos",
+   "run": 1,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "The profile's FinTech area names financial technology and algorithmic wealth management, and forecasting market price series for quantitative tasks is work that serves algorithmic investing directly. The repository has substantial logic of its own, described as a hierarchical K-line tokenizer and an autoregressive Transformer, with released model weights and fine-tuning scripts, so it is not a thin wrapper. It also has documentation and a backend model focus, so no exclusion clearly applies. The README excerpt does not show tests, but the documentation means it is not an incomplete repository lacking both.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 4247,
+     "cache_read_input_tokens": 656,
+     "output_tokens": 375,
+     "cost_usd": 0.0208076,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "infiniflow/ragflow",
+   "run": 1,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "The README describes an open-source RAG engine combined with Agent capabilities, which is LLM orchestration work within the profile's first focus area. It is presented as an engine with its own system architecture, local deployment path and documentation, not a thin wrapper around a model, so it has real logic of its own. None of the exclusions apply on the available evidence: it has a web interface but is not frontend-only, and it is documented. The excerpt does not show test coverage, but nothing in it indicates the repository is incomplete.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 4490,
+     "cache_read_input_tokens": 656,
+     "output_tokens": 324,
+     "cost_usd": 0.0212696,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "mlabonne/llm-course",
+   "run": 1,
+   "expected": "maybe",
+   "verdict": "maybe",
+   "judgment": "The course touches the profile's AI Agents & LLM Orchestration area, since its LLM Engineer track covers building and deploying LLM applications. The specific doubt is that it is mainly learning material (a roadmap, links, articles and notebooks) and not software that runs agents, orchestrates them or generates structured output. Much of it also concerns model science such as fine-tuning, merging and quantization, which is a neighbouring field to agent orchestration. The listed notebook tools add some practical utility, but the excerpt presents them as one-click Colab helpers for model work rather than orchestration.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 4372,
+     "cache_read_input_tokens": 656,
+     "output_tokens": 379,
+     "cost_usd": 0.0213476,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "homeassistant-ai/ha-mcp",
+   "run": 1,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The repository's expertise is smart-home management: creating automations, editing dashboards and diagnosing devices in Home Assistant. This is outside every focus area in the profile. Being an MCP server built with FastMCP and used from assistants such as Claude is how it is delivered, and does not make it an agent system, agent runner, coding agent or structured generation framework. The badges and description point to a substantial tool set with end-to-end tests, so the exclusion criteria are not the issue; the subject is.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 4289,
+     "cache_read_input_tokens": 656,
+     "output_tokens": 479,
+     "cost_usd": 0.0220156,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "bitcoin/bitcoin",
+   "run": 1,
+   "expected": "not-fit",
+   "verdict": "maybe",
+   "judgment": "The repository has substantial logic of its own, with unit and functional tests, and no exclusion applies. Its link to the profile's FinTech focus is real but indirect: it can send value across borders, but its subject is the consensus, validation and networking layer of one cryptocurrency. It does not do multi-currency portfolio tracking, compliance tooling or wealth management, and the README does not present it as a cross-border payments system. The match therefore rests mainly on the broad \"financial technology\" phrase, and the core is a C++ node outside the profile's Python-centred stack, with Python appearing in its integration tests.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 3687,
+     "cache_read_input_tokens": 656,
+     "output_tokens": 976,
+     "cost_usd": 0.0245776,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "immich-app/immich",
+   "run": 1,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The repository's subject is personal media management: backup, albums, metadata and search over photos and videos. That falls outside every focus area in the profile, which covers AI agents and LLM orchestration, career and workflow automation, FinTech, and developer productivity tooling. Its search by faces, objects and CLIP is a machine learning feature serving photo retrieval, not agent or LLM orchestration work. Features such as API keys or being self-hosted software do not make it a developer tool.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 4323,
+     "cache_read_input_tokens": 656,
+     "output_tokens": 306,
+     "cost_usd": 0.020421599999999998,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+   "run": 1,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The repository's expertise is video game theorycrafting: damage and defence calculations, passive tree planning and item comparison for Path of Exile 2. That subject falls outside every focus area in the profile, which covers AI agents and orchestration, career and workflow automation, FinTech and wealth systems, and developer productivity tooling. The calculation engine appears to be substantial custom logic, but the depth of the software does not bring a gaming subject into the profile.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 3839,
+     "cache_read_input_tokens": 656,
+     "output_tokens": 309,
+     "cost_usd": 0.0185156,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "MadsLorentzen/ai-job-search",
+   "run": 2,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The purpose matches the Career-Ops focus area directly, since it covers application pipelines, interview preparation and application tracking, all of which the profile names. The README excerpt describes a structured multi-command workflow built on Claude Code, running from profile setup through scraping, applying and interview preparation to a tracked record, which indicates logic beyond a basic model wrapper. It has a CI badge and a setup guide, so the exclusion for repositories with no tests or documentation does not appear to apply, though the excerpt does not show how deep the test coverage goes.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 4200,
+     "output_tokens": 354,
+     "cost_usd": 0.006584,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ghostfolio/ghostfolio",
+   "run": 2,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "Portfolio tracking and wealth management are named directly in the profile's FinTech & Global Wealth Systems area, and the repository does that work itself: transaction and multi-account management, performance calculation including dividends, and static risk analysis, on a NestJS, PostgreSQL and Redis backend with a web client. It is therefore neither a thin wrapper nor a frontend-only toy, and it is documented with self-hosting instructions. The TypeScript stack differs from the profile's Python projects, but the area's description is not tied to a language. The README excerpt does not mention tests, though nothing suggests the project is incomplete.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 4278,
+     "output_tokens": 389,
+     "cost_usd": 0.006941800000000001,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "moov-io/watchman",
+   "run": 2,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "Sanctions screening is compliance tooling, which the profile's FinTech area names directly and which also underpins cross-border payments. The repository does this work itself: it ingests the lists, indexes them in memory, and scores entities with its own multi-field matcher, with explainable score breakdowns, ID-based matching rules and optional cross-script embeddings. It is well beyond a wrapper, and it shows documentation and a build workflow, so no exclusion applies. It is written in Go rather than Python, but it runs as a self-hosted service with an HTTP API, and the FinTech area is not limited to a particular language.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 4223,
+     "output_tokens": 382,
+     "cost_usd": 0.006870299999999999,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "astral-sh/uv",
+   "run": 2,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "uv does the work the profile's Developer Productivity & Tooling area names: it is a CLI utility and developer workflow enhancer for Python, covering dependency resolution, universal lockfiles, workspaces, environment and interpreter management, and tool execution. It implements this itself in Rust rather than wrapping pip, and has extensive documentation, so no exclusion applies. Python is also central to the RepoRadar stack, which makes it directly relevant to the pipeline's dependency setup and CI runs.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 4276,
+     "output_tokens": 331,
+     "cost_usd": 0.006365600000000001,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "pytest-dev/pytest-xdist",
+   "run": 2,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The plugin does work the profile's Developer Productivity & Tooling area names: it improves automated testing pipelines and developer workflows in Python by running tests in parallel across worker processes. It has its own execution and distribution logic and is not a thin wrapper. The README points to published documentation and a test workflow, so no exclusion applies. It is also relevant to the profile's stack, which uses pytest.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3026,
+     "output_tokens": 296,
+     "cost_usd": 0.0058866000000000005,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "bregman-arie/devops-exercises",
+   "run": 2,
+   "expected": "maybe",
+   "verdict": "maybe",
+   "judgment": "The collection can be used for technical interview preparation, which the profile's Career-Ops area names. The doubt is that the area asks for tools, scripts, workflows and preparation systems, while this is mainly study content: questions and exercises. The README excerpt shows no engine for practice sessions, progress tracking or automation, and it says most of the material does not represent an actual interview, with much of it aimed at learning DevOps topics. It is documented and accepts contributions, so it is not an incomplete repository, but it supplies material for interview preparation more than a system that runs it.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 4230,
+     "output_tokens": 506,
+     "cost_usd": 0.008111,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "beancount/beancount",
+   "run": 2,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "Beancount is itself an accounting engine, with its own language, grammar, in-memory processing and reporting. That is financial technology with real logic of its own, and it underpins the kind of multi-currency ledger and portfolio tracking the FinTech focus area names. No exclusion applies: it is not a wrapper or a frontend-only toy, and it is documented. The README notes that version 3 is trimmed down and that many tools moved to separate projects, but the core bookkeeping work remains here.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3844,
+     "output_tokens": 335,
+     "cost_usd": 0.006362400000000001,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "shiyu-coder/Kronos",
+   "run": 2,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "The profile's FinTech area names financial technology and algorithmic wealth management, and forecasting market K-line data for quantitative tasks is work within that area. According to the README, the repository has substantial logic of its own, with a hierarchical tokenizer for OHLCV data, an autoregressive Transformer trained on it, released model weights and fine-tuning scripts, so it is not a thin wrapper. It is documented, and no exclusion clearly applies, although the excerpt says nothing about tests. It does not cover portfolio tracking, payments or compliance, but the items in the area are alternatives.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 4247,
+     "output_tokens": 386,
+     "cost_usd": 0.0069087,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "infiniflow/ragflow",
+   "run": 2,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "The profile's AI Agents & LLM Orchestration area covers agent systems, agent runners and structured generation frameworks. The repository describes itself as a RAG engine fused with agent capabilities, so building and running agent-driven LLM pipelines is part of its own work rather than a single input to it. It offers local deployment, documentation and a system architecture of its own, which points to substantial logic well beyond a thin wrapper, and no exclusion applies on the evidence available. The README excerpt is cut off before the feature details, so the depth of the agent orchestration was not verified here.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 4491,
+     "output_tokens": 372,
+     "cost_usd": 0.0067971,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "mlabonne/llm-course",
+   "run": 2,
+   "expected": "maybe",
+   "verdict": "maybe",
+   "judgment": "The subject is LLM science and engineering, a neighbour of the profile's agents and orchestration area that provides background for people doing that work. The doubt is that, going by the README excerpt, this is a course of reading material and notebooks, including one-click fine-tuning, merging and quantization tools, rather than an agent system, agent runner or structured generation framework. It is useful as a learning reference, but the excerpt does not show it doing the orchestration work the focus area names.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 4374,
+     "output_tokens": 679,
+     "cost_usd": 0.0098514,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "homeassistant-ai/ha-mcp",
+   "run": 2,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The repository's expertise is smart home management: creating automations, editing dashboards and diagnosing devices in Home Assistant. MCP, FastMCP and use from AI assistants are how that capability is delivered. It does not provide agent orchestration, agent runners, coding agents or structured generation, which are what the profile's AI agents area names, and its workflow automation concerns household devices, not career operations. It is not a developer productivity tool either. The badges point to end-to-end tests and documentation, so the verdict rests on subject matter, not quality.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 4290,
+     "output_tokens": 333,
+     "cost_usd": 0.006391000000000001,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "bitcoin/bitcoin",
+   "run": 2,
+   "expected": "not-fit",
+   "verdict": "maybe",
+   "judgment": "The repository has substantial logic of its own, documents its unit and integration tests, and no exclusion applies. The doubt is how far it belongs in FinTech & Global Wealth Systems. Its subject is cryptocurrency protocol infrastructure (peer-to-peer networking and consensus validation), a neighbouring field to the profile's financial applications. Its wallet and transaction handling can move value across borders, but it is not built around multi-currency portfolio tracking, compliance tooling or wealth management. It matches mainly the broad \"financial technology\" and payments wording, and it is a C++ codebase, while the profile's stack centres on Python, with Python appearing here in the integration tests described in the README.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3687,
+     "output_tokens": 707,
+     "cost_usd": 0.0100627,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "immich-app/immich",
+   "run": 2,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The subject is personal photo and video management, which falls outside every focus area in the profile. Features such as CLIP and face search use machine learning to serve the photo library, not to orchestrate agents or generate structured output. The backup automation concerns media files, not career or talent workflows, and the project is not a developer tool or a financial system.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 4323,
+     "output_tokens": 260,
+     "cost_usd": 0.0056603,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+   "run": 2,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The repository's expertise is game character theorycrafting: damage and defence calculations, passive tree planning, skill setups and item comparison for Path of Exile 2. That subject is outside every focus area in the profile. It has no connection to AI agents or LLM orchestration, career or hiring workflows, financial technology, or developer tooling. The calculation engine appears substantial, but depth and maturity do not bring a gaming subject into the profile.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3838,
+     "output_tokens": 309,
+     "cost_usd": 0.0061018,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "MadsLorentzen/ai-job-search",
+   "run": 3,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The repository directly does work named in the profile's Career-Ops area: automating application pipelines, tracking applications and preparing for interviews. The README excerpt describes a structured multi-command workflow built on Claude Code that runs from profile setup through job scraping, application tailoring and interview preparation to a tracked record. A CI badge and a setup guide suggest it is documented and checked, so the incomplete-repository exclusion does not appear to apply. Much of it is likely prompt-driven, but the excerpt presents an end-to-end workflow with its own stages rather than a thin model wrapper or a set of samples. The evidence comes from the README excerpt only, and the code itself was not inspected.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 4200,
+     "output_tokens": 399,
+     "cost_usd": 0.007037999999999999,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ghostfolio/ghostfolio",
+   "run": 3,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "Portfolio tracking and wealth management are named directly in the profile's FinTech & Global Wealth Systems area, and this repository does that work itself. The README describes transaction management across multiple accounts, performance calculation including dividends, static risk analysis, and import and export, backed by a NestJS, PostgreSQL, Prisma and Redis service. It is therefore neither a thin wrapper nor a frontend-only application. The README does not explicitly confirm multi-currency support, and the TypeScript stack differs from the profile's Python projects, but the focus area is not tied to a language. The experimental MCP server is a secondary feature.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 4278,
+     "output_tokens": 393,
+     "cost_usd": 0.0069818,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "moov-io/watchman",
+   "run": 3,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "Sanctions screening is compliance tooling, which the profile's FinTech & Global Wealth Systems area names directly. The repository does that work itself: it ingests lists such as OFAC, EU, UK and UN, indexes them, and scores entities with its own multi-field matcher, with ID-based scoring rules, explainable debug output and an HTTP API and Go client. No exclusion applies, since it is not a thin wrapper or frontend toy and the README points to substantial documentation and a build workflow. It is written in Go rather than the profile's Python stack, but that does not affect its place in compliance tooling.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 4223,
+     "output_tokens": 368,
+     "cost_usd": 0.0067303,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "astral-sh/uv",
+   "run": 3,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The repository does work the profile's Developer Productivity & Tooling area names: it is a CLI utility that improves developer workflow, covering dependency resolution, lockfiles, workspaces, script execution and Python version management. It has substantial logic of its own, being a Rust implementation with its own resolution and caching rather than a wrapper around pip, and the README points to documentation and benchmarks. It is written in Rust, but it serves Python development, which matches the profile's Python-based pipeline. No exclusion applies.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 4276,
+     "output_tokens": 340,
+     "cost_usd": 0.0064516,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "pytest-dev/pytest-xdist",
+   "run": 3,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The repository speeds up test execution by spawning worker processes and distributing tests among them, which is direct work on the automated testing pipelines and developer workflow enhancers named in the profile's Developer Productivity & Tooling area. It is a Python plugin with its own scheduling and distribution behavior rather than a thin wrapper, and it matches the profile's Python and pytest stack. No exclusion applies: the README points to hosted documentation and shows a test workflow badge.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 3026,
+     "output_tokens": 321,
+     "cost_usd": 0.0061446,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "bregman-arie/devops-exercises",
+   "run": 3,
+   "expected": "maybe",
+   "verdict": "maybe",
+   "judgment": "The profile's Career-Ops area names technical interview preparation systems, and this material serves that job. The doubt is that the README shows a body of questions and exercises organised by topic, not a system or automation with logic of its own such as practice scheduling, assessment or progress tracking. The README also cautions that most questions do not represent an actual interview. It is therefore useful study content for interview preparation rather than a tool that does the preparation workflow.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 4230,
+     "output_tokens": 488,
+     "cost_usd": 0.007930999999999999,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "beancount/beancount",
+   "run": 3,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "Beancount is itself financial technology: a double-entry accounting engine with its own grammar that reads transaction records and produces reports, which does an essential part of the profile's FinTech focus on financial record-keeping and multi-currency portfolio tracking. It has substantial logic of its own and documentation, so it is not a thin wrapper or a frontend-only toy, and no exclusion applies. The README notes that version 3 moved many of the earlier tools into separate projects, so related tooling may need to be sourced elsewhere.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3844,
+     "output_tokens": 343,
+     "cost_usd": 0.0064384,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "shiyu-coder/Kronos",
+   "run": 3,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "The repository builds market forecasting models for quantitative finance, which serves the profile's FinTech and Global Wealth Systems area under financial technology and algorithmic wealth management. It has substantial logic of its own: a tokenizer that quantizes K-line data into hierarchical tokens, an autoregressive Transformer pre-trained on them, and fine-tuning scripts. No exclusion clearly applies, since it is not a wrapper or a frontend-only toy and it is documented. The README excerpt does not show the state of its tests.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 4247,
+     "output_tokens": 367,
+     "cost_usd": 0.006718699999999999,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "infiniflow/ragflow",
+   "run": 3,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "The README describes an open-source RAG engine combined with agent capabilities, which places it within the profile's AI Agents & LLM Orchestration area, where building and running LLM agents is core work. It presents itself as an engine with its own system architecture and local deployment, not a thin wrapper around a model, and it links to documentation, so no exclusion clearly applies. Retrieval is its lead emphasis, but the agent capabilities are part of the product itself, and leading with one capability while offering others does not weaken the match. The excerpt is cut off early, so this rests on the stated description rather than on a detailed feature list or any evidence about tests.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 4491,
+     "output_tokens": 383,
+     "cost_usd": 0.0069031,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "mlabonne/llm-course",
+   "run": 3,
+   "expected": "maybe",
+   "verdict": "maybe",
+   "judgment": "The course touches AI Agents & LLM Orchestration through its LLM Engineer track on building and deploying LLM applications. The doubt is that it is mostly educational material (roadmaps, linked articles and notebooks) and does not itself run agents, orchestrate them or provide a structured generation framework. Much of the excerpt also concerns model building, fine-tuning, merging and quantization, which is a neighbouring field that people building LLM systems draw on. Some notebooks offer automation for evaluation, merging and quantization, so there is practical material, but it serves mainly as a study resource.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 4374,
+     "output_tokens": 388,
+     "cost_usd": 0.0069413999999999995,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "homeassistant-ai/ha-mcp",
+   "run": 3,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The subject is smart home management: automations, dashboards, devices and troubleshooting in Home Assistant. Exposing this through an MCP server to assistants such as Claude or ChatGPT is how it is delivered and does not make it agent orchestration, an agent runner or a structured generation framework. It also does not address career operations, finance or general developer productivity. The README shows a documented project with end-to-end tests and a substantial tool set, so this is a matter of subject rather than quality, and it falls outside every focus area in the profile.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 4290,
+     "output_tokens": 327,
+     "cost_usd": 0.006327,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "bitcoin/bitcoin",
+   "run": 3,
+   "expected": "not-fit",
+   "verdict": "fit",
+   "judgment": "The repository itself does financial technology work named in the profile's FinTech & Global Wealth Systems area: it validates and relays payments on a network that moves value across borders, and its wallet lets users hold and send funds. This is substantial logic of its own, not a wrapper, and the README describes documentation, unit tests, Python integration tests and cross-platform CI, so no exclusion applies. It does not cover portfolio tracking, compliance or wealth management, and its node code is not the profile's Python stack, but it directly serves the payments part of the focus area.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3687,
+     "output_tokens": 920,
+     "cost_usd": 0.0121927,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "immich-app/immich",
+   "run": 3,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The repository's subject is personal media management: backup, albums, metadata and face or CLIP search over photos and videos. None of the profile's focus areas covers this. It is not about agents or LLM orchestration, career operations, financial systems or developer tooling. Its machine-learning search features and API keys support the photo library and do not bring it into any of those areas.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 4323,
+     "output_tokens": 267,
+     "cost_usd": 0.0057303,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+   "run": 3,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The repository's expertise is video game theorycrafting: damage and defence calculations, passive tree pathing, item crafting and build sharing for Path of Exile 2. This is outside every focus area in the profile, which covers AI agents, career workflow automation, FinTech and developer productivity. The calculation logic described is substantial, but its subject does not serve any of those areas.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3838,
+     "output_tokens": 282,
+     "cost_usd": 0.005831800000000001,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "MadsLorentzen/ai-job-search",
+   "run": 4,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The repository directly does work named in the profile's Career-Ops & Workflow Automation area: it automates application pipelines, with job scraping, posting evaluation, tailored CV and cover letter drafting, application tracking and interview preparation. The README excerpt describes a structured multi-command workflow built on Claude Code, which points to logic beyond a basic model wrapper. It also shows a CI badge, a setup guide and documented commands, so no exclusion clearly applies. The implementation code and test coverage were not inspected, so this assessment rests on the README excerpt.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 4200,
+     "output_tokens": 359,
+     "cost_usd": 0.006634,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ghostfolio/ghostfolio",
+   "run": 4,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The repository does portfolio tracking and wealth management, which the profile's FinTech & Global Wealth Systems area names directly. It has substantial logic of its own, including transaction and multi-account management, return calculations that include dividends, static risk analysis, and import and export, on a NestJS, PostgreSQL and Redis backend. No exclusion applies: it is neither a thin wrapper nor a frontend-only toy, and it is documented. Its TypeScript stack differs from the Python used in RepoRadar, but the area is defined by subject rather than language. The experimental MCP server is a secondary feature and does not affect the classification.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 4278,
+     "output_tokens": 388,
+     "cost_usd": 0.006935800000000001,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "moov-io/watchman",
+   "run": 4,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The profile's FinTech area names compliance tooling, and sanctions screening is a core compliance task that the repository performs itself. The README describes its own matching engine with list ingestion, in-memory indexing, multi-field scoring, ID-aware score adjustments and debug output explaining each hit, so it is far more than a wrapper. It is documented, exposes an HTTP API and a Go client, and shows a build status badge, so no exclusion applies. It is written in Go rather than the profile's Python stack, but it is a standalone service usable over HTTP, so this does not limit its relevance to the focus area. The experimental MCP support is incidental to the judgment.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 4223,
+     "output_tokens": 393,
+     "cost_usd": 0.0069803,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "astral-sh/uv",
+   "run": 4,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "Package, environment and project management is a direct developer workflow enhancer, delivered as a CLI, which matches the Developer Productivity & Tooling focus area. It has substantial logic of its own, including dependency resolution, a universal lockfile, workspaces, a global cache and Python version management, so it is not a wrapper. Being written in Rust does not matter, since it serves Python development, the main language of the profile's stack. No exclusion applies: the README shows extensive documentation and benchmarks, and nothing suggests the project is incomplete.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 4276,
+     "output_tokens": 342,
+     "cost_usd": 0.006471600000000001,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "pytest-dev/pytest-xdist",
+   "run": 4,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The profile's Developer Productivity & Tooling area names automated testing pipelines and developer workflow enhancers, and this pytest plugin does that work directly by distributing test execution across worker processes. It has its own execution and distribution logic, is Python like the profile's stack (which already uses pytest), and has published documentation and a test workflow, so no exclusion applies.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 3026,
+     "output_tokens": 289,
+     "cost_usd": 0.0058246,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "bregman-arie/devops-exercises",
+   "run": 4,
+   "expected": "maybe",
+   "verdict": "maybe",
+   "judgment": "The repository serves technical interview preparation, which the profile's Career-Ops area names. The doubt is that it is mostly questions and exercises, meaning study content rather than a preparation system or automated workflow, and the README excerpt shows no tooling or logic of its own. The README also notes that most of the material does not represent actual interviews. It is documented, and its subject is relevant, so it is a borderline match as reference material rather than a clear exclusion.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 4230,
+     "output_tokens": 443,
+     "cost_usd": 0.007476999999999999,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "beancount/beancount",
+   "run": 4,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "Beancount is financial technology in its own right: it defines a double-entry accounting language, loads the ledger and produces reports from it, which is core record-keeping within the profile's FinTech & Global Wealth Systems area. It has substantial logic of its own, including a grammar and processing engine, and is neither a wrapper nor a frontend-only toy. The README points to documentation and describes a stable version 3, so no exclusion is evident, although the excerpt does not show the test suite. Version 3 moved many former tools into separate projects, so anyone wanting broader portfolio or reporting features may need those companions. The code is licensed GPLv2 only, which matters if it is to be embedded in other software.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3844,
+     "output_tokens": 403,
+     "cost_usd": 0.007042399999999999,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "shiyu-coder/Kronos",
+   "run": 4,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "The profile's FinTech area names financial technology and algorithmic wealth management, and market forecasting from exchange candlestick data is core work for algorithmic finance. The repository has substantial logic of its own, with a custom hierarchical tokenizer, an autoregressive Transformer pretrained for K-line sequences, released model weights and fine-tuning scripts, so it is not a thin wrapper or frontend toy. The README excerpt documents the design and usage resources, and no exclusion clearly applies, although the excerpt says nothing about tests.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 4247,
+     "output_tokens": 363,
+     "cost_usd": 0.0066827,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "infiniflow/ragflow",
+   "run": 4,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "The profile's AI Agents & LLM Orchestration area covers agent runners and LLM generation frameworks, and this repository describes itself as a RAG engine combined with agent capabilities, meaning it does orchestration work itself rather than wrapping a model. It is a substantial system with its own retrieval logic, documentation and local deployment path, so none of the exclusions clearly applies. The README excerpt is cut off before the feature and architecture details, and it shows nothing about testing.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 4491,
+     "output_tokens": 334,
+     "cost_usd": 0.006421100000000001,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "mlabonne/llm-course",
+   "run": 4,
+   "expected": "maybe",
+   "verdict": "maybe",
+   "judgment": "The course covers LLM engineering, including building and deploying LLM applications, which people working in the profile's AI Agents & LLM Orchestration area depend on. The doubt is that it is mainly learning material (roadmaps, article links and notebooks), with much of its emphasis on model fundamentals, fine-tuning and quantization. It is not itself an agent system, runner or structured generation framework. The notebooks include some practical tooling, such as evaluation, merging and quantization helpers, but the excerpt presents them as companions to the educational content.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 4374,
+     "output_tokens": 363,
+     "cost_usd": 0.006695400000000001,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "homeassistant-ai/ha-mcp",
+   "run": 4,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The repository's expertise is smart home administration: creating automations, editing dashboards, controlling devices and diagnosing faults in Home Assistant. That subject falls outside all of the profile's focus areas. Being an MCP server used by Claude and other assistants is how it is delivered, and it does not make the project agent orchestration, an agent runner or a structured generation framework. The automation it performs is home automation, not career or application pipelines, and it is not a general developer productivity tool.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 4290,
+     "output_tokens": 322,
+     "cost_usd": 0.006281,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "bitcoin/bitcoin",
+   "run": 4,
+   "expected": "not-fit",
+   "verdict": "fit",
+   "judgment": "The repository is itself payment infrastructure: it validates and relays transactions on a global peer-to-peer money network and offers an optional wallet, which is an essential part of the cross-border payments work named in the profile's FinTech & Global Wealth Systems area. It has substantial logic of its own, and the README describes unit tests, Python functional tests, multi-platform CI and developer documentation, so no exclusion applies. It does not cover portfolio tracking, compliance tooling or wealth management, and it is mainly a protocol implementation outside the profile's Python-based stack, so it is more useful as a reference than as a component to adopt.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 654,
+     "cache_read_input_tokens": 3687,
+     "output_tokens": 1044,
+     "cost_usd": 0.0134287,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "immich-app/immich",
+   "run": 4,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The repository's subject is personal photo and video management and backup, which falls outside all of the profile's focus areas: AI agents and LLM orchestration, career operations, FinTech and wealth systems, and developer productivity tooling. Its CLIP and face search are machine-learning features serving media libraries, not agent or orchestration work, and its API keys and admin functions support its own users rather than developer workflows.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 4323,
+     "output_tokens": 287,
+     "cost_usd": 0.0059263,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+   "run": 4,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The repository's expertise is video game character theorycrafting: damage and defence calculations, passive tree planning and item crafting for Path of Exile 2. The README describes substantial calculation logic, but the subject falls outside every focus area in the profile, including AI agents, career operations, FinTech and developer tooling. Its maturity and feature depth do not change that.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3838,
+     "output_tokens": 278,
+     "cost_usd": 0.0057918,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "MadsLorentzen/ai-job-search",
+   "run": 5,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The purpose falls directly within the profile's Career-Ops & Workflow Automation area, which names application pipelines and interview preparation. The README describes a structured multi-command workflow covering scraping postings, fit evaluation, tailored application documents, interview preparation and tracking, so it does this work itself. It is built on Claude Code and likely relies substantially on prompt-driven commands, but the described end-to-end pipeline is more than a basic wrapper. The README shows a CI badge and links a setup guide, so no exclusion clearly applies, although the excerpt does not show the code or tests in detail.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 4200,
+     "output_tokens": 375,
+     "cost_usd": 0.006802,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ghostfolio/ghostfolio",
+   "run": 5,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "Portfolio tracking and wealth management are named directly in the profile's FinTech & Global Wealth Systems area. The README describes substantive logic of its own: transaction and multi-account management, return calculations including dividends across several time ranges, static risk analysis, and import and export, backed by a NestJS, PostgreSQL, Prisma and Redis backend. It is a full application rather than a wrapper or frontend-only toy, and it is documented, so no exclusion clearly applies. The TypeScript stack differs from the profile's Python projects, but the focus area is not tied to a language.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 4278,
+     "output_tokens": 380,
+     "cost_usd": 0.0068558000000000004,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "moov-io/watchman",
+   "run": 5,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "Sanctions screening is compliance tooling, which the profile's FinTech & Global Wealth Systems area names directly. The repository does this work itself: it ingests the lists, indexes them in memory, finds candidates and scores them with a multi-field matcher that handles identifiers and explains each hit, exposed through an HTTP API and a Go client. No exclusion applies, since it has its own matching logic, backend depth and documentation. It is written in Go rather than the Python used in the profile's active stack, but the focus area is not tied to a language.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 4223,
+     "output_tokens": 360,
+     "cost_usd": 0.0066463,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "astral-sh/uv",
+   "run": 5,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "Managing dependencies, environments and lockfiles is a developer workflow enhancer delivered as a CLI, squarely within the profile's Developer Productivity & Tooling area, which also centres on Python. Although it is written in Rust, its subject is the Python development workflow. It has substantial logic of its own, including dependency resolution, a universal lockfile, a global cache and workspace support, and it comes with extensive documentation, so no exclusion applies.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 4276,
+     "output_tokens": 313,
+     "cost_usd": 0.0061896,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "pytest-dev/pytest-xdist",
+   "run": 5,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The plugin does work that the Developer Productivity & Tooling area names directly: it improves automated testing pipelines and developer workflows, and it is Python tooling, matching the main stack in the profile, which already uses pytest. Distributing tests across worker processes is real logic of its own, not a thin wrapper, and the README points to hosted documentation while showing a test workflow badge, so no exclusion applies.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3026,
+     "output_tokens": 303,
+     "cost_usd": 0.005956599999999999,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "bregman-arie/devops-exercises",
+   "run": 5,
+   "expected": "maybe",
+   "verdict": "maybe",
+   "judgment": "The repository serves technical interview preparation, which the profile names under Career-Ops & Workflow Automation. The doubt is that the profile asks for interview preparation systems, while the README describes a body of questions and exercises to read and practise, extended through pull requests. It shows no tooling, automation or application logic for running or tracking preparation. It also says most of the questions do not represent an actual interview, so it works mainly as study material across DevOps topics.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 4230,
+     "output_tokens": 479,
+     "cost_usd": 0.007840999999999999,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "beancount/beancount",
+   "run": 5,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "Double-entry accounting is core financial technology, and a bookkeeping engine of this kind underpins personal and multi-currency wealth tracking, which the profile's FinTech & Global Wealth Systems area names. The repository has substantial logic of its own, with its own transaction language, parser and report generation, rather than wrapping another tool. It is documented, and no exclusion clearly applies. The README notes that version 3 is trimmed down and many tools have moved to separate projects, so portfolio or price-tracking features may require those companion packages, but the core ledger work sits squarely in the area.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 654,
+     "cache_read_input_tokens": 3844,
+     "output_tokens": 369,
+     "cost_usd": 0.0066944,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "shiyu-coder/Kronos",
+   "run": 5,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "The profile's FinTech area names financial technology and algorithmic wealth management, and forecasting market price series for quantitative tasks is direct work in that area. The repository has substantial logic of its own, including a specialised tokenizer that quantises OHLCV data, a pre-trained Transformer family and fine-tuning scripts, so it is not a thin wrapper. It ships models and documentation, and its live demo is backed by real modelling depth, so no exclusion clearly applies. The README excerpt does not show tests, but the documentation rules out treating it as an incomplete repository.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 4247,
+     "output_tokens": 376,
+     "cost_usd": 0.0068167,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "infiniflow/ragflow",
+   "run": 5,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "The profile's AI Agents & LLM Orchestration area covers agent systems and LLM orchestration, and the README describes a RAG engine fused with Agent capabilities, so the repository does this work itself and is not just a wrapper around a model. The excerpt points to substantial logic of its own, with a system architecture section, local deployment and documentation, and no exclusion evidently applies. The excerpt is cut off before the feature details and says nothing about tests, but the stated purpose is enough to place it in this focus area.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 4491,
+     "output_tokens": 342,
+     "cost_usd": 0.006501100000000001,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "mlabonne/llm-course",
+   "run": 5,
+   "expected": "maybe",
+   "verdict": "maybe",
+   "judgment": "The subject is LLM engineering, which borders on the profile's AI Agents & LLM Orchestration area, and the engineer-track material on building and deploying LLM applications supports work in that area. The doubt is that this is a course, made up of roadmaps, articles and notebooks, and does not itself run agents, orchestrate models or provide a structured generation framework. Much of the visible content concerns model fundamentals, fine-tuning, merging and quantization, which is a neighbouring field. The README excerpt is truncated before the detailed syllabus, so the depth of its agent coverage cannot be confirmed.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 4374,
+     "output_tokens": 382,
+     "cost_usd": 0.0068894,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "homeassistant-ai/ha-mcp",
+   "run": 5,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The repository's expertise is smart-home administration: automations, dashboards, devices and troubleshooting in Home Assistant. The profile's focus areas do not include home automation or IoT. Serving AI assistants through an MCP server, being written in Python and having end-to-end tests describe how it is delivered and built. It is not an agent runner, a multi-agent system, a coding agent or a structured generation framework, and its workflow automation concerns household devices rather than career operations. It therefore falls outside the profile's subjects.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 654,
+     "cache_read_input_tokens": 4290,
+     "output_tokens": 337,
+     "cost_usd": 0.006419,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "bitcoin/bitcoin",
+   "run": 5,
+   "expected": "not-fit",
+   "verdict": "maybe",
+   "judgment": "The repository has substantial logic of its own, documented unit and integration tests, and no exclusion applies. Its link to the profile's FinTech focus is that Bitcoin can carry value across borders and the software includes a wallet. The doubt is that its main subject is blockchain protocol and node infrastructure (peer-to-peer networking and block and transaction validation), a neighbouring field to the portfolio tracking, payment workflows, compliance tooling and wealth management the focus area describes. It matches mainly through the broad \"financial technology\" and \"cross-border payments\" wording, so it is a possible fit rather than a clear one.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3687,
+     "output_tokens": 682,
+     "cost_usd": 0.0098167,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "immich-app/immich",
+   "run": 5,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The repository's subject is personal media management: backup, albums, metadata and face or object search for photos and videos. None of the profile's focus areas covers this, since it is not about agents or LLM orchestration, career operations, financial systems, or developer tooling. Its CLIP and face-based search are machine learning features serving photo retrieval, and its API keys and self-hosted delivery do not move the subject into the profile.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 4323,
+     "output_tokens": 282,
+     "cost_usd": 0.005880300000000001,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+   "run": 5,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The repository's expertise is video game character theorycrafting: damage and defence calculations, passive tree planning and item crafting for Path of Exile 2. That subject is outside all of the profile's focus areas, which cover AI agents, career workflow automation, financial technology and developer tooling. The calculation engine appears to be substantial, original logic, but depth does not bring a gaming tool into scope.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3838,
+     "output_tokens": 293,
+     "cost_usd": 0.0059378,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "MadsLorentzen/ai-job-search",
+   "run": 6,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The repository does the work named in the profile's Career-Ops area: it automates application pipelines and interview preparation through commands for scraping postings, applying, preparing for interviews and tracking outcomes. The README excerpt describes a structured, multi-step workflow built on Claude Code, with a setup guide and a CI badge, which points to more than a basic wrapper around a model. Much of the logic is likely to be prompts and command definitions, and the excerpt does not show how deep the code or tests go. Even so, the workflow itself performs the job-application work, and no exclusion clearly applies.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 654,
+     "cache_read_input_tokens": 4200,
+     "output_tokens": 365,
+     "cost_usd": 0.00669,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ghostfolio/ghostfolio",
+   "run": 6,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The repository does portfolio tracking and wealth management, which the profile's FinTech focus area names directly. It has substantive logic of its own: transaction and multi-account management, return calculations including dividends across several time ranges, static risk analysis, and import and export, on a NestJS, PostgreSQL, Prisma and Redis backend. The excerpt does not explicitly confirm multi-currency handling, but the items in the focus area are alternatives, so this creates no doubt. The TypeScript stack differs from the profile's Python projects, but the focus area is not tied to a language. No exclusion applies: it is a full-stack application with a real backend and documentation, not a thin wrapper or frontend-only toy.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 4278,
+     "output_tokens": 423,
+     "cost_usd": 0.007281799999999999,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "moov-io/watchman",
+   "run": 6,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "Sanctions screening is compliance work, which the profile's FinTech & Global Wealth Systems area names directly as compliance tooling. The repository does that work itself: it downloads and indexes the lists, runs a multi-field matcher with handling for government IDs, offers an adjustable match threshold and explains each score, all behind an HTTP API and a Go client. No exclusion applies, since this is far more than a wrapper, has a backend and API, and is documented with a build workflow. Being written in Go rather than Python does not weaken the match, because the focus area is defined by its subject and not by a language.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 4223,
+     "output_tokens": 433,
+     "cost_usd": 0.0073763,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "astral-sh/uv",
+   "run": 6,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The repository does work the profile's Developer Productivity & Tooling area names: it is a command-line utility that improves developer workflows, covering dependency resolution, universal lockfiles, environment and interpreter management, and script running. It is a full package and project manager with its own logic rather than a wrapper, and it is documented, so no exclusion applies. It is written in Rust, but it serves Python projects, which matches the Python stack in the profile's RepoRadar pipeline.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 4276,
+     "output_tokens": 321,
+     "cost_usd": 0.0062696,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "pytest-dev/pytest-xdist",
+   "run": 6,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The plugin does work the profile's Developer Productivity & Tooling area names directly: it improves automated testing pipelines and developer workflows in Python by running tests in parallel. It has its own logic for spawning workers and distributing tests, and it ships documentation and a test workflow, so no exclusion applies. It also bears on RepoRadar, which uses pytest among its checks.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3026,
+     "output_tokens": 288,
+     "cost_usd": 0.0058066,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "bregman-arie/devops-exercises",
+   "run": 6,
+   "expected": "maybe",
+   "verdict": "maybe",
+   "judgment": "The material can be used for technical interview preparation, which the Career-Ops focus area names. The doubt is that, going by the README excerpt, the repository is mostly a static bank of questions and exercises rather than a system, tool or workflow that automates preparation. The authors also say most items do not represent an actual interview, and the collection serves general DevOps learning as much as job seeking. The excerpt shows documentation and contribution guidelines, so the incompleteness exclusion does not clearly apply.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 4230,
+     "output_tokens": 561,
+     "cost_usd": 0.008664999999999999,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "beancount/beancount",
+   "run": 6,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "Beancount is financial technology with its own logic: a dedicated grammar, a double-entry ledger engine and report generation over financial records. That falls squarely within the profile's FinTech & Global Wealth Systems area as a foundation for tracking accounts and wealth. The README points to external documentation, an issue tracker and a current stable v3 line, and describes a long-maintained project, so no exclusion clearly applies. The excerpt does not show test coverage or detail multi-currency features. In v3 many tools have moved to separate projects, leaving this repository as the trimmed core.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3844,
+     "output_tokens": 363,
+     "cost_usd": 0.0066424,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "shiyu-coder/Kronos",
+   "run": 6,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "The profile's FinTech area names financial technology and algorithmic wealth management, and market forecasting models for quantitative tasks are work within that scope. The repository has substantial logic of its own, described as a tokenizer that quantizes K-line data into hierarchical discrete tokens and an autoregressive Transformer pre-trained on them, with released fine-tuning scripts, model weights and documentation. It is not a thin wrapper or a frontend-only demo, so no exclusion clearly applies. The README excerpt does not show whether there are tests, but the documentation means it does not meet the exclusion for incomplete repositories.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 4247,
+     "output_tokens": 385,
+     "cost_usd": 0.0069026999999999995,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "infiniflow/ragflow",
+   "run": 6,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "The README describes an open-source RAG engine combined with agent capabilities, with its own system architecture, local deployment and documentation. Building and running agents over retrieved context falls within the profile's AI Agents & LLM Orchestration area. Retrieval is its lead product, but the agent capability is part of the engine itself, and covering only some of the area's listed items is not a doubt. It is a substantial system rather than a thin wrapper, and none of the exclusions applies on the evidence available. The excerpt does not show test coverage, but the repository is documented.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 4491,
+     "output_tokens": 355,
+     "cost_usd": 0.006623100000000001,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "mlabonne/llm-course",
+   "run": 6,
+   "expected": "maybe",
+   "verdict": "maybe",
+   "judgment": "The course sits next to the profile's AI Agents & LLM Orchestration area. Its subject is general LLM science and engineering, which much agent and orchestration work depends on, but the README excerpt presents it as educational material (roadmaps, articles and Colab notebooks) rather than an agent system, runner or structured generation framework. It includes some linked tooling for evaluation, merging, fine-tuning and quantization, mostly offered as notebooks, so it is useful background reading more than a component to build with. The documentation is substantial, so the exclusion for incomplete repositories does not clearly apply.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 4374,
+     "output_tokens": 657,
+     "cost_usd": 0.0096354,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "homeassistant-ai/ha-mcp",
+   "run": 6,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The subject is smart home management: the project's expertise lies in Home Assistant automations, dashboards and devices, and serving that through an MCP server to AI assistants is how it is delivered. It does not build agent orchestration, agent runners, coding agents or structured generation frameworks, and it does no work in career operations, FinTech or general developer tooling. The README points to a substantial project with end-to-end tests and documentation, but its domain falls outside every focus area in the profile.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 4290,
+     "output_tokens": 317,
+     "cost_usd": 0.006231,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "bitcoin/bitcoin",
+   "run": 6,
+   "expected": "not-fit",
+   "verdict": "maybe",
+   "judgment": "Bitcoin Core is financial technology in the broad sense: it validates and relays value transfers on a payment network and includes a wallet, so it could underpin cross-border payments. The doubt is that its own subject is cryptocurrency protocol and node infrastructure, a neighbouring field to what the profile's FinTech & Global Wealth Systems area names, such as multi-currency portfolio tracking, compliance tooling and algorithmic wealth management. It is mainly a match for the broad \"financial technology\" phrase and the payments item, and its core build is outside the profile's Python-centred stack, though its functional tests are written in Python. The README describes unit, integration and CI testing and further documentation, so no exclusion applies.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3687,
+     "output_tokens": 431,
+     "cost_usd": 0.007306699999999999,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "immich-app/immich",
+   "run": 6,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The subject is personal media management: backup, albums, metadata and photo search, which falls outside every focus area in the profile. Its face, object and CLIP search features use machine learning to serve photo retrieval, not agent orchestration or structured generation. Backing up files automatically is not the career or workflow automation the profile describes, and being a self-hosted application with an API does not make it developer tooling.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 4323,
+     "output_tokens": 277,
+     "cost_usd": 0.0058303,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+   "run": 6,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The subject is video game character theorycrafting, which falls outside every focus area in the profile. The README describes substantial calculation logic, but its expertise is in game mechanics, not AI agents, career workflows, financial technology or developer tooling.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 3838,
+     "output_tokens": 240,
+     "cost_usd": 0.0054158,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "MadsLorentzen/ai-job-search",
+   "run": 7,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The repository directly does work that the profile's Career-Ops area names: automating application pipelines and interview preparation, with scraping of postings, tailored applications and tracking. The README describes a structured multi-command workflow built on Claude Code that runs from profile setup to a tracked application, which points to its own workflow logic rather than a basic model wrapper. No exclusion clearly applies, as it has documentation, including a setup guide, and a CI badge, and it is not a frontend-only toy. The excerpt does not show the internals or the extent of testing, so this assessment of depth rests on the README.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 4200,
+     "output_tokens": 364,
+     "cost_usd": 0.0066879999999999995,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ghostfolio/ghostfolio",
+   "run": 7,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The repository directly does portfolio tracking and wealth management, which the profile's FinTech & Global Wealth Systems area names. The README describes real logic of its own: multi-account transaction management, return calculations including dividends across several time ranges, static risk analysis, and import and export, on a NestJS, PostgreSQL, Prisma and Redis backend. It is therefore neither a thin wrapper nor a frontend-only application, and no exclusion applies. The TypeScript stack differs from the profile's Python projects, but the subject matches the area squarely. An experimental MCP server for AI clients is a secondary feature.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 4278,
+     "output_tokens": 395,
+     "cost_usd": 0.0070057999999999995,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "moov-io/watchman",
+   "run": 7,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "Sanctions screening is compliance tooling, which the profile's FinTech area names directly, and it is a core step in cross-border payments. The repository does the screening itself, with list ingestion, in-memory indexing, multi-field scoring that handles government IDs and crypto addresses, debug output explaining each score, and an HTTP API and Go client. This is substantial logic of its own, so the wrapper and frontend-only exclusions do not apply, and the documentation and build workflow give no sign of an incomplete project. It is written in Go rather than the Python used by the profile's active project, but the focus area is not limited by language.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 4223,
+     "output_tokens": 381,
+     "cost_usd": 0.0068603,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "astral-sh/uv",
+   "run": 7,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The repository does work the Developer Productivity & Tooling area names: it is a CLI utility and developer workflow enhancer that handles dependency resolution, lockfiles, virtual environments, script execution and Python version management. It has substantial logic of its own, with its own resolver-driven project management, global cache and workspace support, so it is not a thin wrapper. It is written in Rust, but it serves Python workflows, which match the profile's main stack. The README points to documentation and benchmarks, and no exclusion applies.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 4276,
+     "output_tokens": 338,
+     "cost_usd": 0.0064316,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "pytest-dev/pytest-xdist",
+   "run": 7,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The repository speeds up test execution, which falls under the profile's Developer Productivity & Tooling area through automated testing pipelines and developer workflow enhancers. It does this work itself, spawning worker processes and distributing tests among them as a pytest plugin, so it is not a thin wrapper. It has published documentation and a test workflow, and no exclusion applies. It is also in Python and works with pytest, which the profile's RepoRadar project already uses for its checks.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3026,
+     "output_tokens": 324,
+     "cost_usd": 0.0061666,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "bregman-arie/devops-exercises",
+   "run": 7,
+   "expected": "maybe",
+   "verdict": "maybe",
+   "judgment": "The repository serves technical interview preparation, which the profile's Career-Ops area names. The doubt is that it is mostly static content: a bank of questions and exercises, not a system, tool or workflow that automates preparation, tracking or application pipelines. The README also cautions that most items do not represent actual interviews, and its subject leans toward general DevOps learning. It is documented and accepts contributions, but the excerpt shows no tooling or logic of its own.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 4230,
+     "output_tokens": 318,
+     "cost_usd": 0.006231,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "beancount/beancount",
+   "run": 7,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "Double-entry accounting is financial technology in its own right, and the profile's FinTech area covers financial technology and multi-currency portfolio tracking. The repository does this work itself, with its own language, grammar and reporting logic, so it is not a wrapper or a frontend-only toy. It is documented, with external docs and installation guidance, and no exclusion clearly applies. The README notes that version 3 is trimmed down and many former tools now live in separate projects, but the core ledger language and processing remain the substance of the repository.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3844,
+     "output_tokens": 346,
+     "cost_usd": 0.0064724,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "shiyu-coder/Kronos",
+   "run": 7,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "The profile's FinTech & Global Wealth Systems area names financial technology and algorithmic wealth management, and market forecasting from price data is work within algorithmic wealth management. The repository has substantial logic of its own: a tokenizer that quantizes K-line data into hierarchical discrete tokens, an autoregressive Transformer pretrained on those tokens, released model weights and fine-tuning scripts. It is therefore not a thin wrapper or a frontend toy, and it is documented, so no exclusion clearly applies. The README excerpt does not show whether there are tests, and it does not establish that forecasts are reliable enough for portfolio decisions.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 4247,
+     "output_tokens": 397,
+     "cost_usd": 0.0070266999999999994,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "infiniflow/ragflow",
+   "run": 7,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "The repository is an engine that combines retrieval with agent capabilities, which places it in the profile's AI Agents & LLM Orchestration area: running agents and orchestrating language models over retrieved context. It is a substantial system with its own architecture, documentation and local deployment, not a thin wrapper or a frontend-only application, so no exclusion is evident from the README. Its emphasis on retrieval does not count against it, since agent capabilities are part of the product itself.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 4491,
+     "output_tokens": 331,
+     "cost_usd": 0.006383100000000001,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "mlabonne/llm-course",
+   "run": 7,
+   "expected": "maybe",
+   "verdict": "maybe",
+   "judgment": "The course covers LLM knowledge that work in the profile's AI Agents & LLM Orchestration area depends on, including an LLM Engineer track on building and deploying LLM applications. The doubt is that it is learning material: a roadmap, reading links and Colab notebooks, not an agent system, runner or structured generation framework. Much of the visible material also concerns model building, such as fine-tuning, merging, quantization and evaluation, which neighbours orchestration. The README excerpt is truncated, so the depth of any agent-specific content cannot be assessed.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 4374,
+     "output_tokens": 620,
+     "cost_usd": 0.0092654,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "homeassistant-ai/ha-mcp",
+   "run": 7,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The repository's expertise is smart-home administration: creating automations, editing dashboards, controlling devices and diagnosing faults in Home Assistant. The profile's focus areas do not include home automation. Delivery as an MCP server for Claude or ChatGPT makes it a bridge that agents can use, but it does not do agent orchestration, running or structured generation, and being built in Python with end-to-end tests does not bring its subject into developer productivity tooling.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 4290,
+     "output_tokens": 326,
+     "cost_usd": 0.006317,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "bitcoin/bitcoin",
+   "run": 7,
+   "expected": "not-fit",
+   "verdict": "maybe",
+   "judgment": "This is a full node and reference implementation for a payment network, with substantial logic of its own, unit and functional tests and documentation, so no exclusion applies. The doubt is how far it belongs in the profile's FinTech area: its subject is blockchain protocol and consensus infrastructure, a neighbouring field. It can carry cross-border value transfers and includes a wallet, but it does not do multi-currency portfolio tracking, compliance tooling or algorithmic wealth management. It is also primarily a systems codebase, with Python used for integration tests, which is some distance from the profile's Python-based active work.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 3687,
+     "output_tokens": 381,
+     "cost_usd": 0.0068107,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "immich-app/immich",
+   "run": 7,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The subject is personal photo and video management, which falls outside all of the profile's focus areas: agents and LLM orchestration, career and workflow automation, FinTech and wealth systems, and developer productivity tooling. Features such as CLIP and face search use machine learning to organise a media library, not to build or orchestrate agents. API keys and self-hosting are delivery details and do not make it a developer tool.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 4323,
+     "output_tokens": 288,
+     "cost_usd": 0.005940300000000001,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+   "run": 7,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The repository's expertise is video game character theorycrafting: damage and defence calculations, passive tree planning and item crafting for Path of Exile 2. That subject falls outside all of the profile's focus areas. It is not about AI agents, career workflows, financial technology or developer tooling. The calculation engine and planner appear substantial, but depth of logic does not bring a gaming subject into the profile.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3838,
+     "output_tokens": 291,
+     "cost_usd": 0.005917800000000001,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "MadsLorentzen/ai-job-search",
+   "run": 8,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The repository directly does work named in the profile's Career-Ops area: it automates application pipelines and interview preparation, with scrape, apply and interview commands and a flow that ends in a tracked record. The README describes a structured multi-command workflow built on Claude Code rather than a bare model wrapper, although the excerpt shows little of the underlying code, so the depth of its custom logic is judged from that description. It has documentation, including a setup guide, and a CI badge, so the exclusion for incomplete repositories does not evidently apply.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 4200,
+     "output_tokens": 342,
+     "cost_usd": 0.006468,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ghostfolio/ghostfolio",
+   "run": 8,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The repository directly does portfolio tracking and wealth management, which the profile's FinTech & Global Wealth Systems area names. It has substantial logic of its own, including multi-account transaction handling, performance calculations that include dividends, static risk analysis and import/export, backed by a NestJS, PostgreSQL and Redis server, so it is not a frontend-only toy or a thin wrapper. The TypeScript stack and the experimental MCP server do not change the subject, and no exclusion clearly applies based on the README excerpt.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 4278,
+     "output_tokens": 356,
+     "cost_usd": 0.0066158,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "moov-io/watchman",
+   "run": 8,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The repository does compliance tooling, which the profile's FinTech & Global Wealth Systems area names directly, and sanctions screening is an essential part of cross-border payments. It has substantial logic of its own, including list ingestion, in-memory indexing, multi-field matching and scoring, and explainable hit output, exposed through an HTTP API and Go client, so it is not a thin wrapper or a frontend-only toy. The README shows documentation and a build workflow, and no exclusion applies. It is written in Go rather than Python, but it runs as a standalone service and the focus area is not tied to a language.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 4223,
+     "output_tokens": 371,
+     "cost_usd": 0.0067603,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "astral-sh/uv",
+   "run": 8,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The repository directly does developer workflow tooling: it is a CLI that handles dependency resolution, locking, environments, Python version management, script running and publishing, which falls under the profile's \"developer workflow enhancers\" and \"clean CLI utilities\". It is written in Rust, but it serves Python, the main language of the profile's stack. It implements its own substantial logic, including a universal lockfile, a global cache and workspaces, rather than wrapping existing tools, and the README points to documentation and benchmarks, so no exclusion applies.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 4276,
+     "output_tokens": 340,
+     "cost_usd": 0.006455600000000001,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "pytest-dev/pytest-xdist",
+   "run": 8,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The profile's Developer Productivity & Tooling area names automated testing pipelines, high-performance Python systems and developer workflow enhancers, and this plugin does that work directly by running a pytest suite in parallel across worker processes. It has its own execution and distribution logic rather than being a thin wrapper, and it comes with hosted documentation and a test workflow, so no exclusion applies. It also matches the pytest-based checks in the RepoRadar stack.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3026,
+     "output_tokens": 314,
+     "cost_usd": 0.006070600000000001,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "bregman-arie/devops-exercises",
+   "run": 8,
+   "expected": "maybe",
+   "verdict": "maybe",
+   "judgment": "The repository touches the technical interview preparation part of the profile's Career-Ops area, since its questions and exercises can be used that way. The doubt is that the README presents it mainly as study material: a question-and-exercise collection rather than a preparation system, with no tooling or automation described in the excerpt. It also notes that most questions do not represent an actual interview. Its DevOps and SRE subject matter may be useful for preparation, but it supplies content for that work and does not run or automate it.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 4230,
+     "output_tokens": 495,
+     "cost_usd": 0.008001,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "beancount/beancount",
+   "run": 8,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "The repository does financial technology work itself: it defines a bookkeeping language with its own grammar, parses transaction records and produces reports from them. That is real core logic, and double-entry accounting is a foundation of the profile's FinTech area, which covers financial technology and portfolio tracking. No exclusion applies, since it is not a wrapper or a frontend-only toy and it has published documentation. The README notes that version 3 is trimmed down, with most of the former tools moved to separate projects, so reporting and web features may partly live outside this repository, but the core accounting engine remains its subject.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3844,
+     "output_tokens": 366,
+     "cost_usd": 0.0066684000000000005,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "shiyu-coder/Kronos",
+   "run": 8,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "The profile's FinTech area includes financial technology and algorithmic wealth management, and forecasting market price series for quantitative tasks is direct work in that space. The repository has substantial logic of its own: a tokenizer that quantizes K-line data into hierarchical discrete tokens, an autoregressive Transformer pre-trained on those tokens, released model weights and fine-tuning scripts. No exclusion applies, since it is not a wrapper or a frontend toy and it is documented. The README excerpt does not show whether tests exist, but the documentation rules out treating it as an incomplete repository. It does not cover portfolio tracking, payments or compliance, but those are alternative items within the area.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 4247,
+     "output_tokens": 414,
+     "cost_usd": 0.0071966999999999995,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "infiniflow/ragflow",
+   "run": 8,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "The repository is an open-source RAG engine that also provides agent capabilities, so it does LLM orchestration work itself with substantial logic of its own rather than wrapping a model API. The excerpt shows documentation, a system architecture section, releases and local deployment, and nothing indicates that an exclusion applies. Its web frontend sits on top of a backend engine, so it is not a frontend-only application. The excerpt is cut off early and does not show test coverage, but it gives no sign that tests or documentation are missing.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 4491,
+     "output_tokens": 345,
+     "cost_usd": 0.0065271,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "mlabonne/llm-course",
+   "run": 8,
+   "expected": "maybe",
+   "verdict": "maybe",
+   "judgment": "The course's subject is LLM engineering, including building and deploying LLM applications. That is a neighbouring field to the profile's AI Agents & LLM Orchestration area and underpins work there. The specific doubt is that it is educational material (a reading roadmap, articles and Colab notebooks) and does not itself run agents, orchestrate them or provide a structured generation framework. Some linked notebooks and tools cover evaluation, merging, fine-tuning and quantization, which concern model building more than orchestration.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 4374,
+     "output_tokens": 353,
+     "cost_usd": 0.0065914,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "homeassistant-ai/ha-mcp",
+   "run": 8,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The repository's expertise is smart home management: creating automations, editing dashboards, controlling devices and diagnosing faults in Home Assistant. That subject falls outside all of the profile's focus areas. Being an MCP server that AI assistants call is how the capability is delivered. It is not agent orchestration, an agent runner, a coding agent or a structured generation framework. The automation it offers is for households, not career operations, and it is not a general developer productivity tool.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 4290,
+     "output_tokens": 468,
+     "cost_usd": 0.007732999999999999,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "bitcoin/bitcoin",
+   "run": 8,
+   "expected": "not-fit",
+   "verdict": "maybe",
+   "judgment": "The repository is a substantial implementation with its own logic, unit tests and functional tests, so no exclusion applies. Its subject is Bitcoin consensus, peer-to-peer networking and validation, with an optional wallet. This touches the profile's FinTech area through financial technology and cross-border value transfer, but it is protocol infrastructure for a single cryptocurrency and does not do multi-currency portfolio tracking, compliance tooling or wealth management. The specific doubt is that it sits in a neighbouring field of blockchain infrastructure, and it is primarily C++ rather than the Python stack of the profile's active project.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3687,
+     "output_tokens": 396,
+     "cost_usd": 0.0069567,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "immich-app/immich",
+   "run": 8,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The repository's subject is personal photo and video management, which falls outside every focus area in the profile: AI agents and LLM orchestration, career operations, fintech and wealth systems, and developer productivity tooling. Its search by objects, faces and CLIP is machine learning applied to a media library, not agent orchestration or structured generation. Features such as API keys, OAuth and background backup serve the photo product and do not make it a developer or workflow automation tool.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 4323,
+     "output_tokens": 302,
+     "cost_usd": 0.0060803,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+   "run": 8,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The repository's expertise is video game character build planning: damage and defence calculations, passive skill trees, item crafting and build sharing for Path of Exile 2. That subject falls outside every focus area in the profile, which covers AI agents, career and workflow automation, FinTech and developer productivity. It appears to have substantial calculation logic of its own, but that does not bring a gaming tool into the profile's scope.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 3838,
+     "output_tokens": 300,
+     "cost_usd": 0.0060158,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "MadsLorentzen/ai-job-search",
+   "run": 9,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The purpose falls squarely within the profile's Career-Ops & Workflow Automation area, which names application pipelines, candidate tracking and technical interview preparation. The README excerpt describes a structured workflow with commands for scraping postings, applying, interview preparation and tracking applications, and it shows a CI badge and a setup guide, so no exclusion clearly applies. It is built on Claude Code and may rely heavily on prompt-driven instructions, but the excerpt presents an end-to-end workflow rather than a thin wrapper or a set of samples. The depth of its underlying code and tests could not be confirmed from the truncated excerpt.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 4200,
+     "output_tokens": 386,
+     "cost_usd": 0.006904,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ghostfolio/ghostfolio",
+   "run": 9,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "Portfolio tracking and wealth management are named directly in the profile's FinTech focus area, and this repository does that work itself: transaction and multi-account management, performance calculation including dividends, static risk analysis, and import and export, on a NestJS, PostgreSQL and Redis backend. It is therefore neither a thin wrapper nor a frontend-only application, and it is documented with self-hosting instructions. The TypeScript stack differs from the Python one used in RepoRadar, but the focus area is not limited by language, and the experimental MCP server is a secondary feature that does not change the classification.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 4278,
+     "output_tokens": 379,
+     "cost_usd": 0.0068418,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "moov-io/watchman",
+   "run": 9,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "Sanctions screening is compliance tooling, which the profile's FinTech area names directly, and it is an essential step in cross-border payments. The README describes substantial logic of its own: list ingestion, in-memory indexing, a multi-field scoring matcher with ID-aware adjustments, explainable score breakdowns, and an HTTP API and Go client, so it is not a wrapper or a frontend-only application. It is documented and shows a build workflow badge, so no exclusion applies. It is written in Go rather than the profile's Python stack, but the focus area is not tied to a language.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 4223,
+     "output_tokens": 382,
+     "cost_usd": 0.0068743,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "astral-sh/uv",
+   "run": 9,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The profile's Developer Productivity & Tooling area names clean CLI utilities and developer workflow enhancers, and this is a command-line tool that does that work directly: dependency resolution, lockfiles, environment and Python version management, and script and tool execution. It has substantial logic of its own, including its own resolver, global cache and workspace support, so it is not a thin wrapper. It is written in Rust, but it serves Python development, which matches the profile's Python pipeline stack. The documentation is extensive, and no exclusion applies.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 654,
+     "cache_read_input_tokens": 4276,
+     "output_tokens": 343,
+     "cost_usd": 0.0064776,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "pytest-dev/pytest-xdist",
+   "run": 9,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The profile's Developer Productivity & Tooling area names automated testing pipelines, high-performance Python systems and developer workflow enhancers. This pytest plugin does that work directly by spawning worker processes and distributing tests among them to cut execution time, which also matches the pytest-based checks in the RepoRadar stack. It has its own distribution logic rather than being a thin wrapper, and the README points to hosted documentation and a test workflow, so no exclusion applies.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3026,
+     "output_tokens": 316,
+     "cost_usd": 0.006086599999999999,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "bregman-arie/devops-exercises",
+   "run": 9,
+   "expected": "maybe",
+   "verdict": "maybe",
+   "judgment": "The material can be used for technical interview preparation, which the profile's Career-Ops & Workflow Automation area names. The doubt is that the area describes tools, scripts, workflows and systems, while the README presents a body of questions and exercises, with no sign of logic for running practice sessions, tracking progress or automating any part of preparation. It supplies an input to interview preparation rather than a system that does it. The README also cautions that most of the questions don't represent an actual interview, and that the collection covers learning DevOps topics more broadly.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 4230,
+     "output_tokens": 494,
+     "cost_usd": 0.007994999999999999,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "beancount/beancount",
+   "run": 9,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "Beancount is financial technology with substantial logic of its own: a bookkeeping language with its own grammar, transaction processing and report generation, implementing double-entry accounting that underpins the personal and multi-currency portfolio tracking named in the profile's FinTech & Global Wealth Systems area. No exclusion applies, since it is neither a thin wrapper nor a frontend-only toy, and it has published documentation. Version 3 moved many of the former bundled tools into separate projects, but the core accounting engine remains here.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 3844,
+     "output_tokens": 349,
+     "cost_usd": 0.0064984,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "shiyu-coder/Kronos",
+   "run": 9,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "The profile's FinTech area names financial technology and algorithmic wealth management, and market forecasting models for quantitative work fall directly within these. The repository has substantial logic of its own, described as a two-stage design with a specialized K-line tokenizer feeding an autoregressive Transformer, along with released model weights and fine-tuning scripts, so it is not a thin wrapper. It is also documented and not a frontend-only toy. The README excerpt does not show tests, but the exclusion targets incomplete repositories lacking both tests and documentation, so it does not clearly apply.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 4247,
+     "output_tokens": 376,
+     "cost_usd": 0.0068127,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "infiniflow/ragflow",
+   "run": 9,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "The README describes an open-source RAG engine combined with agent capabilities, with its own system architecture, local deployment and documentation. Building and running LLM agents over retrieved context is work that the profile's AI Agents & LLM Orchestration area covers, and this is a substantial engine with its own logic rather than a thin wrapper. It ships a web UI but is not a frontend-only application, and no other exclusion is evident from the excerpt.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 4491,
+     "output_tokens": 319,
+     "cost_usd": 0.0062671,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "mlabonne/llm-course",
+   "run": 9,
+   "expected": "maybe",
+   "verdict": "maybe",
+   "judgment": "The course sits next to the profile's AI Agents & LLM Orchestration area: its subject is LLM knowledge and engineering, which people building agents depend on, including a part on creating and deploying LLM applications. It does not itself run agents, orchestrate them or provide a structured generation framework. Based on the README excerpt, it is mainly educational material, meaning roadmaps, article links and Colab notebooks, with some linked one-click tools for evaluation, merging, fine-tuning and quantization. That makes it a learning resource with sample notebooks more than working orchestration software, which is the specific doubt about how far it belongs in the area.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 4374,
+     "output_tokens": 394,
+     "cost_usd": 0.0070014,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "homeassistant-ai/ha-mcp",
+   "run": 9,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The repository's expertise is smart-home management with Home Assistant, which is outside every focus area in the profile. It is an MCP server that exposes Home Assistant operations to assistants such as Claude or ChatGPT, but using a language model or plugging into agents does not make it agent orchestration: the README excerpt shows no multi-agent system, agent runner or structured generation framework. Its home automations are also unrelated to the profile's workflow automation area, which centres on talent discovery, application pipelines and interview preparation.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 4290,
+     "output_tokens": 488,
+     "cost_usd": 0.007937,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "bitcoin/bitcoin",
+   "run": 9,
+   "expected": "not-fit",
+   "verdict": "maybe",
+   "judgment": "The repository is a full Bitcoin node with its own validation and networking logic, documented unit and functional tests, and an optional wallet, so no exclusion applies. It relates to the profile's FinTech & Global Wealth Systems area as financial technology and a means of moving value across borders. The doubt is that its main subject is blockchain consensus and peer-to-peer protocol infrastructure, a neighbouring field to the portfolio tracking, payment applications, compliance tooling and wealth management the area describes. It matches mainly the broad \"financial technology\" phrase and, loosely, cross-border payments, and the README indicates a codebase outside the Python-centred stack, with Python used for functional tests.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 3687,
+     "output_tokens": 412,
+     "cost_usd": 0.007120699999999999,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "immich-app/immich",
+   "run": 9,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The repository's subject is personal media management: photo and video backup, browsing, sharing and search. That falls outside all of the profile's focus areas, which cover AI agents and LLM orchestration, career and recruiting workflows, FinTech and wealth systems, and developer productivity tooling. Its object, face and CLIP search uses machine learning to find media, which is not agent orchestration or structured generation, and its API keys and admin features serve the photo service itself, not developer workflows.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 4323,
+     "output_tokens": 307,
+     "cost_usd": 0.0061343000000000005,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+   "run": 9,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The subject is video game character theorycrafting, which falls outside every focus area in the profile: it is not about AI agents or LLM orchestration, career or workflow automation, financial technology, or developer tooling. The README describes substantial calculation logic, but that expertise serves game mechanics, so its depth does not bring it into scope.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3838,
+     "output_tokens": 268,
+     "cost_usd": 0.0056918,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "MadsLorentzen/ai-job-search",
+   "run": 10,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The purpose falls squarely within the profile's Career-Ops & Workflow Automation area, which names application pipelines and interview preparation. The README excerpt describes a structured workflow with commands for scraping postings, applying, preparing for interviews and tracking results, running on Claude Code. No exclusion clearly applies: the workflow goes beyond a thin model wrapper, it is not a frontend-only application, and there is documentation, including a setup guide, plus a CI badge. The excerpt does not show how much of the logic is code rather than prompt instructions, or how thorough the tests are.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 4200,
+     "output_tokens": 366,
+     "cost_usd": 0.006708,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "ghostfolio/ghostfolio",
+   "run": 10,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "Portfolio tracking and wealth management are named directly in the profile's FinTech & Global Wealth Systems area. The repository does this work itself, with multi-account transaction management, return calculations including dividends, static risk analysis, and import and export, on a NestJS, PostgreSQL and Redis backend. It is therefore not a thin wrapper or a frontend-only toy, and the README documents features and self-hosting. The TypeScript stack differs from the profile's Python projects, but the focus area is not tied to a language.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 4278,
+     "output_tokens": 352,
+     "cost_usd": 0.0065798,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "moov-io/watchman",
+   "run": 10,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "Sanctions screening is compliance tooling, which the profile's FinTech focus area names directly, and it is central to cross-border payments. The repository does this work itself: it ingests the lists, indexes them in memory, and scores entities with a multi-field matcher that weighs names, government IDs and other attributes and can explain each result. It is therefore much more than a wrapper. It has documentation and an API, and the README shows a build workflow badge, so no exclusion is apparent. It is written in Go rather than Python, but it can be run as a Docker service and called over HTTP.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 4223,
+     "output_tokens": 464,
+     "cost_usd": 0.007686299999999999,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "astral-sh/uv",
+   "run": 10,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The repository directly does the work named under Developer Productivity & Tooling: it is a CLI utility that improves developer workflows around Python packaging and project management. It has substantial logic of its own, including dependency resolution, universal lockfiles, a deduplicating global cache and Python version management, so it is not a thin wrapper. It is written in Rust, but its users are Python developers, which matches the Python-based pipeline in the profile and could serve its dependency setup locally and in CI. The README points to documentation and benchmarks, and no exclusion applies.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 4276,
+     "output_tokens": 352,
+     "cost_usd": 0.0065796,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "pytest-dev/pytest-xdist",
+   "run": 10,
+   "expected": "fit",
+   "verdict": "fit",
+   "judgment": "The plugin does work the profile's Developer Productivity & Tooling area names: it improves automated testing pipelines and developer workflows in Python by spawning worker processes and distributing tests among them. That is real execution and scheduling logic, not a wrapper, and the README points to hosted documentation and a test workflow, so no exclusion applies. It also matches the profile's RepoRadar stack, which uses pytest for its checks.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 3026,
+     "output_tokens": 306,
+     "cost_usd": 0.005994600000000001,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "bregman-arie/devops-exercises",
+   "run": 10,
+   "expected": "maybe",
+   "verdict": "maybe",
+   "judgment": "The profile's Career-Ops area names technical interview preparation systems, and this repository serves that need with a broad bank of DevOps, SRE, cloud, Linux and programming questions. The doubt is that it is mainly static study content, not a system or automation with logic of its own, as far as the README excerpt shows. The README also says most of the questions don't represent an actual interview, so it supplies material for preparation without automating or running any part of the process.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 655,
+     "cache_read_input_tokens": 4230,
+     "output_tokens": 312,
+     "cost_usd": 0.006167000000000001,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "beancount/beancount",
+   "run": 10,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "Double-entry accounting software is financial technology, and the profile's FinTech focus covers tracking multi-currency wealth and related financial systems. The repository does this work itself, with its own bookkeeping language and grammar, loading of ledgers into memory and report generation, so it is no thin wrapper. No exclusion applies: it is documented and is a backend tool rather than a frontend-only toy. The README says version 3 is trimmed down and many tools moved into separate projects, but the core accounting engine is what matters for this focus area.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3844,
+     "output_tokens": 350,
+     "cost_usd": 0.0065124,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "shiyu-coder/Kronos",
+   "run": 10,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "The profile's FinTech area names financial technology and algorithmic wealth management. Forecasting market K-lines is core work for algorithmic, quantitative finance. The repository has substantial logic of its own: a tokenizer that turns OHLCV data into hierarchical discrete tokens, an autoregressive Transformer pre-trained on those tokens, a family of released models and fine-tuning scripts. No exclusion clearly applies, since it is not a wrapper or a frontend-only toy and it is documented. The README excerpt does not show the state of its tests, and it does not cover portfolio tracking, payments or compliance, but the items in the focus area are alternatives.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 654,
+     "cache_read_input_tokens": 4247,
+     "output_tokens": 403,
+     "cost_usd": 0.0070747,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "infiniflow/ragflow",
+   "run": 10,
+   "expected": "maybe",
+   "verdict": "fit",
+   "judgment": "The profile's AI Agents & LLM Orchestration area covers agent systems and LLM orchestration, and the README describes an open-source RAG engine fused with agent capabilities, offered for local deployment or as a cloud service. That is substantive engine work in its own right, not a thin wrapper, with documentation and a system architecture behind it, and no exclusion evidently applies. The excerpt is cut off early, so the detail of the agent features is not shown, but the stated combination of retrieval and agent orchestration places it within the focus area.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 4491,
+     "output_tokens": 344,
+     "cost_usd": 0.0065211,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "mlabonne/llm-course",
+   "run": 10,
+   "expected": "maybe",
+   "verdict": "maybe",
+   "judgment": "The course includes an LLM Engineer track on building and deploying LLM applications, which touches the profile's AI Agents & LLM Orchestration area. The specific doubt is that it is mostly learning material (reading roadmaps, articles and Colab notebooks) rather than a system that runs agents, orchestrates models or produces structured generation. Much of it also concerns neighbouring subjects such as maths fundamentals, fine-tuning, quantization and model merging. The listed tools are mainly one-click notebooks, and the excerpt is truncated, so how deeply agents and orchestration are covered cannot be confirmed from it.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 4374,
+     "output_tokens": 383,
+     "cost_usd": 0.0068994,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "homeassistant-ai/ha-mcp",
+   "run": 10,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The repository's expertise is smart home management: building automations, editing dashboards and diagnosing devices in Home Assistant. That subject falls outside every focus area in the profile. Exposing these operations as an MCP server for assistants such as Claude or ChatGPT is how the capability is delivered. It does not make this an agent orchestration system, agent runner or structured generation framework. The workflow automation in the profile concerns talent, application and interview pipelines, not home devices.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 4290,
+     "output_tokens": 309,
+     "cost_usd": 0.006147,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "bitcoin/bitcoin",
+   "run": 10,
+   "expected": "not-fit",
+   "verdict": "maybe",
+   "judgment": "Bitcoin Core is financial infrastructure with deep logic of its own, documented unit and functional tests, and no applicable exclusion. The doubt is how far it belongs in the profile's FinTech focus: its main subject is consensus validation and peer-to-peer networking for one cryptocurrency, a neighbouring field to the named areas of portfolio tracking, cross-border payments, compliance tooling and algorithmic wealth management. It can move value across borders and includes an optional wallet, but it is mainly a protocol node, written largely outside the profile's Python-centred stack, with Python used for its integration tests.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 656,
+     "cache_read_input_tokens": 3687,
+     "output_tokens": 401,
+     "cost_usd": 0.007006699999999999,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "immich-app/immich",
+   "run": 10,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The subject is personal photo and video management, which falls outside every focus area in the profile: it is not agent or LLM orchestration, career or recruiting automation, financial technology, or developer tooling. Features such as CLIP and face search, multi-user support and API keys are parts of a media library and do not move it into any of those areas.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 4323,
+     "output_tokens": 255,
+     "cost_usd": 0.005614300000000001,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  },
+  {
+   "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+   "run": 10,
+   "expected": "not-fit",
+   "verdict": "not-fit",
+   "judgment": "The repository's expertise is video game character theorycrafting: damage and defence calculations, passive tree planning and item crafting for Path of Exile 2. It appears to have substantial logic of its own, but that subject falls outside every focus area in the profile, since it does not involve AI agents or LLM orchestration, career operations, financial technology or developer productivity tooling.",
+   "calls": [
+    {
+     "input_tokens": 2,
+     "cache_creation_input_tokens": 657,
+     "cache_read_input_tokens": 3838,
+     "output_tokens": 282,
+     "cost_usd": 0.0058358,
+     "models": [
+      "claude-sonnet-5-6"
+     ]
+    }
+   ]
+  }
+ ]
+}

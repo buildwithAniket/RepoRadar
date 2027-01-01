@@ -1,0 +1,79 @@
+# Judge answer key, development set. Labels confirmed by the profile owner on 2026-12-31.
+- repo: pydantic/monty
+  verdict: fit
+  why: Sandbox for running agent-written code
+- repo: pingdotgg/t3code
+  verdict: fit
+  why: Control plane for several coding agents
+- repo: NVIDIA/NOCA
+  verdict: fit
+  why: Computer-use agent and runner
+- repo: 1jehuang/jcode
+  verdict: fit
+  why: Multi-agent coding harness
+- repo: ccch1mneyyy/dsh-Go
+  verdict: fit
+  why: One app for many coding agents
+- repo: ccch1mneyyy/dsh-TUI
+  verdict: fit
+  why: Terminal front end for DSH, Claude and Codex
+- repo: google-gemini/demolab
+  verdict: maybe
+  why: Has a multi-agent research skill, but the other three are frontend or visuals
+- repo: openai/plugins
+  verdict: maybe
+  why: Extends Codex, but is a collection of examples
+- repo: aquasecurity/trivy
+  verdict: maybe
+  why: Command-line tool used in CI, but its job is security scanning
+- repo: nextlevelbuilder/ui-ux-pro-max-skill
+  verdict: not-fit
+  why: Design guidance packaged as a skill
+- repo: 0x0funky/agent-sprite-forge
+  verdict: not-fit
+  why: Game art packaged as skills
+- repo: Jakubantalik/transitions.dev
+  verdict: not-fit
+  why: UI animation, though it leads with a code scanner that opens PRs
+- repo: fastrepl/anarlog
+  verdict: not-fit
+  why: Meeting-notes app
+- repo: twbs/bootstrap
+  verdict: not-fit
+  why: Front-end framework
+- repo: Gamer92000/echo-dot-assist
+  verdict: not-fit
+  why: Smart-home hardware
+- repo: armanlife/arman-vpn-client
+  verdict: not-fit
+  why: Consumer VPN
+- repo: debpalash/VoiceStudio
+  verdict: not-fit
+  why: Voice cloning and dubbing
+- repo: google/GNM
+  verdict: not-fit
+  why: 3D human body models
+- repo: commaai/openpilot
+  verdict: not-fit
+  why: Driver assistance
+- repo: qbittorrent/qBittorrent
+  verdict: not-fit
+  why: BitTorrent client
+- repo: srbhr/Resume-Matcher
+  verdict: fit
+  why: Self-hosted; tailors a resume to each job
+- repo: dottxt-ai/outlines
+  verdict: fit
+  why: Structured generation for LLMs
+- repo: rendercv/rendercv
+  verdict: maybe
+  why: Resume command-line tool, but only handles formatting
+- repo: eslint/eslint
+  verdict: maybe
+  why: Developer tool, but only for JavaScript
+- repo: Leonxlnx/cinetic
+  verdict: not-fit
+  why: Motion design packaged as an agent skill
+- repo: mckaywrigley/chatbot-ui
+  verdict: not-fit
+  why: Chat interface; basic-wrapper exclusion

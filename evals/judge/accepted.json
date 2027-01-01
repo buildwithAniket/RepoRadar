@@ -1,0 +1,11 @@
+{
+ "result": "focus-dev.json",
+ "fingerprint": "8c51f888f37a968b",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "accuracy": 0.7769,
+ "stable_repos": 25,
+ "opposite_errors": 0,
+ "failed": 0
+}

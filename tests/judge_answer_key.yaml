@@ -1,0 +1,81 @@
+# The right verdict for repos the judge has seen, used by src/check_judge.py.
+
+- repo: pydantic/monty
+  verdict: fit
+  why: Sandbox for running code written by agents
+
+- repo: pingdotgg/t3code
+  verdict: fit
+  why: Control plane for running several coding agents
+
+- repo: ccch1mneyyy/dsh-Go
+  verdict: fit
+  why: One client for many coding agents, with remote control
+
+- repo: ccch1mneyyy/dsh-TUI
+  verdict: fit
+  why: Shared terminal front end for DSH, Claude, Codex and ACP agents
+
+- repo: NVIDIA/NOCA
+  verdict: fit
+  why: Computer-use agent and runner
+
+- repo: 1jehuang/jcode
+  verdict: fit
+  why: Coding-agent harness built for multi-agent work
+
+- repo: google-gemini/demolab
+  verdict: maybe
+  why: Multi-agent research skill, but mostly prompts and samples
+
+- repo: openai/plugins
+  verdict: maybe
+  why: Extends a coding agent, but mostly sample bundles for one product
+
+- repo: aquasecurity/trivy
+  verdict: maybe
+  why: Developer CLI, but its job is security scanning; the judge wavers on this one
+
+- repo: nextlevelbuilder/ui-ux-pro-max-skill
+  verdict: not-fit
+  why: UI design guidance packaged as an agent skill
+
+- repo: 0x0funky/agent-sprite-forge
+  verdict: not-fit
+  why: Game art packaged as agent skills
+
+- repo: Jakubantalik/transitions.dev
+  verdict: not-fit
+  why: CSS animation library
+
+- repo: twbs/bootstrap
+  verdict: not-fit
+  why: Front-end framework
+
+- repo: Gamer92000/echo-dot-assist
+  verdict: not-fit
+  why: Smart-home hardware
+
+- repo: armanlife/arman-vpn-client
+  verdict: not-fit
+  why: Consumer VPN client
+
+- repo: debpalash/VoiceStudio
+  verdict: not-fit
+  why: Voice cloning and dubbing app
+
+- repo: google/GNM
+  verdict: not-fit
+  why: 3D human body models
+
+- repo: fastrepl/anarlog
+  verdict: not-fit
+  why: Meeting notes app
+
+- repo: commaai/openpilot
+  verdict: not-fit
+  why: Driver assistance for cars
+
+- repo: qbittorrent/qBittorrent
+  verdict: not-fit
+  why: BitTorrent client

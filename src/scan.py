@@ -190,11 +190,13 @@ def cmd_finalize(args: argparse.Namespace) -> None:
     use_cases_by_repo = _load_use_cases(getattr(args, "use_cases", "use_cases.json"))
 
     evaluated: list[dict] = []
+    unjudged: list[str] = []
     for entry in payload["repos"]:
         full_name = entry["repo"]
         v = verdicts_by_repo.get(full_name)
         if not v:
             log.warning("No verdict for %s; skipping", full_name)
+            unjudged.append(full_name)
             continue
 
         prior = entry.get("prior")
@@ -231,7 +233,7 @@ def cmd_finalize(args: argparse.Namespace) -> None:
         state = prune_state(state, max_age_days=max_age, max_entries=max_entries)
         log.info("State pruned: %d entries retained", len(state))
 
-    report = render_report(payload["date"], evaluated, payload["skipped"])
+    report = render_report(payload["date"], evaluated, payload["skipped"], unjudged)
     save_state(state)
 
     REPORTS_DIR.mkdir(exist_ok=True)

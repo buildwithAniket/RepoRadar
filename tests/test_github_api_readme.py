@@ -6,12 +6,19 @@ import sys
 from pathlib import Path
 from unittest.mock import MagicMock, patch
 
+import pytest
+
 REPO_ROOT = Path(__file__).resolve().parent.parent
 for p in (REPO_ROOT, REPO_ROOT / "src"):
     if str(p) not in sys.path:
         sys.path.insert(0, str(p))
 
 import github_api  # noqa: E402
+
+
+@pytest.fixture(autouse=True)
+def fast(monkeypatch):
+    monkeypatch.setattr(github_api.time, "sleep", lambda s: None)
 
 
 def _resp(status: int, text: str = "") -> MagicMock:
@@ -35,7 +42,7 @@ def test_falls_back_to_second_name():
     assert g.call_args[0][0].endswith("/HEAD/readme.md")
 
 
-def test_all_fail_returns_empty():
+def test_all_missing_returns_empty():
     with patch("requests.get", return_value=_resp(404)) as g:
         assert github_api.get_readme_excerpt("a/b") == ""
     assert g.call_count == 4
@@ -49,3 +56,16 @@ def test_truncates():
 def test_exception_tries_next():
     with patch("requests.get", side_effect=[RuntimeError("boom"), _resp(200, "ok")]):
         assert github_api.get_readme_excerpt("a/b") == "ok"
+
+
+@pytest.mark.parametrize("failure", [RuntimeError("boom"), _resp(503), _resp(429)])
+def test_temporary_failure_is_retried(failure):
+    with patch("requests.get", side_effect=[failure, _resp(404), _resp(404), _resp(404), _resp(200, "ok")]):
+        assert github_api.get_readme_excerpt("a/b") == "ok"
+
+
+@pytest.mark.parametrize("failure", [RuntimeError("boom"), _resp(503)])
+def test_lasting_failure_is_not_a_missing_readme(failure):
+    with patch("requests.get", side_effect=[failure, _resp(404), _resp(404), _resp(404)] * 2):
+        with pytest.raises(RuntimeError, match="README download failed for a/b"):
+            github_api.get_readme_excerpt("a/b")

@@ -2173,7 +2173,7 @@ window.REPORADAR_DIGESTS = {
         "name": "sentry",
         "stars": 45076,
         "language": "Python",
-        "pushedAt": "2026-09-15",
+        "pushedAt": "2026-10-03",
         "confidence": "low",
         "verdict": "not-fit",
         "verdictLabel": "ARCHIVED / PASS",
@@ -2190,7 +2190,7 @@ window.REPORADAR_DIGESTS = {
         "name": "effect",
         "stars": 16629,
         "language": "Python",
-        "pushedAt": "2026-10-01",
+        "pushedAt": "2026-10-03",
         "confidence": "low",
         "verdict": "not-fit",
         "verdictLabel": "ARCHIVED / PASS",
@@ -7919,9 +7919,9 @@ window.REPORADAR_DIGESTS = {
         "id": "NVIDIA/SkillEvaluator",
         "owner": "NVIDIA",
         "name": "SkillEvaluator",
-        "stars": 2065,
+        "stars": 6107,
         "language": "Markdown",
-        "pushedAt": "2026-11-13",
+        "pushedAt": "2026-12-16",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -9325,9 +9325,9 @@ window.REPORADAR_DIGESTS = {
         "id": "unslothai/unsloth",
         "owner": "unslothai",
         "name": "unsloth",
-        "stars": 81384,
+        "stars": 86734,
         "language": "Python",
-        "pushedAt": "2026-12-04",
+        "pushedAt": "2026-12-31",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -10376,9 +10376,9 @@ window.REPORADAR_DIGESTS = {
         "id": "AlexsJones/llmfit",
         "owner": "AlexsJones",
         "name": "llmfit",
-        "stars": 40047,
+        "stars": 42607,
         "language": "Unknown",
-        "pushedAt": "2026-12-13",
+        "pushedAt": "2026-12-27",
         "confidence": "high",
         "verdict": "fit",
         "verdictLabel": "OFFICIAL SELECTION",
@@ -13421,26 +13421,236 @@ window.REPORADAR_DIGESTS = {
         "useCaseNote": ""
       }
     ]
+  },
+  "2027-01-02": {
+    "date": "2027-01-02",
+    "evaluatedCount": 8,
+    "skippedCount": 7,
+    "stats": {
+      "fit": 4,
+      "maybe": 2,
+      "notFit": 2,
+      "total": 8
+    },
+    "summary": {
+      "evaluated": 8,
+      "skipped": 7,
+      "fit": 4,
+      "maybe": 2,
+      "notFit": 2,
+      "total": 8
+    },
+    "repos": [
+      {
+        "id": "AlexsJones/llmfit",
+        "owner": "AlexsJones",
+        "name": "llmfit",
+        "stars": 42607,
+        "language": "Unknown",
+        "pushedAt": "2026-12-27",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "Choosing and placing models for local or cluster runners falls within the profile's AI Agents & LLM Orchestration area, which names local and cloud agent runners, although this is model-serving infrastructure and not agent orchestration itself. It has real logic of its own: hardware detection, fit and throughput estimation across quantizations, cluster placement planning and a benchmark feedback loop. It is also a CLI and TUI utility, which matches the developer tooling interest. The README shows documentation and a CI badge, and no exclusion applies. The active RepoRadar pipeline uses hosted Claude Code, so the value lies in the broader interest in local runners, not in that project.",
+        "classification": "resurfaced",
+        "topics": [],
+        "url": "https://github.com/AlexsJones/llmfit",
+        "useCases": [
+          {
+            "title": "Route agent tasks to hardware-fitting local models",
+            "kind": "integrate",
+            "effort": "weekend",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "A local agent runner could query llmfit for the host's hardware and model fit before choosing a model, replacing a hand-maintained model setting. This lets the same agent configuration adapt across machines with different RAM and VRAM.",
+            "firstStep": "Write a small Python model selector that reads `/api/v1/system` and `/api/v1/models` from a running llmfit instance and prints the candidate model for an agent runner."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "google/osv-scanner",
+        "owner": "google",
+        "name": "osv-scanner",
+        "stars": 12766,
+        "language": "Python",
+        "pushedAt": "2026-12-22",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "Dependency vulnerability scanning with upgrade guidance falls within the profile's Developer Productivity & Tooling area, as a CLI that enhances developer workflows and can run alongside automated checks. It has substantial logic of its own, including multi-ecosystem scanning, container image analysis and guided remediation, although extraction relies partly on the companion OSV-Scalibr library. The README shows documentation and CI and coverage badges, so no exclusion applies. It is written in Go rather than Python, but it could plausibly check the Python dependencies of a project like RepoRadar.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/google/osv-scanner",
+        "useCases": [
+          {
+            "title": "Add OSV-Scanner dependency check to RepoRadar",
+            "kind": "automate",
+            "effort": "hour",
+            "focus": "RepoRadar",
+            "pitch": "Scan RepoRadar's Python and Node dependencies as a GitHub Actions check alongside the existing tests and linters. This surfaces known vulnerabilities in a pipeline that runs unattended every day.",
+            "firstStep": "Install the release binary and run `osv-scanner scan source -r /path/to/your/dir` against the RepoRadar checkout, then add that command as a step in the GitHub Actions workflow."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "huggingface/speech-to-speech",
+        "owner": "huggingface",
+        "name": "speech-to-speech",
+        "stars": 14928,
+        "language": "Unknown",
+        "pushedAt": "2026-10-24",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "The purpose sits inside the profile's AI Agents & LLM Orchestration area, which includes local and cloud agent runners. This is a local voice-agent server that orchestrates a multi-stage model pipeline and exposes the OpenAI Realtime protocol over WebSocket and WebRTC, so it has substantial logic of its own and is not a thin wrapper. No exclusion applies: it is a backend system with documentation and, according to the README, a full test suite in CI on Linux. The voice focus is a specific slice of agent work, with no direct tie to the RepoRadar pipeline.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/huggingface/speech-to-speech",
+        "useCases": [
+          {
+            "title": "Build a local voice mock-interview coach",
+            "kind": "build",
+            "effort": "weekend",
+            "focus": "Career-Ops & Workflow Automation",
+            "pitch": "A spoken interviewer with its own question bank and follow-up logic would extend technical interview preparation to live verbal practice. Models can run locally, so practice answers need no cloud service, though the README plans for 16 GB unified memory on Apple Silicon or 24 GB of VRAM on NVIDIA.",
+            "firstStep": "Run `speech-to-speech serve`, then connect a small interviewer client with a fixed set of interview questions to `ws://127.0.0.1:8765/v1/realtime`."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "NVIDIA/SkillEvaluator",
+        "owner": "NVIDIA",
+        "name": "SkillEvaluator",
+        "stars": 6107,
+        "language": "Python",
+        "pushedAt": "2026-12-16",
+        "confidence": "high",
+        "verdict": "fit",
+        "verdictLabel": "OFFICIAL SELECTION",
+        "reason": "Evaluating agent skills, including live with-and-without runs across coding agents, sits squarely in the profile's agent and LLM orchestration focus, and it also supports developer productivity through automated CI quality and security gates. The README describes substantial logic of its own, including static rules and detection patterns, deduplication and live agent evaluation, so it is not a thin wrapper. It is distributed as a Python CLI with documentation, so no exclusion is evident, though the excerpt does not show the test suite. It could be relevant to the profile's Python and headless Claude Code pipeline wherever agent skills need measured evaluation.",
+        "classification": "resurfaced",
+        "topics": [],
+        "url": "https://github.com/NVIDIA/SkillEvaluator",
+        "useCases": [
+          {
+            "title": "Score trending agent skills inside RepoRadar",
+            "kind": "build",
+            "effort": "weekend",
+            "focus": "RepoRadar",
+            "pitch": "For trending repos that ship agent skills, RepoRadar could attach a static quality score and findings to the judge stage. Verdicts on skill repos would then rest on a measured check as well as README claims.",
+            "firstStep": "Run `skillevaluator quality-check ./my-skill` with `./my-skill` replaced by one skill folder from a recent trending repo, then judge whether the findings would change its verdict."
+          },
+          {
+            "title": "Check skill loading across coding agents",
+            "kind": "integrate",
+            "effort": "hour",
+            "focus": "AI Agents & LLM Orchestration",
+            "pitch": "The profile names Hermes, Claude Code and Codex, and the harness check reports whether each would load a given skill. This catches truncated descriptions or unscanned directories without an API key or an agent run.",
+            "firstStep": "Run `skillevaluator harness-check ./my-skill` on one skill intended for use across agents and review the `codex`, `claude-code` and `hermes` rows."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "t8y2/motty",
+        "owner": "t8y2",
+        "name": "motty",
+        "stars": 7150,
+        "language": "Python",
+        "pushedAt": "2027-01-02",
+        "confidence": "medium",
+        "verdict": "maybe",
+        "verdictLabel": "UNDER REVIEW",
+        "reason": "A remote-server client is a developer workflow enhancer, which places it in the profile's Developer Productivity & Tooling area, and the described feature set (SFTP, port forwards, VNC/RDP, a browser build via Docker, an AI assistant and MCP) points to a substantial application with its own logic rather than a thin wrapper. The doubt is that it is a general-purpose GUI desktop SSH client written in Go, while the profile's tooling interests lean towards clean CLI utilities, Python systems and testing pipelines. The AI assistant and MCP support are secondary features and do not make it an agent orchestration project. The README excerpt is also cut off before any build or testing details, so test coverage cannot be confirmed.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/t8y2/motty",
+        "useCases": [],
+        "useCaseNote": "Motty is a general SSH client with no specific tie to the profile's projects (RepoRadar runs on GitHub Actions and Pages), and the excerpt names no MCP or assistant interface to build on."
+      },
+      {
+        "id": "unslothai/unsloth",
+        "owner": "unslothai",
+        "name": "unsloth",
+        "stars": 86734,
+        "language": "Go",
+        "pushedAt": "2026-12-31",
+        "confidence": "medium",
+        "verdict": "maybe",
+        "verdictLabel": "UNDER REVIEW",
+        "reason": "Local model running is close to the profile's interest in local agent runners within AI Agents & LLM Orchestration, and the project has substantial logic of its own, including custom inference kernels, MoE offloading and multi-backend hardware support, so it is not a thin wrapper. The specific doubt is scope: the core job is model training and inference, which is model infrastructure more than agent orchestration, multi-agent systems or structured generation. The README excerpt cuts off just as it reaches the agent features, so how deep those go cannot be judged from it. RepoRadar's own LLM step runs through headless Claude Code, so there is no clear direct use for local training in that stack.",
+        "classification": "resurfaced",
+        "topics": [],
+        "url": "https://github.com/unslothai/unsloth",
+        "useCases": [
+          {
+            "title": "Benchmark RepoRadar judging on a local model",
+            "kind": "integrate",
+            "effort": "weekend",
+            "focus": "RepoRadar",
+            "pitch": "Replay saved judge-step inputs through Claude Code backed by a local model, then compare verdicts and structured-output validity with the current results. This shows whether prompt iteration can move off the hosted model; it is a local experiment, not a replacement for the GitHub Actions cron.",
+            "firstStep": "On a machine with suitable hardware, run `unsloth start claude --model unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS`, give it one saved judge prompt, and compare the verdict with the committed report."
+          }
+        ],
+        "useCaseNote": ""
+      },
+      {
+        "id": "LadybirdBrowser/ladybird",
+        "owner": "LadybirdBrowser",
+        "name": "ladybird",
+        "stars": 73738,
+        "language": "JavaScript",
+        "pushedAt": "2027-01-02",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "This is an end-user web browser with its own rendering, JavaScript, networking and media libraries, described as alpha software. Its purpose falls outside the profile's focus areas: it is not agent or LLM orchestration, career workflow automation, or financial technology. It is also not a developer productivity tool such as a CLI utility, a testing pipeline or a workflow enhancer. The profile's stack includes browser testing with Playwright, but that overlap in technology does not make a general-purpose browser a developer tool.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/LadybirdBrowser/ladybird",
+        "useCases": [],
+        "useCaseNote": ""
+      },
+      {
+        "id": "DavidHDev/react-bits",
+        "owner": "DavidHDev",
+        "name": "react-bits",
+        "stars": 57010,
+        "language": "Python",
+        "pushedAt": "2027-01-02",
+        "confidence": "low",
+        "verdict": "not-fit",
+        "verdictLabel": "ARCHIVED / PASS",
+        "reason": "The repository is a frontend UI component collection for visual effects, text animations and interface details. The profile's Developer Productivity & Tooling area covers CLI utilities, Python systems, testing pipelines and workflow enhancers, and a library of visual components is none of these. The mention of AI agents and MCP access is a way of delivering components, not agent orchestration, and the MCP server described in the Pro section belongs to the paid offering. The profile's use of three.js and GSAP in a static UI is only a technology overlap, and these components target React and Next.js. The profile also excludes frontend-only projects without backend utility or API depth; this is a component library rather than a toy application, but it offers no such depth.",
+        "classification": "new",
+        "topics": [],
+        "url": "https://github.com/DavidHDev/react-bits",
+        "useCases": [],
+        "useCaseNote": ""
+      }
+    ]
   }
 };
 
 // Non-enumerable metadata helpers for ergonomic access without polluting Object.keys()
 Object.defineProperty(window.REPORADAR_DIGESTS, 'dates', {
-  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29", "2026-12-30", "2026-12-31", "2027-01-01"],
+  value: ["2026-08-28", "2026-08-29", "2026-09-03", "2026-09-15", "2026-09-17", "2026-09-18", "2026-09-22", "2026-09-23", "2026-09-25", "2026-09-26", "2026-09-27", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-17", "2026-10-18", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-24", "2026-10-25", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-10-31", "2026-11-01", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-14", "2026-11-15", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29", "2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"],
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestDate', {
-  value: "2027-01-01",
+  value: "2027-01-02",
   enumerable: false,
   configurable: true,
   writable: true
 });
 
 Object.defineProperty(window.REPORADAR_DIGESTS, 'latestActiveDate', {
-  value: "2027-01-01",
+  value: "2027-01-02",
   enumerable: false,
   configurable: true,
   writable: true

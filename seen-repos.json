@@ -37,11 +37,11 @@
   },
   "AlexsJones/llmfit": {
     "first_seen": "2026-12-13",
-    "last_checked": "2026-12-13",
-    "latest_release_at_check": "2026-12-13T13:11:33Z",
-    "profile_checked_against": "2026-12-13",
-    "reason": "This project fits the developer productivity and local AI infrastructure focus areas, providing a practical CLI utility to benchmark and evaluate large language models across multiple providers based on local hardware capabilities.",
-    "stars_at_check": 40047,
+    "last_checked": "2027-01-02",
+    "latest_release_at_check": "2026-12-27T22:06:02Z",
+    "profile_checked_against": "2027-01-02",
+    "reason": "Choosing and placing models for local or cluster runners falls within the profile's AI Agents & LLM Orchestration area, which names local and cloud agent runners, although this is model-serving infrastructure and not agent orchestration itself. It has real logic of its own: hardware detection, fit and throughput estimation across quantizations, cluster placement planning and a benchmark feedback loop. It is also a CLI and TUI utility, which matches the developer tooling interest. The README shows documentation and a CI badge, and no exclusion applies. The active RepoRadar pipeline uses hosted Claude Code, so the value lies in the broader interest in local runners, not in that project.",
+    "stars_at_check": 42607,
     "verdict": "fit"
   },
   "Alishahryar1/free-claude-code": {
@@ -134,6 +134,15 @@
     "stars_at_check": 93537,
     "verdict": "fit"
   },
+  "DavidHDev/react-bits": {
+    "first_seen": "2027-01-02",
+    "last_checked": "2027-01-02",
+    "latest_release_at_check": null,
+    "profile_checked_against": "2027-01-02",
+    "reason": "The repository is a frontend UI component collection for visual effects, text animations and interface details. The profile's Developer Productivity & Tooling area covers CLI utilities, Python systems, testing pipelines and workflow enhancers, and a library of visual components is none of these. The mention of AI agents and MCP access is a way of delivering components, not agent orchestration, and the MCP server described in the Pro section belongs to the paid offering. The profile's use of three.js and GSAP in a static UI is only a technology overlap, and these components target React and Next.js. The profile also excludes frontend-only projects without backend utility or API depth; this is a component library rather than a toy application, but it offers no such depth.",
+    "stars_at_check": 57010,
+    "verdict": "not-fit"
+  },
   "DeanChensj/jiangshan-map": {
     "first_seen": "2026-11-17",
     "last_checked": "2026-11-17",
@@ -168,15 +177,6 @@
     "profile_checked_against": "2026-10-06",
     "reason": "This repository is a self-hosted fitness and workout tracking application. While it features self-hosting capabilities and data ownership, it falls outside the profile's target domains of AI orchestration, career automation, financial technology, or developer productivity tools.",
     "stars_at_check": 4655,
-    "verdict": "not-fit"
-  },
-  "Effect-TS/effect": {
-    "first_seen": "2026-10-03",
-    "last_checked": "2026-10-03",
-    "latest_release_at_check": "2026-10-01T01:48:43Z",
-    "profile_checked_against": "2026-10-03",
-    "reason": "Effect is an advanced functional programming framework for TypeScript applications. Despite its technical sophistication, it lies outside the profile's primary ecosystem and target domains, which emphasize Python systems, autonomous AI agents, career-ops pipelines, and fintech tooling.",
-    "stars_at_check": 16629,
     "verdict": "not-fit"
   },
   "EpicGames/raddebugger": {
@@ -359,6 +359,15 @@
     "stars_at_check": 2597,
     "verdict": "not-fit"
   },
+  "LadybirdBrowser/ladybird": {
+    "first_seen": "2027-01-02",
+    "last_checked": "2027-01-02",
+    "latest_release_at_check": "2027-01-02T00:02:24Z",
+    "profile_checked_against": "2027-01-02",
+    "reason": "This is an end-user web browser with its own rendering, JavaScript, networking and media libraries, described as alpha software. Its purpose falls outside the profile's focus areas: it is not agent or LLM orchestration, career workflow automation, or financial technology. It is also not a developer productivity tool such as a CLI utility, a testing pipeline or a workflow enhancer. The profile's stack includes browser testing with Playwright, but that overlap in technology does not make a general-purpose browser a developer tool.",
+    "stars_at_check": 73738,
+    "verdict": "not-fit"
+  },
   "Leonxlnx/cinetic": {
     "first_seen": "2026-12-19",
     "last_checked": "2026-12-22",
@@ -460,11 +469,11 @@
   },
   "NVIDIA/SkillEvaluator": {
     "first_seen": "2026-11-16",
-    "last_checked": "2026-11-16",
-    "latest_release_at_check": "2026-11-13T11:03:05Z",
-    "profile_checked_against": "2026-11-16",
-    "reason": "This repository strongly aligns with the profile's core focus on AI Agents & LLM Orchestration and Developer Productivity. It provides a structured evaluation framework for testing, validating, and measuring AI agent skills and behavior, addressing crucial automated testing pipeline requirements in agentic systems.",
-    "stars_at_check": 2065,
+    "last_checked": "2027-01-02",
+    "latest_release_at_check": "2026-12-16T03:46:58Z",
+    "profile_checked_against": "2027-01-02",
+    "reason": "Evaluating agent skills, including live with-and-without runs across coding agents, sits squarely in the profile's agent and LLM orchestration focus, and it also supports developer productivity through automated CI quality and security gates. The README describes substantial logic of its own, including static rules and detection patterns, deduplication and live agent evaluation, so it is not a thin wrapper. It is distributed as a Python CLI with documentation, so no exclusion is evident, though the excerpt does not show the test suite. It could be relevant to the profile's Python and headless Claude Code pipeline wherever agent skills need measured evaluation.",
+    "stars_at_check": 6107,
     "verdict": "fit"
   },
   "NVIDIA/SkillSpector": {
@@ -1466,15 +1475,6 @@
     "stars_at_check": 9000,
     "verdict": "maybe"
   },
-  "getsentry/sentry": {
-    "first_seen": "2026-10-03",
-    "last_checked": "2026-10-03",
-    "latest_release_at_check": "2026-09-15T17:19:59Z",
-    "profile_checked_against": "2026-10-03",
-    "reason": "Although Sentry is a foundational Python-based developer platform, it is a massive, established enterprise observability and error-monitoring suite rather than a focused developer workflow utility, autonomous agent framework, or fintech system highlighted in the profile.",
-    "stars_at_check": 45076,
-    "verdict": "not-fit"
-  },
   "ggml-org/ggml": {
     "first_seen": "2026-11-16",
     "last_checked": "2026-11-16",
@@ -1628,13 +1628,13 @@
     "stars_at_check": 15554,
     "verdict": "maybe"
   },
-  "google/skills": {
-    "first_seen": "2026-10-03",
-    "last_checked": "2026-10-03",
-    "latest_release_at_check": null,
-    "profile_checked_against": "2026-10-03",
-    "reason": "Aligns directly with the profile's primary focus on AI Agents & LLM Orchestration by providing standardized agent skills and tool integrations for Google services. It enhances autonomous agent architectures through modular capabilities and tool-use patterns.",
-    "stars_at_check": 20827,
+  "google/osv-scanner": {
+    "first_seen": "2027-01-02",
+    "last_checked": "2027-01-02",
+    "latest_release_at_check": "2026-12-22T06:14:03Z",
+    "profile_checked_against": "2027-01-02",
+    "reason": "Dependency vulnerability scanning with upgrade guidance falls within the profile's Developer Productivity & Tooling area, as a CLI that enhances developer workflows and can run alongside automated checks. It has substantial logic of its own, including multi-ecosystem scanning, container image analysis and guided remediation, although extraction relies partly on the companion OSV-Scalibr library. The README shows documentation and CI and coverage badges, so no exclusion applies. It is written in Go rather than Python, but it could plausibly check the Python dependencies of a project like RepoRadar.",
+    "stars_at_check": 12766,
     "verdict": "fit"
   },
   "grafana/loki": {
@@ -1717,6 +1717,15 @@
     "reason": "This repository is a game rewrite in Rust, which falls completely outside the profile's focus areas of AI agents, workflow automation, FinTech, and developer productivity tooling.",
     "stars_at_check": 12554,
     "verdict": "not-fit"
+  },
+  "huggingface/speech-to-speech": {
+    "first_seen": "2027-01-02",
+    "last_checked": "2027-01-02",
+    "latest_release_at_check": "2026-10-24T22:24:11Z",
+    "profile_checked_against": "2027-01-02",
+    "reason": "The purpose sits inside the profile's AI Agents & LLM Orchestration area, which includes local and cloud agent runners. This is a local voice-agent server that orchestrates a multi-stage model pipeline and exposes the OpenAI Realtime protocol over WebSocket and WebRTC, so it has substantial logic of its own and is not a thin wrapper. No exclusion applies: it is a backend system with documentation and, according to the README, a full test suite in CI on Linux. The voice focus is a specific slice of agent work, with no direct tie to the RepoRadar pipeline.",
+    "stars_at_check": 14928,
+    "verdict": "fit"
   },
   "huggingface/transformers": {
     "first_seen": "2026-09-15",
@@ -2753,6 +2762,15 @@
     "stars_at_check": 31495,
     "verdict": "not-fit"
   },
+  "t8y2/motty": {
+    "first_seen": "2027-01-02",
+    "last_checked": "2027-01-02",
+    "latest_release_at_check": "2027-01-02T06:02:44Z",
+    "profile_checked_against": "2027-01-02",
+    "reason": "A remote-server client is a developer workflow enhancer, which places it in the profile's Developer Productivity & Tooling area, and the described feature set (SFTP, port forwards, VNC/RDP, a browser build via Docker, an AI assistant and MCP) points to a substantial application with its own logic rather than a thin wrapper. The doubt is that it is a general-purpose GUI desktop SSH client written in Go, while the profile's tooling interests lean towards clean CLI utilities, Python systems and testing pipelines. The AI assistant and MCP support are secondary features and do not make it an agent orchestration project. The README excerpt is also cut off before any build or testing details, so test coverage cannot be confirmed.",
+    "stars_at_check": 7150,
+    "verdict": "maybe"
+  },
   "tailscale/tailcat": {
     "first_seen": "2026-08-29",
     "last_checked": "2026-11-14",
@@ -2908,12 +2926,12 @@
   },
   "unslothai/unsloth": {
     "first_seen": "2026-12-06",
-    "last_checked": "2026-12-06",
-    "latest_release_at_check": "2026-12-04T06:30:35Z",
-    "profile_checked_against": "2026-12-06",
-    "reason": "As a widely recognized high-performance framework for running and fine-tuning LLMs locally, this project strongly aligns with the profile's core focus on LLM orchestration, local model execution, and high-performance Python systems.",
-    "stars_at_check": 81384,
-    "verdict": "fit"
+    "last_checked": "2027-01-02",
+    "latest_release_at_check": "2026-12-31T13:18:42Z",
+    "profile_checked_against": "2027-01-02",
+    "reason": "Local model running is close to the profile's interest in local agent runners within AI Agents & LLM Orchestration, and the project has substantial logic of its own, including custom inference kernels, MoE offloading and multi-backend hardware support, so it is not a thin wrapper. The specific doubt is scope: the core job is model training and inference, which is model infrastructure more than agent orchestration, multi-agent systems or structured generation. The README excerpt cuts off just as it reaches the agent features, so how deep those go cannot be judged from it. RepoRadar's own LLM step runs through headless Claude Code, so there is no clear direct use for local training in that stack.",
+    "stars_at_check": 86734,
+    "verdict": "maybe"
   },
   "vercel-labs/agent-browser": {
     "first_seen": "2026-11-06",
